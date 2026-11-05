@@ -3,6 +3,7 @@
   "use strict";
 
   function track(eventName, details) {
+    if (!window.NikkiConsent || !window.NikkiConsent.allows('analytics')) return;
     var pageRoot = document.querySelector(".mainland-redesign");
     var payload = Object.assign(
       {

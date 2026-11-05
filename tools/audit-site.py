@@ -92,7 +92,7 @@ def edges(path):
  elif ext=='.txt' and p.name=='robots.txt':urls+=re.findall(r'https://(?:www\.)?nikkiadvisory\.com/[^\s]+',p.read_text())
  elif ext=='.txt' and p.name=='llms.txt':urls+=re.findall(r'\]\((https://nikkiadvisory\.com/[^)\s]*)\)',p.read_text())
  elif ext=='.php':
-  if path=='assets/mail/send-enquiry.php':return ['config.php','assets/mail/email-templates.php','assets/mail/vendor/phpmailer/Exception.php','assets/mail/vendor/phpmailer/PHPMailer.php','assets/mail/vendor/phpmailer/SMTP.php']
+  if path=='assets/mail/send-enquiry.php':return ['config.php','assets/mail/email-validation.php','assets/mail/form-rules.json','assets/mail/email-templates.php','assets/mail/vendor/phpmailer/Exception.php','assets/mail/vendor/phpmailer/PHPMailer.php','assets/mail/vendor/phpmailer/SMTP.php']
  return [r for u in urls if (r:=resolve(u,path))]
 
 def graph():
@@ -176,6 +176,12 @@ MAINTENANCE = {
     '.gitignore': 'Local editor and OS exclusions',
     'tools/audit-site.py': 'Read-only dependency and duplicate audit',
     'tools/audit-banner-forms.py': 'Responsive image and contact-form regression audit',
+    'tools/audit-visitor-components.py': 'Cookie consent and consultation-modal browser regression audit',
+    'tools/audit-enquiry-delivery.py': 'Isolated PHP and local SMTP delivery regression audit',
+    'tools/audit-forms.py': 'Complete form inventory and server required/choice rule parity',
+    'tools/audit-email-validation.py': 'Matching browser/server email validation and provider typo cases',
+    'tools/audit-form-browser.py': 'Every page form on desktop/mobile with mocked CAPTCHA and mail',
+    'tools/form-audit-report.md': 'Website form findings, corrections and validation evidence',
     'tools/banner-assets.json': 'Inventory consumed by the banner regression audit',
     'tools/image-source-notes.md': 'Photo attribution and source/licensing provenance',
     'tools/update-seo.py': 'Maintains metadata, sitemap, and RSS after content edits',

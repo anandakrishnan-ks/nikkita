@@ -5,6 +5,7 @@
   if (!root) return;
 
   function track(eventName, details) {
+    if (!window.NikkiConsent || !window.NikkiConsent.allows('analytics')) return;
     var payload = Object.assign({ event: eventName, page_type: "bahrain_business_setup", landing_page: location.pathname }, details || {});
     window.dataLayer = window.dataLayer || [];
     window.dataLayer.push(payload);

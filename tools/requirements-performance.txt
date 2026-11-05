@@ -1,0 +1,5 @@
+# Development-only image/font generation and browser regression checks.
+Pillow==11.3.0
+fonttools[woff]==4.60.2
+brotli==1.2.1
+playwright==1.60.0

@@ -7,3 +7,8 @@
 .DS_Store
 config.local.php
 Thumbs.db
+
+# Local maintenance dependencies and Python caches
+node_modules/
+__pycache__/
+.venv/

@@ -414,6 +414,15 @@
     },
     "/refund-cancellation-policy": {
       "name": "Refund & Cancellation Policy"
+    },
+    "/blog/saudi-misa-licence-guide-2026": {
+      "name": "Saudi MISA Licence Guide 2026",
+      "parent": "/blogs",
+      "title": "Saudi MISA Licence Guide 2026 | Nikki Advisory",
+      "social_images": {
+        "square": "/assets/images/blogs/saudi-misa-licence-guide-2026/social-1200x1200.jpg",
+        "twitter": "/assets/images/blogs/saudi-misa-licence-guide-2026/social-1200x600.jpg"
+      }
     }
   },
   "llms_sections": {
@@ -454,6 +463,7 @@
     ],
     "Guides and insights": [
       "/blogs",
+      "/blog/saudi-misa-licence-guide-2026",
       "/blog/uae-golden-residency-2026",
       "/blog/saudi-entry-strategic-decisions",
       "/blog/misa-license-operational-readiness",
@@ -514,6 +524,22 @@
       "widths": [
         640,
         960
+      ]
+    },
+    "assets/images/blogs/saudi-misa-licence-guide-2026/cover.jpg": {
+      "widths": [
+        640,
+        960,
+        1600,
+        1672
+      ]
+    },
+    "assets/images/blogs/saudi-misa-licence-guide-2026/editorial-cover.png": {
+      "widths": [
+        640,
+        960,
+        1600,
+        1672
       ]
     }
   }

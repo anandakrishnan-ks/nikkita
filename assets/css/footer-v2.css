@@ -30,10 +30,6 @@ html body main footer.footer-reference::before {
   ) !important;
 }
 
-html body main footer.footer-reference .footer-left .logo img {
-  content: url("../images/brand/logo-600.webp");
-}
-
 html body main footer.footer-reference .footer-left p,
 html body main footer.footer-reference .footer-widget-link ul li,
 html body main footer.footer-reference .footer-widget-link ul li a,

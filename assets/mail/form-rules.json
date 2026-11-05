@@ -1,0 +1,664 @@
+{
+  "abu-dhabi-mainland": {
+    "required": [
+      "name",
+      "phone",
+      "email"
+    ],
+    "choices": {
+      "business_interest": [
+        "Abu Dhabi Mainland"
+      ]
+    }
+  },
+  "accounting-bookkeeping": {
+    "required": [
+      "name",
+      "phone",
+      "email",
+      "service_required",
+      "country",
+      "consent"
+    ],
+    "choices": {
+      "country": [
+        "",
+        "UAE",
+        "Saudi Arabia",
+        "Bahrain",
+        "Not sure yet"
+      ],
+      "service_required": [
+        "Accounting & Bookkeeping"
+      ]
+    }
+  },
+  "adgm-company-formation": {
+    "required": [
+      "name",
+      "phone",
+      "email",
+      "proposed_activity"
+    ],
+    "choices": {
+      "business_interest": [
+        "ADGM"
+      ]
+    }
+  },
+  "ajman-free-zone-company-formation": {
+    "required": [
+      "name",
+      "phone",
+      "email"
+    ],
+    "choices": {
+      "preferred_licence": [
+        "Not Sure",
+        "Trading",
+        "E-commerce",
+        "Services",
+        "Industrial",
+        "Freelancer"
+      ],
+      "business_interest": [
+        "Ajman Free Zone"
+      ]
+    }
+  },
+  "ajman-nuventures-company-formation": {
+    "required": [
+      "name",
+      "phone",
+      "email",
+      "proposed_activity"
+    ],
+    "choices": {
+      "business_interest": [
+        "Ajman NuVentures"
+      ]
+    }
+  },
+  "ajman-offshore-company-formation": {
+    "required": [
+      "name",
+      "phone",
+      "email",
+      "proposed_activity"
+    ],
+    "choices": {
+      "business_interest": [
+        "Ajman Offshore"
+      ]
+    }
+  },
+  "bahrain": {
+    "required": [
+      "name",
+      "phone",
+      "email",
+      "jurisdiction",
+      "business_activity",
+      "consent"
+    ],
+    "choices": {
+      "jurisdiction": [
+        "",
+        "UAE",
+        "Saudi Arabia",
+        "Bahrain",
+        "Not Sure"
+      ]
+    }
+  },
+  "bahrain-business-setup": {
+    "required": [
+      "name",
+      "phone",
+      "email",
+      "business_activity",
+      "consent"
+    ],
+    "choices": {}
+  },
+  "uae-business-setup": {
+    "required": [
+      "name",
+      "email",
+      "phone",
+      "proposed_activity",
+      "consent"
+    ],
+    "choices": {}
+  },
+  "business-structuring": {
+    "required": [
+      "name",
+      "phone",
+      "email",
+      "service_required",
+      "country",
+      "consent"
+    ],
+    "choices": {
+      "country": [
+        "",
+        "UAE",
+        "Saudi Arabia",
+        "Bahrain",
+        "Not sure yet"
+      ],
+      "service_required": [
+        "Business Structuring"
+      ]
+    }
+  },
+  "business-support": {
+    "required": [
+      "name",
+      "phone",
+      "email",
+      "service_required",
+      "country",
+      "consent"
+    ],
+    "choices": {
+      "country": [
+        "",
+        "UAE",
+        "Saudi Arabia",
+        "Bahrain",
+        "Not sure yet"
+      ],
+      "service_required": [
+        "Business Support"
+      ]
+    }
+  },
+  "company-liquidation": {
+    "required": [
+      "name",
+      "phone",
+      "email",
+      "service_required",
+      "country",
+      "consent"
+    ],
+    "choices": {
+      "country": [
+        "",
+        "UAE",
+        "Saudi Arabia",
+        "Bahrain",
+        "Not sure yet"
+      ],
+      "service_required": [
+        "Company Liquidation & Closure"
+      ]
+    }
+  },
+  "contact-us": {
+    "required": [
+      "name",
+      "phone",
+      "email",
+      "interest"
+    ],
+    "choices": {
+      "interest": [
+        "",
+        "UAE",
+        "Saudi Arabia",
+        "Bahrain",
+        "Others",
+        "Not sure"
+      ]
+    }
+  },
+  "corporate-compliance": {
+    "required": [
+      "name",
+      "phone",
+      "email",
+      "service_required",
+      "country",
+      "consent"
+    ],
+    "choices": {
+      "country": [
+        "",
+        "UAE",
+        "Saudi Arabia",
+        "Bahrain",
+        "Not sure yet"
+      ],
+      "service_required": [
+        "Corporate Compliance"
+      ]
+    }
+  },
+  "dafza-company-formation": {
+    "required": [
+      "name",
+      "phone",
+      "email"
+    ],
+    "choices": {
+      "business_interest": [
+        "DAFZA Company Formation"
+      ]
+    }
+  },
+  "difc-company-formation": {
+    "required": [
+      "name",
+      "phone",
+      "email"
+    ],
+    "choices": {
+      "activity_type": [
+        "",
+        "Regulated",
+        "Non-Regulated",
+        "Not Sure"
+      ],
+      "business_interest": [
+        "DIFC Company Formation"
+      ]
+    }
+  },
+  "dmcc-company-formation": {
+    "required": [
+      "name",
+      "phone",
+      "email"
+    ],
+    "choices": {
+      "business_interest": [
+        "DMCC Company Formation"
+      ]
+    }
+  },
+  "dubai-mainland": {
+    "required": [
+      "name",
+      "email",
+      "phone",
+      "proposed_activity",
+      "consent"
+    ],
+    "choices": {}
+  },
+  "dso-company-formation": {
+    "required": [
+      "name",
+      "phone",
+      "email"
+    ],
+    "choices": {
+      "business_interest": [
+        "Dubai Silicon Oasis Company Formation"
+      ]
+    }
+  },
+  "dubai-south-company-formation": {
+    "required": [
+      "name",
+      "phone",
+      "email",
+      "proposed_activity"
+    ],
+    "choices": {
+      "business_interest": [
+        "Dubai South"
+      ]
+    }
+  },
+  "ifza-company-formation": {
+    "required": [
+      "name",
+      "phone",
+      "email",
+      "proposed_activity"
+    ],
+    "choices": {
+      "business_interest": [
+        "IFZA"
+      ]
+    }
+  },
+  "home": {
+    "required": [
+      "name",
+      "phone",
+      "email",
+      "interest"
+    ],
+    "choices": {
+      "interest": [
+        "",
+        "UAE",
+        "Saudi Arabia",
+        "Bahrain"
+      ]
+    }
+  },
+  "jafza-company-formation": {
+    "required": [
+      "name",
+      "phone",
+      "email",
+      "proposed_activity"
+    ],
+    "choices": {
+      "facility_requirement": [
+        "",
+        "Office",
+        "Warehouse",
+        "Industrial facility",
+        "Other"
+      ],
+      "business_interest": [
+        "JAFZA"
+      ]
+    }
+  },
+  "jafza-offshore-company-formation": {
+    "required": [
+      "name",
+      "phone",
+      "email",
+      "proposed_activity"
+    ],
+    "choices": {
+      "business_interest": [
+        "JAFZA Offshore"
+      ]
+    }
+  },
+  "kezad-company-formation": {
+    "required": [
+      "name",
+      "phone",
+      "email",
+      "proposed_activity"
+    ],
+    "choices": {
+      "facility_requirement": [
+        "",
+        "Office / workstation",
+        "Warehouse",
+        "Light-industrial unit",
+        "Serviced land",
+        "Build-to-suit",
+        "Other"
+      ],
+      "business_interest": [
+        "KEZAD"
+      ]
+    }
+  },
+  "masdar-city-company-formation": {
+    "required": [
+      "name",
+      "phone",
+      "email",
+      "proposed_activity"
+    ],
+    "choices": {
+      "business_interest": [
+        "Masdar City Free Zone"
+      ]
+    }
+  },
+  "meydan-free-zone-company-formation": {
+    "required": [
+      "name",
+      "phone",
+      "email",
+      "proposed_activity"
+    ],
+    "choices": {
+      "business_interest": [
+        "Meydan Free Zone"
+      ]
+    }
+  },
+  "pricing-overview": {
+    "required": [
+      "name",
+      "phone",
+      "email",
+      "jurisdiction",
+      "business_activity",
+      "consent"
+    ],
+    "choices": {
+      "jurisdiction": [
+        "",
+        "UAE",
+        "Saudi Arabia",
+        "Bahrain",
+        "Not Sure"
+      ]
+    }
+  },
+  "pro-services": {
+    "required": [
+      "name",
+      "phone",
+      "email",
+      "service_required",
+      "country",
+      "consent"
+    ],
+    "choices": {
+      "country": [
+        "",
+        "UAE",
+        "Saudi Arabia",
+        "Bahrain",
+        "Not sure yet"
+      ],
+      "service_required": [
+        "PRO & Government Services"
+      ]
+    }
+  },
+  "rak-icc-company-formation": {
+    "required": [
+      "name",
+      "phone",
+      "email",
+      "proposed_activity"
+    ],
+    "choices": {
+      "business_interest": [
+        "RAK ICC"
+      ]
+    }
+  },
+  "rakez-company-formation": {
+    "required": [
+      "name",
+      "email",
+      "phone",
+      "proposed_activity",
+      "consent"
+    ],
+    "choices": {}
+  },
+  "saudi-arabia": {
+    "required": [
+      "name",
+      "phone",
+      "email",
+      "jurisdiction",
+      "business_activity",
+      "consent"
+    ],
+    "choices": {
+      "jurisdiction": [
+        "",
+        "UAE",
+        "Saudi Arabia",
+        "Bahrain",
+        "Not Sure"
+      ]
+    }
+  },
+  "saudi-business-setup": {
+    "required": [
+      "name",
+      "phone",
+      "email",
+      "business_activity",
+      "consent"
+    ],
+    "choices": {}
+  },
+  "all-services": {
+    "required": [
+      "name",
+      "phone",
+      "email",
+      "service_required",
+      "country",
+      "consent"
+    ],
+    "choices": {
+      "service_required": [
+        "",
+        "PRO & Government Services",
+        "Corporate Compliance",
+        "Accounting & Bookkeeping",
+        "Company Liquidation & Closure",
+        "Business Support",
+        "Business Structuring"
+      ],
+      "country": [
+        "",
+        "UAE",
+        "Saudi Arabia",
+        "Bahrain",
+        "Not sure yet"
+      ]
+    }
+  },
+  "shams-company-formation": {
+    "required": [
+      "name",
+      "phone",
+      "email"
+    ],
+    "choices": {
+      "business_interest": [
+        "SHAMS Company Formation"
+      ]
+    }
+  },
+  "sharjah-mainland": {
+    "required": [
+      "name",
+      "phone",
+      "email"
+    ],
+    "choices": {
+      "business_interest": [
+        "Sharjah Mainland"
+      ]
+    }
+  },
+  "spc-company-formation": {
+    "required": [
+      "name",
+      "phone",
+      "email"
+    ],
+    "choices": {
+      "business_interest": [
+        "SPC Free Zone"
+      ]
+    }
+  },
+  "uae-free-zone": {
+    "required": [
+      "name",
+      "phone",
+      "email",
+      "jurisdiction",
+      "business_activity",
+      "consent"
+    ],
+    "choices": {
+      "jurisdiction": [
+        "",
+        "UAE",
+        "Saudi Arabia",
+        "Bahrain",
+        "Not Sure"
+      ]
+    }
+  },
+  "uae-mainland": {
+    "required": [
+      "name",
+      "phone",
+      "email",
+      "jurisdiction",
+      "business_activity",
+      "consent"
+    ],
+    "choices": {
+      "jurisdiction": [
+        "",
+        "UAE",
+        "Saudi Arabia",
+        "Bahrain",
+        "Not Sure"
+      ]
+    }
+  },
+  "uae-offshore": {
+    "required": [
+      "name",
+      "phone",
+      "email",
+      "jurisdiction",
+      "business_activity",
+      "consent"
+    ],
+    "choices": {
+      "jurisdiction": [
+        "",
+        "UAE",
+        "Saudi Arabia",
+        "Bahrain",
+        "Not Sure"
+      ]
+    }
+  },
+  "consultation-popup": {
+    "required": [
+      "name",
+      "email",
+      "phone",
+      "service_required"
+    ],
+    "choices": {
+      "service_required": [
+        "",
+        "Business Setup — UAE",
+        "Business Setup — Saudi Arabia",
+        "Business Setup — Bahrain",
+        "PRO & Government Services",
+        "Corporate Compliance",
+        "Accounting & Bookkeeping",
+        "Business Structuring",
+        "Business Support",
+        "Company Liquidation",
+        "Other / I need guidance"
+      ]
+    }
+  }
+}

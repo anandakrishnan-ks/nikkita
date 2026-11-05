@@ -1,0 +1,1115 @@
+{
+  "sources": {
+    "assets/css/fonts/standard.css": {
+      "original_bytes": 7789,
+      "optimized_bytes": 6157
+    },
+    "assets/css/vendor/bootstrap.min.css": {
+      "original_bytes": 232948,
+      "optimized_bytes": 15496
+    },
+    "assets/css/style.css": {
+      "original_bytes": 135671,
+      "optimized_bytes": 30471
+    },
+    "assets/css/responsive.css": {
+      "original_bytes": 43096,
+      "optimized_bytes": 6984
+    },
+    "assets/css/vendor/line-awesome.min.css": {
+      "original_bytes": 107053,
+      "optimized_bytes": 5932
+    },
+    "assets/css/footer-v2.css": {
+      "original_bytes": 4112,
+      "optimized_bytes": 3528
+    },
+    "assets/css/site.css": {
+      "original_bytes": 123929,
+      "optimized_bytes": 95405
+    },
+    "assets/css/pages/service-suite.css": {
+      "original_bytes": 18608,
+      "optimized_bytes": 15793
+    },
+    "assets/css/banner-images.css": {
+      "original_bytes": 21406,
+      "optimized_bytes": 20137
+    },
+    "assets/css/fonts/full.css": {
+      "original_bytes": 16434,
+      "optimized_bytes": 13057
+    },
+    "assets/css/pages/404.css": {
+      "original_bytes": 2471,
+      "optimized_bytes": 1989
+    },
+    "assets/css/pages/about-us.css": {
+      "original_bytes": 15012,
+      "optimized_bytes": 11792
+    },
+    "assets/css/pages/mainland-base.css": {
+      "original_bytes": 19537,
+      "optimized_bytes": 16095
+    },
+    "assets/css/pages/abu-dhabi-mainland.css": {
+      "original_bytes": 10755,
+      "optimized_bytes": 25094
+    },
+    "assets/css/pages/image-refresh.css": {
+      "original_bytes": 1127,
+      "optimized_bytes": 759
+    },
+    "assets/css/pages/adgm.css": {
+      "original_bytes": 33696,
+      "optimized_bytes": 43380
+    },
+    "assets/css/pages/ajman-free-zone.css": {
+      "original_bytes": 27089,
+      "optimized_bytes": 38733
+    },
+    "assets/css/pages/ajman-nuventures.css": {
+      "original_bytes": 28039,
+      "optimized_bytes": 39362
+    },
+    "assets/css/pages/ajman-offshore.css": {
+      "original_bytes": 37921,
+      "optimized_bytes": 46706
+    },
+    "assets/css/fonts/editorial.css": {
+      "original_bytes": 9518,
+      "optimized_bytes": 7537
+    },
+    "assets/css/pages/pricing-suite.css": {
+      "original_bytes": 24372,
+      "optimized_bytes": 18154
+    },
+    "assets/css/pages/saudi-suite.css": {
+      "original_bytes": 15567,
+      "optimized_bytes": 13938
+    },
+    "assets/css/pages/bahrain-suite.css": {
+      "original_bytes": 1499,
+      "optimized_bytes": 15169
+    },
+    "assets/css/pages/blogs-contact.css": {
+      "original_bytes": 23177,
+      "optimized_bytes": 17021
+    },
+    "assets/css/pages/blog-categories.css": {
+      "original_bytes": 3607,
+      "optimized_bytes": 2681
+    },
+    "assets/css/pages/business-setup-uae.css": {
+      "original_bytes": 9950,
+      "optimized_bytes": 24228
+    },
+    "assets/css/pages/enquiry-basic.css": {
+      "original_bytes": 3544,
+      "optimized_bytes": 2877
+    },
+    "assets/css/pages/dafza.css": {
+      "original_bytes": 23307,
+      "optimized_bytes": 35166
+    },
+    "assets/css/pages/spc.css": {
+      "original_bytes": 14456,
+      "optimized_bytes": 27957
+    },
+    "assets/css/pages/difc.css": {
+      "original_bytes": 6063,
+      "optimized_bytes": 32987
+    },
+    "assets/css/pages/dmcc.css": {
+      "original_bytes": 12477,
+      "optimized_bytes": 26326
+    },
+    "assets/css/pages/dubai-mainland.css": {
+      "original_bytes": 610,
+      "optimized_bytes": 16546
+    },
+    "assets/css/pages/dso.css": {
+      "original_bytes": 3873,
+      "optimized_bytes": 31116
+    },
+    "assets/css/pages/dubai-south.css": {
+      "original_bytes": 28274,
+      "optimized_bytes": 39607
+    },
+    "assets/css/pages/ifza.css": {
+      "original_bytes": 28833,
+      "optimized_bytes": 39623
+    },
+    "assets/css/vendor/swiper.min.css": {
+      "original_bytes": 19334,
+      "optimized_bytes": 18275
+    },
+    "assets/css/pages/index.css": {
+      "original_bytes": 41628,
+      "optimized_bytes": 33838
+    },
+    "assets/css/pages/jafza.css": {
+      "original_bytes": 28746,
+      "optimized_bytes": 39624
+    },
+    "assets/css/pages/jafza-offshore.css": {
+      "original_bytes": 46939,
+      "optimized_bytes": 54371
+    },
+    "assets/css/pages/kezad.css": {
+      "original_bytes": 31199,
+      "optimized_bytes": 41605
+    },
+    "assets/css/pages/masdar.css": {
+      "original_bytes": 35192,
+      "optimized_bytes": 44403
+    },
+    "assets/css/pages/meydan.css": {
+      "original_bytes": 27011,
+      "optimized_bytes": 38324
+    },
+    "assets/css/pages/pricing-overview.css": {
+      "original_bytes": 351,
+      "optimized_bytes": 209
+    },
+    "assets/css/pages/privacy-policy.css": {
+      "original_bytes": 8456,
+      "optimized_bytes": 7512
+    },
+    "assets/css/pages/rak-icc.css": {
+      "original_bytes": 42428,
+      "optimized_bytes": 50224
+    },
+    "assets/css/pages/shams.css": {
+      "original_bytes": 25917,
+      "optimized_bytes": 37258
+    },
+    "assets/css/pages/sharjah-mainland.css": {
+      "original_bytes": 11307,
+      "optimized_bytes": 25559
+    },
+    "assets/css/pages/blog-detail.css": {
+      "original_bytes": 11973,
+      "optimized_bytes": 10455
+    },
+    "assets/css/pages/misa-licence-guide.css": {
+      "original_bytes": 3585,
+      "optimized_bytes": 3065
+    }
+  },
+  "bundles": {
+    "assets/css/optimized/theme-standard.css": {
+      "sources": [
+        "assets/css/fonts/standard.css",
+        "assets/css/vendor/bootstrap.min.css",
+        "assets/css/style.css",
+        "assets/css/responsive.css",
+        "assets/css/vendor/line-awesome.min.css",
+        "assets/css/footer-v2.css",
+        "assets/css/site.css"
+      ],
+      "bytes": 164061
+    },
+    "assets/css/optimized/page-services.css": {
+      "sources": [
+        "assets/css/pages/service-suite.css",
+        "assets/css/banner-images.css"
+      ],
+      "bytes": 36013
+    },
+    "assets/css/optimized/theme-full.css": {
+      "sources": [
+        "assets/css/fonts/full.css",
+        "assets/css/vendor/bootstrap.min.css",
+        "assets/css/style.css",
+        "assets/css/responsive.css",
+        "assets/css/vendor/line-awesome.min.css",
+        "assets/css/footer-v2.css",
+        "assets/css/site.css"
+      ],
+      "bytes": 170961
+    },
+    "assets/css/optimized/page-404.css": {
+      "sources": [
+        "assets/css/pages/404.css",
+        "assets/css/banner-images.css"
+      ],
+      "bytes": 22209
+    },
+    "assets/css/optimized/page-about-us.css": {
+      "sources": [
+        "assets/css/pages/about-us.css",
+        "assets/css/banner-images.css"
+      ],
+      "bytes": 32012
+    },
+    "assets/css/optimized/page-abu-dhabi-mainland.css": {
+      "sources": [
+        "assets/css/pages/abu-dhabi-mainland.css",
+        "assets/css/banner-images.css"
+      ],
+      "bytes": 45314
+    },
+    "assets/css/optimized/page-adgm.css": {
+      "sources": [
+        "assets/css/pages/image-refresh.css",
+        "assets/css/pages/adgm.css",
+        "assets/css/banner-images.css"
+      ],
+      "bytes": 64360
+    },
+    "assets/css/optimized/page-ajman-free-zone-company-formation.css": {
+      "sources": [
+        "assets/css/pages/image-refresh.css",
+        "assets/css/pages/ajman-free-zone.css",
+        "assets/css/banner-images.css"
+      ],
+      "bytes": 59713
+    },
+    "assets/css/optimized/page-ajman-nuventures-company-formation.css": {
+      "sources": [
+        "assets/css/pages/image-refresh.css",
+        "assets/css/pages/ajman-nuventures.css",
+        "assets/css/banner-images.css"
+      ],
+      "bytes": 60342
+    },
+    "assets/css/optimized/page-ajman-offshore.css": {
+      "sources": [
+        "assets/css/pages/image-refresh.css",
+        "assets/css/pages/ajman-offshore.css",
+        "assets/css/banner-images.css"
+      ],
+      "bytes": 67686
+    },
+    "assets/css/optimized/theme-editorial.css": {
+      "sources": [
+        "assets/css/fonts/editorial.css",
+        "assets/css/vendor/bootstrap.min.css",
+        "assets/css/style.css",
+        "assets/css/responsive.css",
+        "assets/css/vendor/line-awesome.min.css",
+        "assets/css/footer-v2.css",
+        "assets/css/site.css"
+      ],
+      "bytes": 165441
+    },
+    "assets/css/optimized/page-bahrain-pricing.css": {
+      "sources": [
+        "assets/css/pages/pricing-suite.css",
+        "assets/css/banner-images.css"
+      ],
+      "bytes": 38374
+    },
+    "assets/css/optimized/page-bahrain.css": {
+      "sources": [
+        "assets/css/pages/bahrain-suite.css",
+        "assets/css/banner-images.css"
+      ],
+      "bytes": 35389
+    },
+    "assets/css/optimized/page-blogs-bahrain.css": {
+      "sources": [
+        "assets/css/pages/blogs-contact.css",
+        "assets/css/pages/blog-categories.css",
+        "assets/css/banner-images.css"
+      ],
+      "bytes": 39923
+    },
+    "assets/css/optimized/page-business-setup-uae.css": {
+      "sources": [
+        "assets/css/pages/business-setup-uae.css",
+        "assets/css/pages/enquiry-basic.css",
+        "assets/css/banner-images.css"
+      ],
+      "bytes": 47326
+    },
+    "assets/css/optimized/page-contact-us.css": {
+      "sources": [
+        "assets/css/pages/blogs-contact.css",
+        "assets/css/banner-images.css"
+      ],
+      "bytes": 37241
+    },
+    "assets/css/optimized/page-dafza.css": {
+      "sources": [
+        "assets/css/pages/dafza.css",
+        "assets/css/banner-images.css"
+      ],
+      "bytes": 55386
+    },
+    "assets/css/optimized/page-difc-company-formation.css": {
+      "sources": [
+        "assets/css/pages/difc.css",
+        "assets/css/banner-images.css"
+      ],
+      "bytes": 53207
+    },
+    "assets/css/optimized/page-dmcc.css": {
+      "sources": [
+        "assets/css/pages/dmcc.css",
+        "assets/css/banner-images.css"
+      ],
+      "bytes": 46546
+    },
+    "assets/css/optimized/page-dubai-mainland.css": {
+      "sources": [
+        "assets/css/pages/dubai-mainland.css",
+        "assets/css/pages/enquiry-basic.css",
+        "assets/css/banner-images.css"
+      ],
+      "bytes": 39644
+    },
+    "assets/css/optimized/page-dubai-silicon-oasis.css": {
+      "sources": [
+        "assets/css/pages/dso.css",
+        "assets/css/banner-images.css"
+      ],
+      "bytes": 51336
+    },
+    "assets/css/optimized/page-dubai-south.css": {
+      "sources": [
+        "assets/css/pages/image-refresh.css",
+        "assets/css/pages/dubai-south.css",
+        "assets/css/banner-images.css"
+      ],
+      "bytes": 60587
+    },
+    "assets/css/optimized/page-ifza.css": {
+      "sources": [
+        "assets/css/pages/image-refresh.css",
+        "assets/css/pages/ifza.css",
+        "assets/css/banner-images.css"
+      ],
+      "bytes": 60603
+    },
+    "assets/css/optimized/theme-home.css": {
+      "sources": [
+        "assets/css/fonts/full.css",
+        "assets/css/vendor/bootstrap.min.css",
+        "assets/css/vendor/swiper.min.css",
+        "assets/css/style.css",
+        "assets/css/responsive.css",
+        "assets/css/vendor/line-awesome.min.css",
+        "assets/css/footer-v2.css",
+        "assets/css/site.css"
+      ],
+      "bytes": 189237
+    },
+    "assets/css/optimized/page-index.css": {
+      "sources": [
+        "assets/css/pages/index.css",
+        "assets/css/banner-images.css"
+      ],
+      "bytes": 54058
+    },
+    "assets/css/optimized/page-jafza-company-formation.css": {
+      "sources": [
+        "assets/css/pages/image-refresh.css",
+        "assets/css/pages/jafza.css",
+        "assets/css/banner-images.css"
+      ],
+      "bytes": 60604
+    },
+    "assets/css/optimized/page-jafza-offshore.css": {
+      "sources": [
+        "assets/css/pages/image-refresh.css",
+        "assets/css/pages/jafza-offshore.css",
+        "assets/css/banner-images.css"
+      ],
+      "bytes": 75351
+    },
+    "assets/css/optimized/page-kezad-company-formation.css": {
+      "sources": [
+        "assets/css/pages/image-refresh.css",
+        "assets/css/pages/kezad.css",
+        "assets/css/banner-images.css"
+      ],
+      "bytes": 62585
+    },
+    "assets/css/optimized/page-masdar.css": {
+      "sources": [
+        "assets/css/pages/masdar.css",
+        "assets/css/banner-images.css"
+      ],
+      "bytes": 64623
+    },
+    "assets/css/optimized/page-meydan-free-zone-company-formation.css": {
+      "sources": [
+        "assets/css/pages/image-refresh.css",
+        "assets/css/pages/meydan.css",
+        "assets/css/banner-images.css"
+      ],
+      "bytes": 59304
+    },
+    "assets/css/optimized/page-pricing.css": {
+      "sources": [
+        "assets/css/pages/pricing-suite.css",
+        "assets/css/banner-images.css",
+        "assets/css/pages/pricing-overview.css"
+      ],
+      "bytes": 38584
+    },
+    "assets/css/optimized/page-privacy-policy.css": {
+      "sources": [
+        "assets/css/pages/privacy-policy.css",
+        "assets/css/banner-images.css"
+      ],
+      "bytes": 27732
+    },
+    "assets/css/optimized/page-rak-icc.css": {
+      "sources": [
+        "assets/css/pages/image-refresh.css",
+        "assets/css/pages/rak-icc.css",
+        "assets/css/banner-images.css"
+      ],
+      "bytes": 71204
+    },
+    "assets/css/optimized/page-rakez.css": {
+      "sources": [
+        "assets/css/pages/image-refresh.css",
+        "assets/css/pages/enquiry-basic.css",
+        "assets/css/banner-images.css"
+      ],
+      "bytes": 23857
+    },
+    "assets/css/optimized/page-saudi-arabia.css": {
+      "sources": [
+        "assets/css/pages/saudi-suite.css",
+        "assets/css/banner-images.css"
+      ],
+      "bytes": 34158
+    },
+    "assets/css/optimized/page-shams.css": {
+      "sources": [
+        "assets/css/pages/image-refresh.css",
+        "assets/css/pages/shams.css",
+        "assets/css/banner-images.css"
+      ],
+      "bytes": 58238
+    },
+    "assets/css/optimized/page-sharjah-mainland.css": {
+      "sources": [
+        "assets/css/pages/sharjah-mainland.css",
+        "assets/css/banner-images.css"
+      ],
+      "bytes": 45779
+    },
+    "assets/css/optimized/page-spc-free-zone-company-formation.css": {
+      "sources": [
+        "assets/css/pages/spc.css",
+        "assets/css/banner-images.css"
+      ],
+      "bytes": 48177
+    },
+    "assets/css/optimized/page-blog-bahrain-fintech-gcc-base.css": {
+      "sources": [
+        "assets/css/pages/blogs-contact.css",
+        "assets/css/pages/blog-detail.css",
+        "assets/css/banner-images.css"
+      ],
+      "bytes": 47697
+    },
+    "assets/css/optimized/page-blog-saudi-misa-licence-guide-2026.css": {
+      "sources": [
+        "assets/css/pages/blogs-contact.css",
+        "assets/css/pages/blog-detail.css",
+        "assets/css/banner-images.css",
+        "assets/css/pages/misa-licence-guide.css"
+      ],
+      "bytes": 50763
+    }
+  },
+  "pages": {
+    "services.html": {
+      "theme": "/assets/css/optimized/theme-standard.css?v=006640a63bfd",
+      "detail": "/assets/css/optimized/page-services.css?v=51f35a35990a",
+      "font_preloads": [
+        "/assets/fonts/montserrat-v31-c4f4a8cd0b.woff2",
+        "/assets/fonts/marcellus-v14-d28139d152.woff2",
+        "/assets/fonts/la-solid-900-site-6a1aa8681b82.woff2",
+        "/assets/fonts/la-brands-400-site-90e0eb579ded.woff2"
+      ]
+    },
+    "404.html": {
+      "theme": "/assets/css/optimized/theme-full.css?v=613f02e4b247",
+      "detail": "/assets/css/optimized/page-404.css?v=7c9ba283cbd4",
+      "font_preloads": [
+        "/assets/fonts/montserrat-v31-c4f4a8cd0b.woff2",
+        "/assets/fonts/marcellus-v14-d28139d152.woff2",
+        "/assets/fonts/la-solid-900-site-6a1aa8681b82.woff2",
+        "/assets/fonts/la-brands-400-site-90e0eb579ded.woff2"
+      ]
+    },
+    "about-us.html": {
+      "theme": "/assets/css/optimized/theme-full.css?v=613f02e4b247",
+      "detail": "/assets/css/optimized/page-about-us.css?v=d84b1a534dac",
+      "font_preloads": [
+        "/assets/fonts/montserrat-v31-c4f4a8cd0b.woff2",
+        "/assets/fonts/marcellus-v14-d28139d152.woff2",
+        "/assets/fonts/la-solid-900-site-6a1aa8681b82.woff2",
+        "/assets/fonts/la-brands-400-site-90e0eb579ded.woff2"
+      ]
+    },
+    "abu-dhabi-mainland.html": {
+      "theme": "/assets/css/optimized/theme-full.css?v=613f02e4b247",
+      "detail": "/assets/css/optimized/page-abu-dhabi-mainland.css?v=e4ea82cc662d",
+      "font_preloads": [
+        "/assets/fonts/montserrat-v31-c4f4a8cd0b.woff2",
+        "/assets/fonts/marcellus-v14-d28139d152.woff2",
+        "/assets/fonts/la-solid-900-site-6a1aa8681b82.woff2",
+        "/assets/fonts/la-brands-400-site-90e0eb579ded.woff2"
+      ]
+    },
+    "accounting-bookkeeping.html": {
+      "theme": "/assets/css/optimized/theme-standard.css?v=006640a63bfd",
+      "detail": "/assets/css/optimized/page-services.css?v=51f35a35990a",
+      "font_preloads": [
+        "/assets/fonts/montserrat-v31-c4f4a8cd0b.woff2",
+        "/assets/fonts/marcellus-v14-d28139d152.woff2",
+        "/assets/fonts/la-solid-900-site-6a1aa8681b82.woff2",
+        "/assets/fonts/la-brands-400-site-90e0eb579ded.woff2"
+      ]
+    },
+    "adgm.html": {
+      "theme": "/assets/css/optimized/theme-full.css?v=613f02e4b247",
+      "detail": "/assets/css/optimized/page-adgm.css?v=cb41ce38c5c3",
+      "font_preloads": [
+        "/assets/fonts/montserrat-v31-c4f4a8cd0b.woff2",
+        "/assets/fonts/marcellus-v14-d28139d152.woff2",
+        "/assets/fonts/la-solid-900-site-6a1aa8681b82.woff2",
+        "/assets/fonts/la-brands-400-site-90e0eb579ded.woff2"
+      ]
+    },
+    "ajman-free-zone-company-formation.html": {
+      "theme": "/assets/css/optimized/theme-full.css?v=613f02e4b247",
+      "detail": "/assets/css/optimized/page-ajman-free-zone-company-formation.css?v=552c84c0ae1e",
+      "font_preloads": [
+        "/assets/fonts/montserrat-v31-c4f4a8cd0b.woff2",
+        "/assets/fonts/marcellus-v14-d28139d152.woff2",
+        "/assets/fonts/la-solid-900-site-6a1aa8681b82.woff2",
+        "/assets/fonts/la-brands-400-site-90e0eb579ded.woff2"
+      ]
+    },
+    "ajman-nuventures-company-formation.html": {
+      "theme": "/assets/css/optimized/theme-full.css?v=613f02e4b247",
+      "detail": "/assets/css/optimized/page-ajman-nuventures-company-formation.css?v=d7f168467ed5",
+      "font_preloads": [
+        "/assets/fonts/montserrat-v31-c4f4a8cd0b.woff2",
+        "/assets/fonts/marcellus-v14-d28139d152.woff2",
+        "/assets/fonts/la-solid-900-site-6a1aa8681b82.woff2",
+        "/assets/fonts/la-brands-400-site-90e0eb579ded.woff2"
+      ]
+    },
+    "ajman-offshore.html": {
+      "theme": "/assets/css/optimized/theme-full.css?v=613f02e4b247",
+      "detail": "/assets/css/optimized/page-ajman-offshore.css?v=bf05c19c2f0a",
+      "font_preloads": [
+        "/assets/fonts/montserrat-v31-c4f4a8cd0b.woff2",
+        "/assets/fonts/marcellus-v14-d28139d152.woff2",
+        "/assets/fonts/la-solid-900-site-6a1aa8681b82.woff2",
+        "/assets/fonts/la-brands-400-site-90e0eb579ded.woff2"
+      ]
+    },
+    "bahrain-pricing.html": {
+      "theme": "/assets/css/optimized/theme-editorial.css?v=00737540593f",
+      "detail": "/assets/css/optimized/page-bahrain-pricing.css?v=bc591f733b50",
+      "font_preloads": [
+        "/assets/fonts/montserrat-v31-c4f4a8cd0b.woff2",
+        "/assets/fonts/marcellus-v14-d28139d152.woff2",
+        "/assets/fonts/la-solid-900-site-6a1aa8681b82.woff2",
+        "/assets/fonts/la-brands-400-site-90e0eb579ded.woff2"
+      ]
+    },
+    "bahrain.html": {
+      "theme": "/assets/css/optimized/theme-editorial.css?v=00737540593f",
+      "detail": "/assets/css/optimized/page-bahrain.css?v=89444c7a54e4",
+      "font_preloads": [
+        "/assets/fonts/montserrat-v31-c4f4a8cd0b.woff2",
+        "/assets/fonts/marcellus-v14-d28139d152.woff2",
+        "/assets/fonts/la-solid-900-site-6a1aa8681b82.woff2",
+        "/assets/fonts/la-brands-400-site-90e0eb579ded.woff2"
+      ]
+    },
+    "blogs-bahrain.html": {
+      "theme": "/assets/css/optimized/theme-full.css?v=613f02e4b247",
+      "detail": "/assets/css/optimized/page-blogs-bahrain.css?v=4c4002d06337",
+      "font_preloads": [
+        "/assets/fonts/montserrat-v31-c4f4a8cd0b.woff2",
+        "/assets/fonts/marcellus-v14-d28139d152.woff2",
+        "/assets/fonts/la-solid-900-site-6a1aa8681b82.woff2",
+        "/assets/fonts/la-brands-400-site-90e0eb579ded.woff2"
+      ]
+    },
+    "blogs-saudi-arabia.html": {
+      "theme": "/assets/css/optimized/theme-full.css?v=613f02e4b247",
+      "detail": "/assets/css/optimized/page-blogs-bahrain.css?v=4c4002d06337",
+      "font_preloads": [
+        "/assets/fonts/montserrat-v31-c4f4a8cd0b.woff2",
+        "/assets/fonts/marcellus-v14-d28139d152.woff2",
+        "/assets/fonts/la-solid-900-site-6a1aa8681b82.woff2",
+        "/assets/fonts/la-brands-400-site-90e0eb579ded.woff2"
+      ]
+    },
+    "blogs-uae.html": {
+      "theme": "/assets/css/optimized/theme-full.css?v=613f02e4b247",
+      "detail": "/assets/css/optimized/page-blogs-bahrain.css?v=4c4002d06337",
+      "font_preloads": [
+        "/assets/fonts/montserrat-v31-c4f4a8cd0b.woff2",
+        "/assets/fonts/marcellus-v14-d28139d152.woff2",
+        "/assets/fonts/la-solid-900-site-6a1aa8681b82.woff2",
+        "/assets/fonts/la-brands-400-site-90e0eb579ded.woff2"
+      ]
+    },
+    "blogs.html": {
+      "theme": "/assets/css/optimized/theme-full.css?v=613f02e4b247",
+      "detail": "/assets/css/optimized/page-blogs-bahrain.css?v=4c4002d06337",
+      "font_preloads": [
+        "/assets/fonts/montserrat-v31-c4f4a8cd0b.woff2",
+        "/assets/fonts/marcellus-v14-d28139d152.woff2",
+        "/assets/fonts/la-solid-900-site-6a1aa8681b82.woff2",
+        "/assets/fonts/la-brands-400-site-90e0eb579ded.woff2"
+      ]
+    },
+    "business-setup-uae.html": {
+      "theme": "/assets/css/optimized/theme-full.css?v=613f02e4b247",
+      "detail": "/assets/css/optimized/page-business-setup-uae.css?v=e822edbeaaf8",
+      "font_preloads": [
+        "/assets/fonts/montserrat-v31-c4f4a8cd0b.woff2",
+        "/assets/fonts/marcellus-v14-d28139d152.woff2",
+        "/assets/fonts/la-solid-900-site-6a1aa8681b82.woff2",
+        "/assets/fonts/la-brands-400-site-90e0eb579ded.woff2"
+      ]
+    },
+    "business-structuring.html": {
+      "theme": "/assets/css/optimized/theme-standard.css?v=006640a63bfd",
+      "detail": "/assets/css/optimized/page-services.css?v=51f35a35990a",
+      "font_preloads": [
+        "/assets/fonts/montserrat-v31-c4f4a8cd0b.woff2",
+        "/assets/fonts/marcellus-v14-d28139d152.woff2",
+        "/assets/fonts/la-solid-900-site-6a1aa8681b82.woff2",
+        "/assets/fonts/la-brands-400-site-90e0eb579ded.woff2"
+      ]
+    },
+    "business-support.html": {
+      "theme": "/assets/css/optimized/theme-standard.css?v=006640a63bfd",
+      "detail": "/assets/css/optimized/page-services.css?v=51f35a35990a",
+      "font_preloads": [
+        "/assets/fonts/montserrat-v31-c4f4a8cd0b.woff2",
+        "/assets/fonts/marcellus-v14-d28139d152.woff2",
+        "/assets/fonts/la-solid-900-site-6a1aa8681b82.woff2",
+        "/assets/fonts/la-brands-400-site-90e0eb579ded.woff2"
+      ]
+    },
+    "company-liquidation.html": {
+      "theme": "/assets/css/optimized/theme-standard.css?v=006640a63bfd",
+      "detail": "/assets/css/optimized/page-services.css?v=51f35a35990a",
+      "font_preloads": [
+        "/assets/fonts/montserrat-v31-c4f4a8cd0b.woff2",
+        "/assets/fonts/marcellus-v14-d28139d152.woff2",
+        "/assets/fonts/la-solid-900-site-6a1aa8681b82.woff2",
+        "/assets/fonts/la-brands-400-site-90e0eb579ded.woff2"
+      ]
+    },
+    "contact-us.html": {
+      "theme": "/assets/css/optimized/theme-full.css?v=613f02e4b247",
+      "detail": "/assets/css/optimized/page-contact-us.css?v=8a27472509b8",
+      "font_preloads": [
+        "/assets/fonts/montserrat-v31-c4f4a8cd0b.woff2",
+        "/assets/fonts/marcellus-v14-d28139d152.woff2",
+        "/assets/fonts/la-solid-900-site-6a1aa8681b82.woff2",
+        "/assets/fonts/la-brands-400-site-90e0eb579ded.woff2"
+      ]
+    },
+    "corporate-compliance.html": {
+      "theme": "/assets/css/optimized/theme-standard.css?v=006640a63bfd",
+      "detail": "/assets/css/optimized/page-services.css?v=51f35a35990a",
+      "font_preloads": [
+        "/assets/fonts/montserrat-v31-c4f4a8cd0b.woff2",
+        "/assets/fonts/marcellus-v14-d28139d152.woff2",
+        "/assets/fonts/la-solid-900-site-6a1aa8681b82.woff2",
+        "/assets/fonts/la-brands-400-site-90e0eb579ded.woff2"
+      ]
+    },
+    "dafza.html": {
+      "theme": "/assets/css/optimized/theme-full.css?v=613f02e4b247",
+      "detail": "/assets/css/optimized/page-dafza.css?v=9a62fe8eac2e",
+      "font_preloads": [
+        "/assets/fonts/montserrat-v31-c4f4a8cd0b.woff2",
+        "/assets/fonts/marcellus-v14-d28139d152.woff2",
+        "/assets/fonts/la-solid-900-site-6a1aa8681b82.woff2",
+        "/assets/fonts/la-brands-400-site-90e0eb579ded.woff2"
+      ]
+    },
+    "difc-company-formation.html": {
+      "theme": "/assets/css/optimized/theme-full.css?v=613f02e4b247",
+      "detail": "/assets/css/optimized/page-difc-company-formation.css?v=c4d0af643fdf",
+      "font_preloads": [
+        "/assets/fonts/montserrat-v31-c4f4a8cd0b.woff2",
+        "/assets/fonts/marcellus-v14-d28139d152.woff2",
+        "/assets/fonts/la-solid-900-site-6a1aa8681b82.woff2",
+        "/assets/fonts/la-brands-400-site-90e0eb579ded.woff2"
+      ]
+    },
+    "dmcc.html": {
+      "theme": "/assets/css/optimized/theme-full.css?v=613f02e4b247",
+      "detail": "/assets/css/optimized/page-dmcc.css?v=afc1a84ed7d6",
+      "font_preloads": [
+        "/assets/fonts/montserrat-v31-c4f4a8cd0b.woff2",
+        "/assets/fonts/marcellus-v14-d28139d152.woff2",
+        "/assets/fonts/la-solid-900-site-6a1aa8681b82.woff2",
+        "/assets/fonts/la-brands-400-site-90e0eb579ded.woff2"
+      ]
+    },
+    "dubai-mainland.html": {
+      "theme": "/assets/css/optimized/theme-full.css?v=613f02e4b247",
+      "detail": "/assets/css/optimized/page-dubai-mainland.css?v=cedfd7377f2e",
+      "font_preloads": [
+        "/assets/fonts/montserrat-v31-c4f4a8cd0b.woff2",
+        "/assets/fonts/marcellus-v14-d28139d152.woff2",
+        "/assets/fonts/la-solid-900-site-6a1aa8681b82.woff2",
+        "/assets/fonts/la-brands-400-site-90e0eb579ded.woff2"
+      ]
+    },
+    "dubai-silicon-oasis.html": {
+      "theme": "/assets/css/optimized/theme-full.css?v=613f02e4b247",
+      "detail": "/assets/css/optimized/page-dubai-silicon-oasis.css?v=68ea57d631b6",
+      "font_preloads": [
+        "/assets/fonts/montserrat-v31-c4f4a8cd0b.woff2",
+        "/assets/fonts/marcellus-v14-d28139d152.woff2",
+        "/assets/fonts/la-solid-900-site-6a1aa8681b82.woff2",
+        "/assets/fonts/la-brands-400-site-90e0eb579ded.woff2"
+      ]
+    },
+    "dubai-south.html": {
+      "theme": "/assets/css/optimized/theme-full.css?v=613f02e4b247",
+      "detail": "/assets/css/optimized/page-dubai-south.css?v=2b2e9d1db689",
+      "font_preloads": [
+        "/assets/fonts/montserrat-v31-c4f4a8cd0b.woff2",
+        "/assets/fonts/marcellus-v14-d28139d152.woff2",
+        "/assets/fonts/la-solid-900-site-6a1aa8681b82.woff2",
+        "/assets/fonts/la-brands-400-site-90e0eb579ded.woff2"
+      ]
+    },
+    "ifza.html": {
+      "theme": "/assets/css/optimized/theme-full.css?v=613f02e4b247",
+      "detail": "/assets/css/optimized/page-ifza.css?v=33bf769e0254",
+      "font_preloads": [
+        "/assets/fonts/montserrat-v31-c4f4a8cd0b.woff2",
+        "/assets/fonts/marcellus-v14-d28139d152.woff2",
+        "/assets/fonts/la-solid-900-site-6a1aa8681b82.woff2",
+        "/assets/fonts/la-brands-400-site-90e0eb579ded.woff2"
+      ]
+    },
+    "index.html": {
+      "theme": "/assets/css/optimized/theme-home.css?v=4895f4a452f0",
+      "detail": "/assets/css/optimized/page-index.css?v=2052202abed3",
+      "font_preloads": [
+        "/assets/fonts/montserrat-v31-c4f4a8cd0b.woff2",
+        "/assets/fonts/marcellus-v14-d28139d152.woff2",
+        "/assets/fonts/la-solid-900-site-6a1aa8681b82.woff2",
+        "/assets/fonts/la-brands-400-site-90e0eb579ded.woff2"
+      ]
+    },
+    "jafza-company-formation.html": {
+      "theme": "/assets/css/optimized/theme-full.css?v=613f02e4b247",
+      "detail": "/assets/css/optimized/page-jafza-company-formation.css?v=f58e5854e655",
+      "font_preloads": [
+        "/assets/fonts/montserrat-v31-c4f4a8cd0b.woff2",
+        "/assets/fonts/marcellus-v14-d28139d152.woff2",
+        "/assets/fonts/la-solid-900-site-6a1aa8681b82.woff2",
+        "/assets/fonts/la-brands-400-site-90e0eb579ded.woff2"
+      ]
+    },
+    "jafza-offshore.html": {
+      "theme": "/assets/css/optimized/theme-full.css?v=613f02e4b247",
+      "detail": "/assets/css/optimized/page-jafza-offshore.css?v=2f12c6e5014a",
+      "font_preloads": [
+        "/assets/fonts/montserrat-v31-c4f4a8cd0b.woff2",
+        "/assets/fonts/marcellus-v14-d28139d152.woff2",
+        "/assets/fonts/la-solid-900-site-6a1aa8681b82.woff2",
+        "/assets/fonts/la-brands-400-site-90e0eb579ded.woff2"
+      ]
+    },
+    "kezad-company-formation.html": {
+      "theme": "/assets/css/optimized/theme-full.css?v=613f02e4b247",
+      "detail": "/assets/css/optimized/page-kezad-company-formation.css?v=8c4e1975c6e3",
+      "font_preloads": [
+        "/assets/fonts/montserrat-v31-c4f4a8cd0b.woff2",
+        "/assets/fonts/marcellus-v14-d28139d152.woff2",
+        "/assets/fonts/la-solid-900-site-6a1aa8681b82.woff2",
+        "/assets/fonts/la-brands-400-site-90e0eb579ded.woff2"
+      ]
+    },
+    "masdar.html": {
+      "theme": "/assets/css/optimized/theme-full.css?v=613f02e4b247",
+      "detail": "/assets/css/optimized/page-masdar.css?v=6a08b8469588",
+      "font_preloads": [
+        "/assets/fonts/montserrat-v31-c4f4a8cd0b.woff2",
+        "/assets/fonts/marcellus-v14-d28139d152.woff2",
+        "/assets/fonts/la-solid-900-site-6a1aa8681b82.woff2",
+        "/assets/fonts/la-brands-400-site-90e0eb579ded.woff2"
+      ]
+    },
+    "meydan-free-zone-company-formation.html": {
+      "theme": "/assets/css/optimized/theme-full.css?v=613f02e4b247",
+      "detail": "/assets/css/optimized/page-meydan-free-zone-company-formation.css?v=acdc868c5f65",
+      "font_preloads": [
+        "/assets/fonts/montserrat-v31-c4f4a8cd0b.woff2",
+        "/assets/fonts/marcellus-v14-d28139d152.woff2",
+        "/assets/fonts/la-solid-900-site-6a1aa8681b82.woff2",
+        "/assets/fonts/la-brands-400-site-90e0eb579ded.woff2"
+      ]
+    },
+    "pricing.html": {
+      "theme": "/assets/css/optimized/theme-editorial.css?v=00737540593f",
+      "detail": "/assets/css/optimized/page-pricing.css?v=dcacc14fe52f",
+      "font_preloads": [
+        "/assets/fonts/montserrat-v31-c4f4a8cd0b.woff2",
+        "/assets/fonts/marcellus-v14-d28139d152.woff2",
+        "/assets/fonts/la-solid-900-site-6a1aa8681b82.woff2",
+        "/assets/fonts/la-brands-400-site-90e0eb579ded.woff2"
+      ]
+    },
+    "privacy-policy.html": {
+      "theme": "/assets/css/optimized/theme-full.css?v=613f02e4b247",
+      "detail": "/assets/css/optimized/page-privacy-policy.css?v=cd0495f33a68",
+      "font_preloads": [
+        "/assets/fonts/montserrat-v31-c4f4a8cd0b.woff2",
+        "/assets/fonts/marcellus-v14-d28139d152.woff2",
+        "/assets/fonts/la-solid-900-site-6a1aa8681b82.woff2",
+        "/assets/fonts/la-brands-400-site-90e0eb579ded.woff2"
+      ]
+    },
+    "pro-government-services.html": {
+      "theme": "/assets/css/optimized/theme-standard.css?v=006640a63bfd",
+      "detail": "/assets/css/optimized/page-services.css?v=51f35a35990a",
+      "font_preloads": [
+        "/assets/fonts/montserrat-v31-c4f4a8cd0b.woff2",
+        "/assets/fonts/marcellus-v14-d28139d152.woff2",
+        "/assets/fonts/la-solid-900-site-6a1aa8681b82.woff2",
+        "/assets/fonts/la-brands-400-site-90e0eb579ded.woff2"
+      ]
+    },
+    "rak-icc.html": {
+      "theme": "/assets/css/optimized/theme-full.css?v=613f02e4b247",
+      "detail": "/assets/css/optimized/page-rak-icc.css?v=d9487165038c",
+      "font_preloads": [
+        "/assets/fonts/montserrat-v31-c4f4a8cd0b.woff2",
+        "/assets/fonts/marcellus-v14-d28139d152.woff2",
+        "/assets/fonts/la-solid-900-site-6a1aa8681b82.woff2",
+        "/assets/fonts/la-brands-400-site-90e0eb579ded.woff2"
+      ]
+    },
+    "rakez.html": {
+      "theme": "/assets/css/optimized/theme-full.css?v=613f02e4b247",
+      "detail": "/assets/css/optimized/page-rakez.css?v=6986e91f47d2",
+      "font_preloads": [
+        "/assets/fonts/montserrat-v31-c4f4a8cd0b.woff2",
+        "/assets/fonts/marcellus-v14-d28139d152.woff2",
+        "/assets/fonts/la-solid-900-site-6a1aa8681b82.woff2",
+        "/assets/fonts/la-brands-400-site-90e0eb579ded.woff2"
+      ]
+    },
+    "refund-cancellation-policy.html": {
+      "theme": "/assets/css/optimized/theme-full.css?v=613f02e4b247",
+      "detail": "/assets/css/optimized/page-privacy-policy.css?v=cd0495f33a68",
+      "font_preloads": [
+        "/assets/fonts/montserrat-v31-c4f4a8cd0b.woff2",
+        "/assets/fonts/marcellus-v14-d28139d152.woff2",
+        "/assets/fonts/la-solid-900-site-6a1aa8681b82.woff2",
+        "/assets/fonts/la-brands-400-site-90e0eb579ded.woff2"
+      ]
+    },
+    "saudi-arabia-pricing.html": {
+      "theme": "/assets/css/optimized/theme-editorial.css?v=00737540593f",
+      "detail": "/assets/css/optimized/page-bahrain-pricing.css?v=bc591f733b50",
+      "font_preloads": [
+        "/assets/fonts/montserrat-v31-c4f4a8cd0b.woff2",
+        "/assets/fonts/marcellus-v14-d28139d152.woff2",
+        "/assets/fonts/la-solid-900-site-6a1aa8681b82.woff2",
+        "/assets/fonts/la-brands-400-site-90e0eb579ded.woff2"
+      ]
+    },
+    "saudi-arabia.html": {
+      "theme": "/assets/css/optimized/theme-editorial.css?v=00737540593f",
+      "detail": "/assets/css/optimized/page-saudi-arabia.css?v=023390540fa0",
+      "font_preloads": [
+        "/assets/fonts/montserrat-v31-c4f4a8cd0b.woff2",
+        "/assets/fonts/marcellus-v14-d28139d152.woff2",
+        "/assets/fonts/la-solid-900-site-6a1aa8681b82.woff2",
+        "/assets/fonts/la-brands-400-site-90e0eb579ded.woff2"
+      ]
+    },
+    "shams.html": {
+      "theme": "/assets/css/optimized/theme-full.css?v=613f02e4b247",
+      "detail": "/assets/css/optimized/page-shams.css?v=31c145ae182b",
+      "font_preloads": [
+        "/assets/fonts/montserrat-v31-c4f4a8cd0b.woff2",
+        "/assets/fonts/marcellus-v14-d28139d152.woff2",
+        "/assets/fonts/la-solid-900-site-6a1aa8681b82.woff2",
+        "/assets/fonts/la-brands-400-site-90e0eb579ded.woff2"
+      ]
+    },
+    "sharjah-mainland.html": {
+      "theme": "/assets/css/optimized/theme-full.css?v=613f02e4b247",
+      "detail": "/assets/css/optimized/page-sharjah-mainland.css?v=049619a6d9cf",
+      "font_preloads": [
+        "/assets/fonts/montserrat-v31-c4f4a8cd0b.woff2",
+        "/assets/fonts/marcellus-v14-d28139d152.woff2",
+        "/assets/fonts/la-solid-900-site-6a1aa8681b82.woff2",
+        "/assets/fonts/la-brands-400-site-90e0eb579ded.woff2"
+      ]
+    },
+    "spc-free-zone-company-formation.html": {
+      "theme": "/assets/css/optimized/theme-full.css?v=613f02e4b247",
+      "detail": "/assets/css/optimized/page-spc-free-zone-company-formation.css?v=9724f9995fde",
+      "font_preloads": [
+        "/assets/fonts/montserrat-v31-c4f4a8cd0b.woff2",
+        "/assets/fonts/marcellus-v14-d28139d152.woff2",
+        "/assets/fonts/la-solid-900-site-6a1aa8681b82.woff2",
+        "/assets/fonts/la-brands-400-site-90e0eb579ded.woff2"
+      ]
+    },
+    "terms-and-conditions.html": {
+      "theme": "/assets/css/optimized/theme-full.css?v=613f02e4b247",
+      "detail": "/assets/css/optimized/page-privacy-policy.css?v=cd0495f33a68",
+      "font_preloads": [
+        "/assets/fonts/montserrat-v31-c4f4a8cd0b.woff2",
+        "/assets/fonts/marcellus-v14-d28139d152.woff2",
+        "/assets/fonts/la-solid-900-site-6a1aa8681b82.woff2",
+        "/assets/fonts/la-brands-400-site-90e0eb579ded.woff2"
+      ]
+    },
+    "uae-free-zone-pricing.html": {
+      "theme": "/assets/css/optimized/theme-editorial.css?v=00737540593f",
+      "detail": "/assets/css/optimized/page-bahrain-pricing.css?v=bc591f733b50",
+      "font_preloads": [
+        "/assets/fonts/montserrat-v31-c4f4a8cd0b.woff2",
+        "/assets/fonts/marcellus-v14-d28139d152.woff2",
+        "/assets/fonts/la-solid-900-site-6a1aa8681b82.woff2",
+        "/assets/fonts/la-brands-400-site-90e0eb579ded.woff2"
+      ]
+    },
+    "uae-mainland-pricing.html": {
+      "theme": "/assets/css/optimized/theme-editorial.css?v=00737540593f",
+      "detail": "/assets/css/optimized/page-bahrain-pricing.css?v=bc591f733b50",
+      "font_preloads": [
+        "/assets/fonts/montserrat-v31-c4f4a8cd0b.woff2",
+        "/assets/fonts/marcellus-v14-d28139d152.woff2",
+        "/assets/fonts/la-solid-900-site-6a1aa8681b82.woff2",
+        "/assets/fonts/la-brands-400-site-90e0eb579ded.woff2"
+      ]
+    },
+    "uae-offshore-pricing.html": {
+      "theme": "/assets/css/optimized/theme-editorial.css?v=00737540593f",
+      "detail": "/assets/css/optimized/page-bahrain-pricing.css?v=bc591f733b50",
+      "font_preloads": [
+        "/assets/fonts/montserrat-v31-c4f4a8cd0b.woff2",
+        "/assets/fonts/marcellus-v14-d28139d152.woff2",
+        "/assets/fonts/la-solid-900-site-6a1aa8681b82.woff2",
+        "/assets/fonts/la-brands-400-site-90e0eb579ded.woff2"
+      ]
+    },
+    "blog/bahrain-fintech-gcc-base.html": {
+      "theme": "/assets/css/optimized/theme-standard.css?v=006640a63bfd",
+      "detail": "/assets/css/optimized/page-blog-bahrain-fintech-gcc-base.css?v=8f2f661edd16",
+      "font_preloads": [
+        "/assets/fonts/montserrat-v31-c4f4a8cd0b.woff2",
+        "/assets/fonts/marcellus-v14-d28139d152.woff2",
+        "/assets/fonts/la-solid-900-site-6a1aa8681b82.woff2",
+        "/assets/fonts/la-brands-400-site-90e0eb579ded.woff2"
+      ]
+    },
+    "blog/misa-license-operational-readiness.html": {
+      "theme": "/assets/css/optimized/theme-standard.css?v=006640a63bfd",
+      "detail": "/assets/css/optimized/page-blog-bahrain-fintech-gcc-base.css?v=8f2f661edd16",
+      "font_preloads": [
+        "/assets/fonts/montserrat-v31-c4f4a8cd0b.woff2",
+        "/assets/fonts/marcellus-v14-d28139d152.woff2",
+        "/assets/fonts/la-solid-900-site-6a1aa8681b82.woff2",
+        "/assets/fonts/la-brands-400-site-90e0eb579ded.woff2"
+      ]
+    },
+    "blog/sama-licensing-fintech.html": {
+      "theme": "/assets/css/optimized/theme-standard.css?v=006640a63bfd",
+      "detail": "/assets/css/optimized/page-blog-bahrain-fintech-gcc-base.css?v=8f2f661edd16",
+      "font_preloads": [
+        "/assets/fonts/montserrat-v31-c4f4a8cd0b.woff2",
+        "/assets/fonts/marcellus-v14-d28139d152.woff2",
+        "/assets/fonts/la-solid-900-site-6a1aa8681b82.woff2",
+        "/assets/fonts/la-brands-400-site-90e0eb579ded.woff2"
+      ]
+    },
+    "blog/saudi-ai-market-entry.html": {
+      "theme": "/assets/css/optimized/theme-standard.css?v=006640a63bfd",
+      "detail": "/assets/css/optimized/page-blog-bahrain-fintech-gcc-base.css?v=8f2f661edd16",
+      "font_preloads": [
+        "/assets/fonts/montserrat-v31-c4f4a8cd0b.woff2",
+        "/assets/fonts/marcellus-v14-d28139d152.woff2",
+        "/assets/fonts/la-solid-900-site-6a1aa8681b82.woff2",
+        "/assets/fonts/la-brands-400-site-90e0eb579ded.woff2"
+      ]
+    },
+    "blog/saudi-entry-strategic-decisions.html": {
+      "theme": "/assets/css/optimized/theme-standard.css?v=006640a63bfd",
+      "detail": "/assets/css/optimized/page-blog-bahrain-fintech-gcc-base.css?v=8f2f661edd16",
+      "font_preloads": [
+        "/assets/fonts/montserrat-v31-c4f4a8cd0b.woff2",
+        "/assets/fonts/marcellus-v14-d28139d152.woff2",
+        "/assets/fonts/la-solid-900-site-6a1aa8681b82.woff2",
+        "/assets/fonts/la-brands-400-site-90e0eb579ded.woff2"
+      ]
+    },
+    "blog/saudi-nitaqat-2026.html": {
+      "theme": "/assets/css/optimized/theme-standard.css?v=006640a63bfd",
+      "detail": "/assets/css/optimized/page-blog-bahrain-fintech-gcc-base.css?v=8f2f661edd16",
+      "font_preloads": [
+        "/assets/fonts/montserrat-v31-c4f4a8cd0b.woff2",
+        "/assets/fonts/marcellus-v14-d28139d152.woff2",
+        "/assets/fonts/la-solid-900-site-6a1aa8681b82.woff2",
+        "/assets/fonts/la-brands-400-site-90e0eb579ded.woff2"
+      ]
+    },
+    "blog/saudi-trading-foreign-investor.html": {
+      "theme": "/assets/css/optimized/theme-standard.css?v=006640a63bfd",
+      "detail": "/assets/css/optimized/page-blog-bahrain-fintech-gcc-base.css?v=8f2f661edd16",
+      "font_preloads": [
+        "/assets/fonts/montserrat-v31-c4f4a8cd0b.woff2",
+        "/assets/fonts/marcellus-v14-d28139d152.woff2",
+        "/assets/fonts/la-solid-900-site-6a1aa8681b82.woff2",
+        "/assets/fonts/la-brands-400-site-90e0eb579ded.woff2"
+      ]
+    },
+    "blog/saudi-transport-tga-license.html": {
+      "theme": "/assets/css/optimized/theme-standard.css?v=006640a63bfd",
+      "detail": "/assets/css/optimized/page-blog-bahrain-fintech-gcc-base.css?v=8f2f661edd16",
+      "font_preloads": [
+        "/assets/fonts/montserrat-v31-c4f4a8cd0b.woff2",
+        "/assets/fonts/marcellus-v14-d28139d152.woff2",
+        "/assets/fonts/la-solid-900-site-6a1aa8681b82.woff2",
+        "/assets/fonts/la-brands-400-site-90e0eb579ded.woff2"
+      ]
+    },
+    "blog/uae-golden-residency-2026.html": {
+      "theme": "/assets/css/optimized/theme-standard.css?v=006640a63bfd",
+      "detail": "/assets/css/optimized/page-blog-bahrain-fintech-gcc-base.css?v=8f2f661edd16",
+      "font_preloads": [
+        "/assets/fonts/montserrat-v31-c4f4a8cd0b.woff2",
+        "/assets/fonts/marcellus-v14-d28139d152.woff2",
+        "/assets/fonts/la-solid-900-site-6a1aa8681b82.woff2",
+        "/assets/fonts/la-brands-400-site-90e0eb579ded.woff2"
+      ]
+    },
+    "blog/saudi-misa-licence-guide-2026.html": {
+      "theme": "/assets/css/optimized/theme-standard.css?v=006640a63bfd",
+      "detail": "/assets/css/optimized/page-blog-saudi-misa-licence-guide-2026.css?v=7bfc0d5b74a5",
+      "font_preloads": [
+        "/assets/fonts/montserrat-v31-c4f4a8cd0b.woff2",
+        "/assets/fonts/marcellus-v14-d28139d152.woff2",
+        "/assets/fonts/la-solid-900-site-6a1aa8681b82.woff2",
+        "/assets/fonts/la-brands-400-site-90e0eb579ded.woff2"
+      ]
+    }
+  }
+}

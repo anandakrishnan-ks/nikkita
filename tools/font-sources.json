@@ -1,0 +1,108 @@
+{
+  "description": "Exact Google Fonts WOFF2 files and face declarations used by the original pages; no typography or weight matching changes.",
+  "stylesheets": {
+    "editorial": {
+      "google_stylesheet": "https://fonts.googleapis.com/css2?family=Marcellus&family=Montserrat:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap",
+      "source": "assets/css/fonts/editorial.css"
+    },
+    "full": {
+      "google_stylesheet": "https://fonts.googleapis.com/css2?family=Marcellus&family=Montserrat:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;1,100;1,500&display=swap",
+      "source": "assets/css/fonts/full.css"
+    },
+    "standard": {
+      "google_stylesheet": "https://fonts.googleapis.com/css2?family=Marcellus&family=Montserrat:wght@400;500;600;700&display=swap",
+      "source": "assets/css/fonts/standard.css"
+    }
+  },
+  "fonts": {
+    "https://fonts.gstatic.com/s/marcellus/v14/wEO_EBrOk8hQLDvIAF81WPoK_kgXiYvO.woff2": {
+      "path": "assets/fonts/marcellus-v14-20b8a92f35.woff2",
+      "sha256": "75505cecfbcb401d3c012ccaca95b7ef39d156fc88c4dff23ab0b867d8e5fe64",
+      "bytes": 8660
+    },
+    "https://fonts.gstatic.com/s/marcellus/v14/wEO_EBrOk8hQLDvIAF81VvoK_kgXiQ.woff2": {
+      "path": "assets/fonts/marcellus-v14-d28139d152.woff2",
+      "sha256": "be9d4883e7f45ed729a83c255d68ea7329fa84fefe84ce44cf1668792a628c3a",
+      "bytes": 14272
+    },
+    "https://fonts.gstatic.com/s/montserrat/v31/JTUFjIg1_i6t8kCHKm459Wx7xQYXK0vOoz6jq6R9WXV0ppC8MLnbtrVK.woff2": {
+      "path": "assets/fonts/montserrat-v31-b89ed4b34a.woff2",
+      "sha256": "de62e14f544d946b062349e746928dca21638f6738b7e69679f93aaf62180c51",
+      "bytes": 9804
+    },
+    "https://fonts.gstatic.com/s/montserrat/v31/JTUFjIg1_i6t8kCHKm459Wx7xQYXK0vOoz6jq6R9WXx0ppC8MLnbtrVK.woff2": {
+      "path": "assets/fonts/montserrat-v31-255124378e.woff2",
+      "sha256": "963621cf4b21ec1f7c4964cd59bfa3d1af03b63bd8de37102dfb34b00bd1bf57",
+      "bytes": 8892
+    },
+    "https://fonts.gstatic.com/s/montserrat/v31/JTUFjIg1_i6t8kCHKm459Wx7xQYXK0vOoz6jq6R9WXd0ppC8MLnbtrVK.woff2": {
+      "path": "assets/fonts/montserrat-v31-f6026212d6.woff2",
+      "sha256": "1556cf59748ff24a80e710a7ad488afc1cb3c298e5cbfd1a41c4648f1f76103e",
+      "bytes": 5700
+    },
+    "https://fonts.gstatic.com/s/montserrat/v31/JTUFjIg1_i6t8kCHKm459Wx7xQYXK0vOoz6jq6R9WXZ0ppC8MLnbtrVK.woff2": {
+      "path": "assets/fonts/montserrat-v31-ad68d8772d.woff2",
+      "sha256": "6a4e3476f31de67fae1d53e014c9c5059e088d2231a51339f72e6dad514a3224",
+      "bytes": 31400
+    },
+    "https://fonts.gstatic.com/s/montserrat/v31/JTUFjIg1_i6t8kCHKm459Wx7xQYXK0vOoz6jq6R9WXh0ppC8MLnbtg.woff2": {
+      "path": "assets/fonts/montserrat-v31-9c2e570ad1.woff2",
+      "sha256": "2ff9d27a082a0c711296e8c6faf3b6b8d7add776bc5ccca1d7b7062de4dcf0f6",
+      "bytes": 16940
+    },
+    "https://fonts.gstatic.com/s/montserrat/v31/JTUSjIg1_i6t8kCHKm459WRhyyTh89ZNpQ.woff2": {
+      "path": "assets/fonts/montserrat-v31-7744a5a46d.woff2",
+      "sha256": "744830a0e77dd14dd543a4230d6e3ce67ca961634074b5d536ebafc66c732301",
+      "bytes": 24072
+    },
+    "https://fonts.gstatic.com/s/montserrat/v31/JTUSjIg1_i6t8kCHKm459W1hyyTh89ZNpQ.woff2": {
+      "path": "assets/fonts/montserrat-v31-3ac7574859.woff2",
+      "sha256": "0b00fbd6edcc84cd5f77364bbeb06b75ed263c740061eba34511f1e2ac1a82d3",
+      "bytes": 21492
+    },
+    "https://fonts.gstatic.com/s/montserrat/v31/JTUSjIg1_i6t8kCHKm459WZhyyTh89ZNpQ.woff2": {
+      "path": "assets/fonts/montserrat-v31-155bc5d4aa.woff2",
+      "sha256": "9e2672d100bc36a37073fb250abfaa7394f5151bf5dda3f4d5fc281345eb391b",
+      "bytes": 10620
+    },
+    "https://fonts.gstatic.com/s/montserrat/v31/JTUSjIg1_i6t8kCHKm459WdhyyTh89ZNpQ.woff2": {
+      "path": "assets/fonts/montserrat-v31-a42b6e465d.woff2",
+      "sha256": "920711de9ae96c18970fa4faca73cd302b93ac5ed57ebeb6bfec2ddeff930082",
+      "bytes": 68224
+    },
+    "https://fonts.gstatic.com/s/montserrat/v31/JTUSjIg1_i6t8kCHKm459WlhyyTh89Y.woff2": {
+      "path": "assets/fonts/montserrat-v31-c4f4a8cd0b.woff2",
+      "sha256": "6438d7b8ea9c7c3992d5e2fd2afdb1ff948570a3ef0bedae76247b51632960ba",
+      "bytes": 35508
+    },
+    "https://fonts.gstatic.com/s/montserrat/v31/JTUQjIg1_i6t8kCHKm459WxRxC7m0dR9pBOi.woff2": {
+      "path": "assets/fonts/montserrat-v31-608356dc8b.woff2",
+      "sha256": "808a01b5d7687964a502985d91a0e71e27b083f47818d10d043124e43b69145c",
+      "bytes": 24412
+    },
+    "https://fonts.gstatic.com/s/montserrat/v31/JTUQjIg1_i6t8kCHKm459WxRzS7m0dR9pBOi.woff2": {
+      "path": "assets/fonts/montserrat-v31-1c280ada62.woff2",
+      "sha256": "f5d7590130e41b690f54f7ef3fce87535ae14a5a79d45fc03f5945d6d04fc45c",
+      "bytes": 22224
+    },
+    "https://fonts.gstatic.com/s/montserrat/v31/JTUQjIg1_i6t8kCHKm459WxRxi7m0dR9pBOi.woff2": {
+      "path": "assets/fonts/montserrat-v31-459fcdca29.woff2",
+      "sha256": "e092b22aadd0541b776d68417eb98d2ebda13e310ea8d227f6133673a17b124e",
+      "bytes": 11472
+    },
+    "https://fonts.gstatic.com/s/montserrat/v31/JTUQjIg1_i6t8kCHKm459WxRxy7m0dR9pBOi.woff2": {
+      "path": "assets/fonts/montserrat-v31-48dd061732.woff2",
+      "sha256": "30cf10b2e32e189a39ee3ae4e241ab281c5224046d673ad7f767758ce62f6eff",
+      "bytes": 72452
+    },
+    "https://fonts.gstatic.com/s/montserrat/v31/JTUQjIg1_i6t8kCHKm459WxRyS7m0dR9pA.woff2": {
+      "path": "assets/fonts/montserrat-v31-c8bc5b32b7.woff2",
+      "sha256": "86589d0b59b311712c3cbaac0b94eb054ecda4be7b52d695588548e4754b3165",
+      "bytes": 37120
+    }
+  },
+  "licenses": [
+    "assets/fonts/licenses/montserrat-OFL.txt",
+    "assets/fonts/licenses/marcellus-OFL.txt"
+  ]
+}

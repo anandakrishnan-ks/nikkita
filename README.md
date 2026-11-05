@@ -4,7 +4,7 @@ Static HTML, CSS and JavaScript, with PHP for enquiry delivery and Apache
 `.htaccess` rules for clean URLs and historical redirects. No build is required.
 
 Live website: [nikkiadvisory.com](https://nikkiadvisory.com/). The current catalog
-contains 57 canonical public pages, including nine blog articles, plus the custom
+contains 56 canonical public pages, including nine blog articles, plus the custom
 404 page. The repository includes the website source, responsive assets, enquiry
 delivery code, SEO tooling and maintenance documentation.
 
@@ -16,7 +16,6 @@ prepared plan; its proposed changes have not been implemented.
 ```text
 web/
 ├── index.html, about-us.html, contact-us.html, ...
-├── services.html
 ├── accounting-bookkeeping.html
 ├── business-structuring.html
 ├── business-support.html
@@ -66,7 +65,6 @@ root-level pages:
 
 | Public URL | Source |
 | --- | --- |
-| `/services` | `services.html` |
 | `/accounting-bookkeeping` | `accounting-bookkeeping.html` |
 | `/business-structuring` | `business-structuring.html` |
 | `/business-support` | `business-support.html` |
@@ -75,7 +73,8 @@ root-level pages:
 | `/pro-government-services` | `pro-government-services.html` |
 
 The `blog/` directory, article filenames, content and public blog URLs remain
-unchanged. Older `/services/<service>/` and service `index.html` URLs redirect to
+unchanged. The removed services overview redirects to the service section on the homepage;
+the header dropdown links directly to each service. Older `/services/<service>/` and service `index.html` URLs redirect to
 the root-level URLs above. Moved static asset URLs redirect to their new locations; the browser's
 implicit `/favicon.ico` request returns the same Nikki icon used in page metadata.
 Root Apple touch-icon requests also resolve to the existing branded Apple icon.
@@ -103,6 +102,41 @@ All live forms submit through `assets/js/enquiry-forms.js` to
 submission status and form reset share this handler. Page scripts retain CTA
 and form-start tracking.
 
+The complete [form audit](tools/form-audit-report.md) covers 40 page forms and
+the shared consultation popup on all 59 HTML pages. Browser and PHP email policies
+reject malformed addresses and 64 explicit provider typos, showing a correction
+the visitor can choose. They preserve the local part, trim outer whitespace and
+lowercase the domain; unfamiliar business domains are accepted without fuzzy
+matching. These checks do not prove that a mailbox exists. Email suggestions are
+never applied automatically.
+
+`assets/mail/form-rules.json` mirrors required fields, consent checkboxes and
+allowed selections for every form. When changing fields, review the forms, run
+`python3 tools/audit-forms.py --write-rules`, and commit the reviewed rules with
+the HTML. Keep `assets/js/email-validation.js` and
+`assets/mail/email-validation.php` aligned using `audit-email-validation.py`.
+Both shared form stylesheets load on every page, including pages whose only
+form is the runtime popup. Generated page bundles exclude `enquiry-forms.css`;
+`node tools/build-performance.mjs` preserves its standalone link.
+
+Every form locks while sending and after confirmed success. The PHP endpoint
+also locks identical validated enquiry content and remembers SMTP acceptance
+for ten minutes, preventing duplicate staff/customer notifications on retries
+and concurrent requests. It keeps only content hashes and timestamps in a private
+directory under PHP's system temporary directory, which must be writable. This
+uses the existing single-host PHP deployment; multiple independent mail servers
+would need shared receipt storage. No database or CRM lead store exists in this
+checkout; the accepted staff email remains the enquiry record.
+
+Focused checks (mail and CAPTCHA are local fixtures/mocks):
+
+```sh
+python3 tools/audit-forms.py
+python3 tools/audit-email-validation.py --php /path/to/php
+python3 tools/audit-enquiry-delivery.py --php /path/to/php
+python3 tools/audit-form-browser.py --base-url http://127.0.0.1:8765
+```
+
 The endpoint requires PHP 8+, cURL, OpenSSL and SMTP access. Its configuration
 loads `../nikki-mail-config.php`, or the file specified by `NIKKI_PRIVATE_CONFIG`.
 Keep this private file outside `public_html/` with owner-only permissions:
@@ -119,6 +153,100 @@ return [
 The default SMTP server is `smtpout.secureserver.net`, SSL port 465. Override
 `smtp_host`, `smtp_port` and `smtp_encryption` in the private file if the mailbox
 uses different settings. The reCAPTCHA key must allow `nikkiadvisory.com`.
+
+The browser starts loading reCAPTCHA when a visitor first types into a form;
+opening or focusing a form does not load it. A fresh token is requested only at
+submission. Script readiness and token execution each have a 10-second limit,
+and the delivery request has a 45-second limit. Failures retain entered details;
+an interrupted delivery is reported as unconfirmed and is never retried automatically.
+
+Success still requires the SMTP server to accept the staff enquiry. LiteSpeed
+and PHP-FPM finish the JSON response at that point, then send the optional
+customer acknowledgement using the same authenticated TLS connection. Other
+PHP servers also reuse that connection, with the acknowledgement before the
+final response. SMTP connection and command waits are bounded at 10 seconds
+(PHPMailer allows twice the command limit for the final DATA response).
+The `Server-Timing` response header exposes verification and staff-delivery
+durations without including enquiry data. Background response completion uses
+the native [PHP-FPM](https://www.php.net/manual/en/function.fastcgi-finish-request.php)
+or [LiteSpeed](https://docs.litespeedtech.com/lsws/extapp/php/changelog/) hook when available.
+
+Run the delivery regression test with a PHP 8+ CLI that has cURL and OpenSSL:
+
+```sh
+python3 tools/audit-enquiry-delivery.py --php /path/to/php
+```
+
+It uses the real bundled PHPMailer against a temporary local TLS SMTP capture,
+with fake CAPTCHA and response-finishing hooks. It checks connection reuse,
+recipient isolation, acknowledgement failure, rejection and timeout behavior.
+No production configuration is loaded and no email leaves the local capture.
+
+## Visitor privacy and consultation components
+
+`assets/js/privacy-consent.js` owns consent state and tracking. It runs before
+page scripts and defaults optional categories to off. The essential
+`nikki_cookie_consent` cookie/localStorage record lasts 180 days. Google Analytics
+loads only with analytics permission. The retained GTM container requires both
+analytics and marketing permission, since its published third-party tags cannot
+be audited from this checkout. No tracking `noscript` iframe is retained.
+Revocation clears known first-party measurement cookies and reloads to remove
+executed vendor code; other open tabs receive the change. This follows Google's
+[basic consent mode](https://developers.google.com/tag-platform/security/guides/consent?consentmode=basic).
+Keep future optional trackers behind `NikkiConsent.allows(category)`; adding a
+raw vendor script or iframe to HTML bypasses consent. The existing GTM account
+should retain category-specific consent checks as defense in depth.
+
+`assets/js/visitor-components.js` and `assets/css/visitor-components.css` provide
+the nonblocking banner, footer preferences dialog and consultation invitation.
+They are shared by every HTML page and remain separate from generated theme
+bundles. The invitation waits for actual scroll, five seconds and 50% of the
+scrollable distance on desktop. Viewports up to 1024px and touch devices use five seconds
+and 60%. It waits for the cookie banner to be resolved and for five seconds after
+a privacy choice, and avoids interrupting focused forms or open navigation.
+Contact, legal and error pages do not trigger the invitation automatically.
+
+The consultation dialog uses the footer's beige (`#f8ecdd`), emerald (`#032d25`)
+headings and buttons, and gold accents with the existing Montserrat
+and Marcellus fonts, scoped separately from privacy controls, and a compact 820px
+desktop layout. On screens wider
+than 1024px, its header includes a minimize control and a gold consultation icon
+stays above WhatsApp. Closing, minimizing, Escape and backdrop dismissal all
+return to that icon; reopening preserves the current page's form entries and
+validation state. The icon is available across pages, including during the
+automatic invitation cooldown and on pages excluded from automatic prompts.
+Manual opening counts as the session's invitation and can be repeated without
+waiting for scroll depth or the five-second delay. Mobile/tablet layouts keep
+their close control without adding a second floating button. Form entries are
+kept only in the current page's DOM, not stored in cookies or browser storage.
+
+`nikki_lead_shown` in sessionStorage limits the invitation to once per session;
+`nikki_lead_last_shown` in localStorage gives it a seven-day cooldown. A confirmed
+success from **any** shared enquiry form sets `nikki_lead_submitted` and prevents
+future automatic invitations in that browser until storage is cleared. These
+records contain no form values. Storage failures are handled without breaking
+navigation or forms; durable cooldown cannot be guaranteed when storage is blocked.
+
+The consultation form uses the existing country-code dataset, searchable picker,
+enquiry handler, reCAPTCHA and PHP delivery endpoint. The picker mounts inside
+the dialog, outside its scrolling panel, so search remains within the modal focus
+boundary. Mobile layouts use a shorter header, lighter labels and tighter spacing
+while keeping 44px touch targets and 16px input text to avoid automatic zoom. Company
+name and service are included in the staff enquiry email. CAPTCHA warms on first
+form input and executes only on submission. Both dialogs trap focus, restore it on close, preserve
+scroll position, support Escape/backdrop close, and respect reduced motion.
+
+Run the focused browser audit against a local server with clean-URL support:
+
+```sh
+python3 tools/audit-visitor-components.py --base-url http://127.0.0.1:8765
+```
+
+It checks consent and tracking gates, cross-tab revocation, storage fallback,
+scroll thresholds, responsive layouts, minimize/reopen behavior, validation, retries, duplicate prevention,
+existing form country controls and all page integrations. Mail, reCAPTCHA and
+tracking responses are mocked; no real enquiries or analytics are delivered.
+Screenshots and the JSON report default to `/tmp/nikki-visitor-audit/`.
 
 ## Maintenance and checks
 
@@ -172,7 +300,7 @@ two social preview images; its required skyline source is retained.
 ## SEO and AI discoverability maintenance
 
 `tools/seo-config.json` is the source of truth for public business facts, the
-57-page canonical catalog, service areas, parent-page relationships, search-title
+56-page canonical catalog, service areas, parent-page relationships, search-title
 overrides, curated `llms.txt` links and responsive image sources. Edit it when a
 business fact or public route changes, then run `python3 tools/update-seo.py`.
 Keep the visible page copy/contact links aligned when business facts change;
@@ -206,8 +334,8 @@ revalidates; unversioned images/fonts use a 30-day cache. Use a new image filena
 when replacing published imagery and purge the hosting/CDN cache on deployment.
 Legacy AOS and Bootstrap JavaScript assets remain available for historical URLs
 but no longer load on current pages. Swiper and counter libraries load only on
-the homepage, where their components are used. reCAPTCHA loads on form engagement
-or submission; token generation and the existing server verification remain.
+the homepage, where their components are used. reCAPTCHA loads on first form input;
+fresh token generation and the existing server verification remain at submission.
 
 The complete implementation report and external setup steps are in
 `tools/seo-audit-report.md`; `tools/seo-audit-report.json` records local validation.

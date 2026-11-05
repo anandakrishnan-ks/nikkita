@@ -1,0 +1,821 @@
+{
+  "description": "Ordered stylesheet sources for generated bundles. Edit these sources, not optimized CSS; preserve order when adding stylesheets.",
+  "safelist": [
+    "active",
+    "show",
+    "hide",
+    "hidden",
+    "collapsed",
+    "collapsing",
+    "dropdown-active",
+    "is-visible",
+    "js-home-reveal",
+    "active-hum",
+    "hide-on-responsive",
+    "focus",
+    "was-validated",
+    "is-valid",
+    "is-invalid"
+  ],
+  "pages": {
+    "services.html": {
+      "font_variant": "standard",
+      "stylesheets": [
+        "assets/css/vendor/bootstrap.min.css",
+        "assets/css/style.css",
+        "assets/css/responsive.css",
+        "assets/css/vendor/line-awesome.min.css",
+        "assets/css/footer-v2.css",
+        "assets/css/site.css",
+        "assets/css/pages/service-suite.css",
+        "assets/css/banner-images.css"
+      ]
+    },
+    "404.html": {
+      "font_variant": "full",
+      "stylesheets": [
+        "assets/css/vendor/bootstrap.min.css",
+        "assets/css/style.css",
+        "assets/css/responsive.css",
+        "assets/css/vendor/line-awesome.min.css",
+        "assets/css/footer-v2.css",
+        "assets/css/site.css",
+        "assets/css/pages/404.css",
+        "assets/css/banner-images.css"
+      ]
+    },
+    "about-us.html": {
+      "font_variant": "full",
+      "stylesheets": [
+        "assets/css/vendor/bootstrap.min.css",
+        "assets/css/style.css",
+        "assets/css/responsive.css",
+        "assets/css/vendor/line-awesome.min.css",
+        "assets/css/footer-v2.css",
+        "assets/css/site.css",
+        "assets/css/pages/about-us.css",
+        "assets/css/banner-images.css"
+      ]
+    },
+    "abu-dhabi-mainland.html": {
+      "font_variant": "full",
+      "stylesheets": [
+        "assets/css/vendor/bootstrap.min.css",
+        "assets/css/style.css",
+        "assets/css/responsive.css",
+        "assets/css/vendor/line-awesome.min.css",
+        "assets/css/footer-v2.css",
+        "assets/css/site.css",
+        "assets/css/pages/abu-dhabi-mainland.css",
+        "assets/css/banner-images.css"
+      ]
+    },
+    "accounting-bookkeeping.html": {
+      "font_variant": "standard",
+      "stylesheets": [
+        "assets/css/vendor/bootstrap.min.css",
+        "assets/css/style.css",
+        "assets/css/responsive.css",
+        "assets/css/vendor/line-awesome.min.css",
+        "assets/css/footer-v2.css",
+        "assets/css/site.css",
+        "assets/css/pages/service-suite.css",
+        "assets/css/banner-images.css"
+      ]
+    },
+    "adgm.html": {
+      "font_variant": "full",
+      "stylesheets": [
+        "assets/css/vendor/bootstrap.min.css",
+        "assets/css/style.css",
+        "assets/css/responsive.css",
+        "assets/css/vendor/line-awesome.min.css",
+        "assets/css/footer-v2.css",
+        "assets/css/site.css",
+        "assets/css/pages/image-refresh.css",
+        "assets/css/pages/adgm.css",
+        "assets/css/banner-images.css"
+      ]
+    },
+    "ajman-free-zone-company-formation.html": {
+      "font_variant": "full",
+      "stylesheets": [
+        "assets/css/vendor/bootstrap.min.css",
+        "assets/css/style.css",
+        "assets/css/responsive.css",
+        "assets/css/vendor/line-awesome.min.css",
+        "assets/css/footer-v2.css",
+        "assets/css/site.css",
+        "assets/css/pages/image-refresh.css",
+        "assets/css/pages/ajman-free-zone.css",
+        "assets/css/banner-images.css"
+      ]
+    },
+    "ajman-nuventures-company-formation.html": {
+      "font_variant": "full",
+      "stylesheets": [
+        "assets/css/vendor/bootstrap.min.css",
+        "assets/css/style.css",
+        "assets/css/responsive.css",
+        "assets/css/vendor/line-awesome.min.css",
+        "assets/css/footer-v2.css",
+        "assets/css/site.css",
+        "assets/css/pages/image-refresh.css",
+        "assets/css/pages/ajman-nuventures.css",
+        "assets/css/banner-images.css"
+      ]
+    },
+    "ajman-offshore.html": {
+      "font_variant": "full",
+      "stylesheets": [
+        "assets/css/vendor/bootstrap.min.css",
+        "assets/css/style.css",
+        "assets/css/responsive.css",
+        "assets/css/vendor/line-awesome.min.css",
+        "assets/css/footer-v2.css",
+        "assets/css/site.css",
+        "assets/css/pages/image-refresh.css",
+        "assets/css/pages/ajman-offshore.css",
+        "assets/css/banner-images.css"
+      ]
+    },
+    "bahrain-pricing.html": {
+      "font_variant": "editorial",
+      "stylesheets": [
+        "assets/css/vendor/bootstrap.min.css",
+        "assets/css/style.css",
+        "assets/css/responsive.css",
+        "assets/css/vendor/line-awesome.min.css",
+        "assets/css/footer-v2.css",
+        "assets/css/site.css",
+        "assets/css/pages/pricing-suite.css",
+        "assets/css/banner-images.css"
+      ]
+    },
+    "bahrain.html": {
+      "font_variant": "editorial",
+      "stylesheets": [
+        "assets/css/vendor/bootstrap.min.css",
+        "assets/css/style.css",
+        "assets/css/responsive.css",
+        "assets/css/vendor/line-awesome.min.css",
+        "assets/css/footer-v2.css",
+        "assets/css/site.css",
+        "assets/css/pages/bahrain-suite.css",
+        "assets/css/banner-images.css"
+      ]
+    },
+    "blogs-bahrain.html": {
+      "font_variant": "full",
+      "stylesheets": [
+        "assets/css/vendor/bootstrap.min.css",
+        "assets/css/style.css",
+        "assets/css/responsive.css",
+        "assets/css/vendor/line-awesome.min.css",
+        "assets/css/footer-v2.css",
+        "assets/css/site.css",
+        "assets/css/pages/blogs-contact.css",
+        "assets/css/pages/blog-categories.css",
+        "assets/css/banner-images.css"
+      ]
+    },
+    "blogs-saudi-arabia.html": {
+      "font_variant": "full",
+      "stylesheets": [
+        "assets/css/vendor/bootstrap.min.css",
+        "assets/css/style.css",
+        "assets/css/responsive.css",
+        "assets/css/vendor/line-awesome.min.css",
+        "assets/css/footer-v2.css",
+        "assets/css/site.css",
+        "assets/css/pages/blogs-contact.css",
+        "assets/css/pages/blog-categories.css",
+        "assets/css/banner-images.css"
+      ]
+    },
+    "blogs-uae.html": {
+      "font_variant": "full",
+      "stylesheets": [
+        "assets/css/vendor/bootstrap.min.css",
+        "assets/css/style.css",
+        "assets/css/responsive.css",
+        "assets/css/vendor/line-awesome.min.css",
+        "assets/css/footer-v2.css",
+        "assets/css/site.css",
+        "assets/css/pages/blogs-contact.css",
+        "assets/css/pages/blog-categories.css",
+        "assets/css/banner-images.css"
+      ]
+    },
+    "blogs.html": {
+      "font_variant": "full",
+      "stylesheets": [
+        "assets/css/vendor/bootstrap.min.css",
+        "assets/css/style.css",
+        "assets/css/responsive.css",
+        "assets/css/vendor/line-awesome.min.css",
+        "assets/css/footer-v2.css",
+        "assets/css/site.css",
+        "assets/css/pages/blogs-contact.css",
+        "assets/css/pages/blog-categories.css",
+        "assets/css/banner-images.css"
+      ]
+    },
+    "business-setup-uae.html": {
+      "font_variant": "full",
+      "stylesheets": [
+        "assets/css/vendor/bootstrap.min.css",
+        "assets/css/style.css",
+        "assets/css/responsive.css",
+        "assets/css/vendor/line-awesome.min.css",
+        "assets/css/footer-v2.css",
+        "assets/css/site.css",
+        "assets/css/pages/business-setup-uae.css",
+        "assets/css/pages/enquiry-basic.css",
+        "assets/css/banner-images.css"
+      ]
+    },
+    "business-structuring.html": {
+      "font_variant": "standard",
+      "stylesheets": [
+        "assets/css/vendor/bootstrap.min.css",
+        "assets/css/style.css",
+        "assets/css/responsive.css",
+        "assets/css/vendor/line-awesome.min.css",
+        "assets/css/footer-v2.css",
+        "assets/css/site.css",
+        "assets/css/pages/service-suite.css",
+        "assets/css/banner-images.css"
+      ]
+    },
+    "business-support.html": {
+      "font_variant": "standard",
+      "stylesheets": [
+        "assets/css/vendor/bootstrap.min.css",
+        "assets/css/style.css",
+        "assets/css/responsive.css",
+        "assets/css/vendor/line-awesome.min.css",
+        "assets/css/footer-v2.css",
+        "assets/css/site.css",
+        "assets/css/pages/service-suite.css",
+        "assets/css/banner-images.css"
+      ]
+    },
+    "company-liquidation.html": {
+      "font_variant": "standard",
+      "stylesheets": [
+        "assets/css/vendor/bootstrap.min.css",
+        "assets/css/style.css",
+        "assets/css/responsive.css",
+        "assets/css/vendor/line-awesome.min.css",
+        "assets/css/footer-v2.css",
+        "assets/css/site.css",
+        "assets/css/pages/service-suite.css",
+        "assets/css/banner-images.css"
+      ]
+    },
+    "contact-us.html": {
+      "font_variant": "full",
+      "stylesheets": [
+        "assets/css/vendor/bootstrap.min.css",
+        "assets/css/style.css",
+        "assets/css/responsive.css",
+        "assets/css/vendor/line-awesome.min.css",
+        "assets/css/footer-v2.css",
+        "assets/css/site.css",
+        "assets/css/pages/blogs-contact.css",
+        "assets/css/banner-images.css"
+      ]
+    },
+    "corporate-compliance.html": {
+      "font_variant": "standard",
+      "stylesheets": [
+        "assets/css/vendor/bootstrap.min.css",
+        "assets/css/style.css",
+        "assets/css/responsive.css",
+        "assets/css/vendor/line-awesome.min.css",
+        "assets/css/footer-v2.css",
+        "assets/css/site.css",
+        "assets/css/pages/service-suite.css",
+        "assets/css/banner-images.css"
+      ]
+    },
+    "dafza.html": {
+      "font_variant": "full",
+      "stylesheets": [
+        "assets/css/vendor/bootstrap.min.css",
+        "assets/css/style.css",
+        "assets/css/responsive.css",
+        "assets/css/vendor/line-awesome.min.css",
+        "assets/css/footer-v2.css",
+        "assets/css/site.css",
+        "assets/css/pages/dafza.css",
+        "assets/css/banner-images.css"
+      ]
+    },
+    "difc-company-formation.html": {
+      "font_variant": "full",
+      "stylesheets": [
+        "assets/css/vendor/bootstrap.min.css",
+        "assets/css/style.css",
+        "assets/css/responsive.css",
+        "assets/css/vendor/line-awesome.min.css",
+        "assets/css/footer-v2.css",
+        "assets/css/site.css",
+        "assets/css/pages/difc.css",
+        "assets/css/banner-images.css"
+      ]
+    },
+    "dmcc.html": {
+      "font_variant": "full",
+      "stylesheets": [
+        "assets/css/vendor/bootstrap.min.css",
+        "assets/css/style.css",
+        "assets/css/responsive.css",
+        "assets/css/vendor/line-awesome.min.css",
+        "assets/css/footer-v2.css",
+        "assets/css/site.css",
+        "assets/css/pages/dmcc.css",
+        "assets/css/banner-images.css"
+      ]
+    },
+    "dubai-mainland.html": {
+      "font_variant": "full",
+      "stylesheets": [
+        "assets/css/vendor/bootstrap.min.css",
+        "assets/css/style.css",
+        "assets/css/responsive.css",
+        "assets/css/vendor/line-awesome.min.css",
+        "assets/css/footer-v2.css",
+        "assets/css/site.css",
+        "assets/css/pages/dubai-mainland.css",
+        "assets/css/pages/enquiry-basic.css",
+        "assets/css/banner-images.css"
+      ]
+    },
+    "dubai-silicon-oasis.html": {
+      "font_variant": "full",
+      "stylesheets": [
+        "assets/css/vendor/bootstrap.min.css",
+        "assets/css/style.css",
+        "assets/css/responsive.css",
+        "assets/css/vendor/line-awesome.min.css",
+        "assets/css/footer-v2.css",
+        "assets/css/site.css",
+        "assets/css/pages/dso.css",
+        "assets/css/banner-images.css"
+      ]
+    },
+    "dubai-south.html": {
+      "font_variant": "full",
+      "stylesheets": [
+        "assets/css/vendor/bootstrap.min.css",
+        "assets/css/style.css",
+        "assets/css/responsive.css",
+        "assets/css/vendor/line-awesome.min.css",
+        "assets/css/footer-v2.css",
+        "assets/css/site.css",
+        "assets/css/pages/image-refresh.css",
+        "assets/css/pages/dubai-south.css",
+        "assets/css/banner-images.css"
+      ]
+    },
+    "ifza.html": {
+      "font_variant": "full",
+      "stylesheets": [
+        "assets/css/vendor/bootstrap.min.css",
+        "assets/css/style.css",
+        "assets/css/responsive.css",
+        "assets/css/vendor/line-awesome.min.css",
+        "assets/css/footer-v2.css",
+        "assets/css/site.css",
+        "assets/css/pages/image-refresh.css",
+        "assets/css/pages/ifza.css",
+        "assets/css/banner-images.css"
+      ]
+    },
+    "index.html": {
+      "font_variant": "full",
+      "stylesheets": [
+        "assets/css/vendor/bootstrap.min.css",
+        "assets/css/vendor/swiper.min.css",
+        "assets/css/style.css",
+        "assets/css/responsive.css",
+        "assets/css/vendor/line-awesome.min.css",
+        "assets/css/footer-v2.css",
+        "assets/css/site.css",
+        "assets/css/pages/index.css",
+        "assets/css/banner-images.css"
+      ]
+    },
+    "jafza-company-formation.html": {
+      "font_variant": "full",
+      "stylesheets": [
+        "assets/css/vendor/bootstrap.min.css",
+        "assets/css/style.css",
+        "assets/css/responsive.css",
+        "assets/css/vendor/line-awesome.min.css",
+        "assets/css/footer-v2.css",
+        "assets/css/site.css",
+        "assets/css/pages/image-refresh.css",
+        "assets/css/pages/jafza.css",
+        "assets/css/banner-images.css"
+      ]
+    },
+    "jafza-offshore.html": {
+      "font_variant": "full",
+      "stylesheets": [
+        "assets/css/vendor/bootstrap.min.css",
+        "assets/css/style.css",
+        "assets/css/responsive.css",
+        "assets/css/vendor/line-awesome.min.css",
+        "assets/css/footer-v2.css",
+        "assets/css/site.css",
+        "assets/css/pages/image-refresh.css",
+        "assets/css/pages/jafza-offshore.css",
+        "assets/css/banner-images.css"
+      ]
+    },
+    "kezad-company-formation.html": {
+      "font_variant": "full",
+      "stylesheets": [
+        "assets/css/vendor/bootstrap.min.css",
+        "assets/css/style.css",
+        "assets/css/responsive.css",
+        "assets/css/vendor/line-awesome.min.css",
+        "assets/css/footer-v2.css",
+        "assets/css/site.css",
+        "assets/css/pages/image-refresh.css",
+        "assets/css/pages/kezad.css",
+        "assets/css/banner-images.css"
+      ]
+    },
+    "masdar.html": {
+      "font_variant": "full",
+      "stylesheets": [
+        "assets/css/vendor/bootstrap.min.css",
+        "assets/css/style.css",
+        "assets/css/responsive.css",
+        "assets/css/vendor/line-awesome.min.css",
+        "assets/css/footer-v2.css",
+        "assets/css/site.css",
+        "assets/css/pages/masdar.css",
+        "assets/css/banner-images.css"
+      ]
+    },
+    "meydan-free-zone-company-formation.html": {
+      "font_variant": "full",
+      "stylesheets": [
+        "assets/css/vendor/bootstrap.min.css",
+        "assets/css/style.css",
+        "assets/css/responsive.css",
+        "assets/css/vendor/line-awesome.min.css",
+        "assets/css/footer-v2.css",
+        "assets/css/site.css",
+        "assets/css/pages/image-refresh.css",
+        "assets/css/pages/meydan.css",
+        "assets/css/banner-images.css"
+      ]
+    },
+    "pricing.html": {
+      "font_variant": "editorial",
+      "stylesheets": [
+        "assets/css/vendor/bootstrap.min.css",
+        "assets/css/style.css",
+        "assets/css/responsive.css",
+        "assets/css/vendor/line-awesome.min.css",
+        "assets/css/footer-v2.css",
+        "assets/css/site.css",
+        "assets/css/pages/pricing-suite.css",
+        "assets/css/banner-images.css",
+        "assets/css/pages/pricing-overview.css"
+      ]
+    },
+    "privacy-policy.html": {
+      "font_variant": "full",
+      "stylesheets": [
+        "assets/css/vendor/bootstrap.min.css",
+        "assets/css/style.css",
+        "assets/css/responsive.css",
+        "assets/css/vendor/line-awesome.min.css",
+        "assets/css/footer-v2.css",
+        "assets/css/site.css",
+        "assets/css/pages/privacy-policy.css",
+        "assets/css/banner-images.css"
+      ]
+    },
+    "pro-government-services.html": {
+      "font_variant": "standard",
+      "stylesheets": [
+        "assets/css/vendor/bootstrap.min.css",
+        "assets/css/style.css",
+        "assets/css/responsive.css",
+        "assets/css/vendor/line-awesome.min.css",
+        "assets/css/footer-v2.css",
+        "assets/css/site.css",
+        "assets/css/pages/service-suite.css",
+        "assets/css/banner-images.css"
+      ]
+    },
+    "rak-icc.html": {
+      "font_variant": "full",
+      "stylesheets": [
+        "assets/css/vendor/bootstrap.min.css",
+        "assets/css/style.css",
+        "assets/css/responsive.css",
+        "assets/css/vendor/line-awesome.min.css",
+        "assets/css/footer-v2.css",
+        "assets/css/site.css",
+        "assets/css/pages/image-refresh.css",
+        "assets/css/pages/rak-icc.css",
+        "assets/css/banner-images.css"
+      ]
+    },
+    "rakez.html": {
+      "font_variant": "full",
+      "stylesheets": [
+        "assets/css/vendor/bootstrap.min.css",
+        "assets/css/style.css",
+        "assets/css/responsive.css",
+        "assets/css/vendor/line-awesome.min.css",
+        "assets/css/footer-v2.css",
+        "assets/css/site.css",
+        "assets/css/pages/image-refresh.css",
+        "assets/css/pages/enquiry-basic.css",
+        "assets/css/banner-images.css"
+      ]
+    },
+    "refund-cancellation-policy.html": {
+      "font_variant": "full",
+      "stylesheets": [
+        "assets/css/vendor/bootstrap.min.css",
+        "assets/css/style.css",
+        "assets/css/responsive.css",
+        "assets/css/vendor/line-awesome.min.css",
+        "assets/css/footer-v2.css",
+        "assets/css/site.css",
+        "assets/css/pages/privacy-policy.css",
+        "assets/css/banner-images.css"
+      ]
+    },
+    "saudi-arabia-pricing.html": {
+      "font_variant": "editorial",
+      "stylesheets": [
+        "assets/css/vendor/bootstrap.min.css",
+        "assets/css/style.css",
+        "assets/css/responsive.css",
+        "assets/css/vendor/line-awesome.min.css",
+        "assets/css/footer-v2.css",
+        "assets/css/site.css",
+        "assets/css/pages/pricing-suite.css",
+        "assets/css/banner-images.css"
+      ]
+    },
+    "saudi-arabia.html": {
+      "font_variant": "editorial",
+      "stylesheets": [
+        "assets/css/vendor/bootstrap.min.css",
+        "assets/css/style.css",
+        "assets/css/responsive.css",
+        "assets/css/vendor/line-awesome.min.css",
+        "assets/css/footer-v2.css",
+        "assets/css/site.css",
+        "assets/css/pages/saudi-suite.css",
+        "assets/css/banner-images.css"
+      ]
+    },
+    "shams.html": {
+      "font_variant": "full",
+      "stylesheets": [
+        "assets/css/vendor/bootstrap.min.css",
+        "assets/css/style.css",
+        "assets/css/responsive.css",
+        "assets/css/vendor/line-awesome.min.css",
+        "assets/css/footer-v2.css",
+        "assets/css/site.css",
+        "assets/css/pages/image-refresh.css",
+        "assets/css/pages/shams.css",
+        "assets/css/banner-images.css"
+      ]
+    },
+    "sharjah-mainland.html": {
+      "font_variant": "full",
+      "stylesheets": [
+        "assets/css/vendor/bootstrap.min.css",
+        "assets/css/style.css",
+        "assets/css/responsive.css",
+        "assets/css/vendor/line-awesome.min.css",
+        "assets/css/footer-v2.css",
+        "assets/css/site.css",
+        "assets/css/pages/sharjah-mainland.css",
+        "assets/css/banner-images.css"
+      ]
+    },
+    "spc-free-zone-company-formation.html": {
+      "font_variant": "full",
+      "stylesheets": [
+        "assets/css/vendor/bootstrap.min.css",
+        "assets/css/style.css",
+        "assets/css/responsive.css",
+        "assets/css/vendor/line-awesome.min.css",
+        "assets/css/footer-v2.css",
+        "assets/css/site.css",
+        "assets/css/pages/spc.css",
+        "assets/css/banner-images.css"
+      ]
+    },
+    "terms-and-conditions.html": {
+      "font_variant": "full",
+      "stylesheets": [
+        "assets/css/vendor/bootstrap.min.css",
+        "assets/css/style.css",
+        "assets/css/responsive.css",
+        "assets/css/vendor/line-awesome.min.css",
+        "assets/css/footer-v2.css",
+        "assets/css/site.css",
+        "assets/css/pages/privacy-policy.css",
+        "assets/css/banner-images.css"
+      ]
+    },
+    "uae-free-zone-pricing.html": {
+      "font_variant": "editorial",
+      "stylesheets": [
+        "assets/css/vendor/bootstrap.min.css",
+        "assets/css/style.css",
+        "assets/css/responsive.css",
+        "assets/css/vendor/line-awesome.min.css",
+        "assets/css/footer-v2.css",
+        "assets/css/site.css",
+        "assets/css/pages/pricing-suite.css",
+        "assets/css/banner-images.css"
+      ]
+    },
+    "uae-mainland-pricing.html": {
+      "font_variant": "editorial",
+      "stylesheets": [
+        "assets/css/vendor/bootstrap.min.css",
+        "assets/css/style.css",
+        "assets/css/responsive.css",
+        "assets/css/vendor/line-awesome.min.css",
+        "assets/css/footer-v2.css",
+        "assets/css/site.css",
+        "assets/css/pages/pricing-suite.css",
+        "assets/css/banner-images.css"
+      ]
+    },
+    "uae-offshore-pricing.html": {
+      "font_variant": "editorial",
+      "stylesheets": [
+        "assets/css/vendor/bootstrap.min.css",
+        "assets/css/style.css",
+        "assets/css/responsive.css",
+        "assets/css/vendor/line-awesome.min.css",
+        "assets/css/footer-v2.css",
+        "assets/css/site.css",
+        "assets/css/pages/pricing-suite.css",
+        "assets/css/banner-images.css"
+      ]
+    },
+    "blog/bahrain-fintech-gcc-base.html": {
+      "font_variant": "standard",
+      "stylesheets": [
+        "assets/css/vendor/bootstrap.min.css",
+        "assets/css/style.css",
+        "assets/css/responsive.css",
+        "assets/css/vendor/line-awesome.min.css",
+        "assets/css/footer-v2.css",
+        "assets/css/site.css",
+        "assets/css/pages/blogs-contact.css",
+        "assets/css/pages/blog-detail.css",
+        "assets/css/banner-images.css"
+      ]
+    },
+    "blog/misa-license-operational-readiness.html": {
+      "font_variant": "standard",
+      "stylesheets": [
+        "assets/css/vendor/bootstrap.min.css",
+        "assets/css/style.css",
+        "assets/css/responsive.css",
+        "assets/css/vendor/line-awesome.min.css",
+        "assets/css/footer-v2.css",
+        "assets/css/site.css",
+        "assets/css/pages/blogs-contact.css",
+        "assets/css/pages/blog-detail.css",
+        "assets/css/banner-images.css"
+      ]
+    },
+    "blog/sama-licensing-fintech.html": {
+      "font_variant": "standard",
+      "stylesheets": [
+        "assets/css/vendor/bootstrap.min.css",
+        "assets/css/style.css",
+        "assets/css/responsive.css",
+        "assets/css/vendor/line-awesome.min.css",
+        "assets/css/footer-v2.css",
+        "assets/css/site.css",
+        "assets/css/pages/blogs-contact.css",
+        "assets/css/pages/blog-detail.css",
+        "assets/css/banner-images.css"
+      ]
+    },
+    "blog/saudi-ai-market-entry.html": {
+      "font_variant": "standard",
+      "stylesheets": [
+        "assets/css/vendor/bootstrap.min.css",
+        "assets/css/style.css",
+        "assets/css/responsive.css",
+        "assets/css/vendor/line-awesome.min.css",
+        "assets/css/footer-v2.css",
+        "assets/css/site.css",
+        "assets/css/pages/blogs-contact.css",
+        "assets/css/pages/blog-detail.css",
+        "assets/css/banner-images.css"
+      ]
+    },
+    "blog/saudi-entry-strategic-decisions.html": {
+      "font_variant": "standard",
+      "stylesheets": [
+        "assets/css/vendor/bootstrap.min.css",
+        "assets/css/style.css",
+        "assets/css/responsive.css",
+        "assets/css/vendor/line-awesome.min.css",
+        "assets/css/footer-v2.css",
+        "assets/css/site.css",
+        "assets/css/pages/blogs-contact.css",
+        "assets/css/pages/blog-detail.css",
+        "assets/css/banner-images.css"
+      ]
+    },
+    "blog/saudi-nitaqat-2026.html": {
+      "font_variant": "standard",
+      "stylesheets": [
+        "assets/css/vendor/bootstrap.min.css",
+        "assets/css/style.css",
+        "assets/css/responsive.css",
+        "assets/css/vendor/line-awesome.min.css",
+        "assets/css/footer-v2.css",
+        "assets/css/site.css",
+        "assets/css/pages/blogs-contact.css",
+        "assets/css/pages/blog-detail.css",
+        "assets/css/banner-images.css"
+      ]
+    },
+    "blog/saudi-trading-foreign-investor.html": {
+      "font_variant": "standard",
+      "stylesheets": [
+        "assets/css/vendor/bootstrap.min.css",
+        "assets/css/style.css",
+        "assets/css/responsive.css",
+        "assets/css/vendor/line-awesome.min.css",
+        "assets/css/footer-v2.css",
+        "assets/css/site.css",
+        "assets/css/pages/blogs-contact.css",
+        "assets/css/pages/blog-detail.css",
+        "assets/css/banner-images.css"
+      ]
+    },
+    "blog/saudi-transport-tga-license.html": {
+      "font_variant": "standard",
+      "stylesheets": [
+        "assets/css/vendor/bootstrap.min.css",
+        "assets/css/style.css",
+        "assets/css/responsive.css",
+        "assets/css/vendor/line-awesome.min.css",
+        "assets/css/footer-v2.css",
+        "assets/css/site.css",
+        "assets/css/pages/blogs-contact.css",
+        "assets/css/pages/blog-detail.css",
+        "assets/css/banner-images.css"
+      ]
+    },
+    "blog/uae-golden-residency-2026.html": {
+      "font_variant": "standard",
+      "stylesheets": [
+        "assets/css/vendor/bootstrap.min.css",
+        "assets/css/style.css",
+        "assets/css/responsive.css",
+        "assets/css/vendor/line-awesome.min.css",
+        "assets/css/footer-v2.css",
+        "assets/css/site.css",
+        "assets/css/pages/blogs-contact.css",
+        "assets/css/pages/blog-detail.css",
+        "assets/css/banner-images.css"
+      ]
+    },
+    "blog/saudi-misa-licence-guide-2026.html": {
+      "font_variant": "standard",
+      "stylesheets": [
+        "assets/css/vendor/bootstrap.min.css",
+        "assets/css/style.css",
+        "assets/css/responsive.css",
+        "assets/css/vendor/line-awesome.min.css",
+        "assets/css/footer-v2.css",
+        "assets/css/site.css",
+        "assets/css/pages/blogs-contact.css",
+        "assets/css/pages/blog-detail.css",
+        "assets/css/banner-images.css",
+        "assets/css/pages/misa-licence-guide.css"
+      ]
+    }
+  }
+}

@@ -429,6 +429,15 @@ def update_page(path: Path, metadata_only: bool = False) -> tuple[str, Scan]:
     image_alt = scan.meta.get("og:image:alt", title) if article else OG_ALT
     width, height = image_dimensions(image) if article else ("1200", "630")
     image_type = "image/png" if image.lower().endswith(".png") else "image/jpeg"
+    # Optional page-specific formats keep every preview on the same artwork.
+    social_images = settings.get("social_images", {})
+    square_image = social_images.get("square", SQUARE)
+    twitter_image = social_images.get("twitter", image)
+    square_image = BASE + square_image if square_image.startswith("/") else square_image
+    twitter_image = BASE + twitter_image if twitter_image.startswith("/") else twitter_image
+    square_width, square_height = image_dimensions(square_image)
+    square_type = "image/png" if square_image.lower().endswith(".png") else "image/jpeg"
+    square_alt = image_alt if social_images.get("square") else OG_ALT
     head_end = source.lower().find("</head>")
     if head_end < 0:
         raise ValueError(f"Missing head: {path}")
@@ -475,16 +484,16 @@ def update_page(path: Path, metadata_only: bool = False) -> tuple[str, Scan]:
         meta_tag("og:image:alt", image_alt),
     ]
     tags += [
-        meta_tag("og:image", SQUARE), meta_tag("og:image:type", "image/jpeg"),
-        meta_tag("og:image:width", "1200"), meta_tag("og:image:height", "1200"),
-        meta_tag("og:image:alt", OG_ALT),
+        meta_tag("og:image", square_image), meta_tag("og:image:type", square_type),
+        meta_tag("og:image:width", square_width), meta_tag("og:image:height", square_height),
+        meta_tag("og:image:alt", square_alt),
     ]
     tags += [
         meta_tag("twitter:card", "summary_large_image", "name"),
         meta_tag("twitter:title", title, "name"),
         meta_tag("twitter:description", description, "name"),
         meta_tag("twitter:url", url, "name"),
-        meta_tag("twitter:image", image, "name"),
+        meta_tag("twitter:image", twitter_image, "name"),
         meta_tag("twitter:image:alt", image_alt, "name"),
     ]
     if not not_found:
