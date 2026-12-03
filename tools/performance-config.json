@@ -221,6 +221,20 @@
         "assets/css/banner-images.css"
       ]
     },
+    "rules-and-regulations.html": {
+      "font_variant": "full",
+      "stylesheets": [
+        "assets/css/vendor/bootstrap.min.css",
+        "assets/css/style.css",
+        "assets/css/responsive.css",
+        "assets/css/vendor/line-awesome.min.css",
+        "assets/css/footer-v2.css",
+        "assets/css/site.css",
+        "assets/css/pages/blogs-contact.css",
+        "assets/css/pages/rules-and-regulations.css",
+        "assets/css/banner-images.css"
+      ]
+    },
     "business-setup-uae.html": {
       "font_variant": "full",
       "stylesheets": [
@@ -800,6 +814,36 @@
         "assets/css/pages/blogs-contact.css",
         "assets/css/pages/blog-detail.css",
         "assets/css/banner-images.css"
+      ]
+    },
+    "blog/uae-free-zone-mainland-company-transfer-options.html": {
+      "font_variant": "standard",
+      "stylesheets": [
+        "assets/css/vendor/bootstrap.min.css",
+        "assets/css/style.css",
+        "assets/css/responsive.css",
+        "assets/css/vendor/line-awesome.min.css",
+        "assets/css/footer-v2.css",
+        "assets/css/site.css",
+        "assets/css/pages/blogs-contact.css",
+        "assets/css/pages/blog-detail.css",
+        "assets/css/banner-images.css",
+        "assets/css/pages/uae-free-zone-mainland-transfer.css"
+      ]
+    },
+    "blog/uae-product-registration.html": {
+      "font_variant": "standard",
+      "stylesheets": [
+        "assets/css/vendor/bootstrap.min.css",
+        "assets/css/style.css",
+        "assets/css/responsive.css",
+        "assets/css/vendor/line-awesome.min.css",
+        "assets/css/footer-v2.css",
+        "assets/css/site.css",
+        "assets/css/pages/blogs-contact.css",
+        "assets/css/pages/blog-detail.css",
+        "assets/css/banner-images.css",
+        "assets/css/pages/uae-free-zone-mainland-transfer.css"
       ]
     },
     "blog/saudi-misa-licence-guide-2026.html": {

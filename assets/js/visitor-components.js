@@ -32,41 +32,41 @@
     <div class="nv-dialog" id="nv-lead-dialog" role="dialog" aria-modal="true" aria-labelledby="nv-lead-title" hidden>
       <section class="nv-panel nv-lead">
         <div class="nv-window-actions">
-          <button class="nv-close nv-minimize" type="button" data-minimize aria-label="Minimize consultation form" title="Minimize to floating button"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 16h14"/></svg></button>
-          <button class="nv-close" type="button" data-close aria-label="Close consultation form" title="Close consultation form">×</button>
+          <button class="nv-close nv-minimize" type="button" data-minimize aria-label="Minimize enquiry form" title="Minimize to floating button"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 16h14"/></svg></button>
+          <button class="nv-close" type="button" data-close aria-label="Close enquiry form" title="Close enquiry form">×</button>
         </div>
         <div class="nv-lead-grid">
           <div class="nv-lead-story">
-            <img class="nv-lead-photo" data-src="/assets/images/shared/photography/business-planning-640.webp" alt="Waterfront business district in the UAE" width="640" height="427" decoding="async">
-            <div class="nv-lead-story-content"><span class="nv-eyebrow">Clarity for your next chapter</span><h2 id="nv-lead-title" tabindex="-1">Your ambition.<br><em>A clear way forward.</em></h2><p>From your first business decision to your next market, move forward with considered, practical advice.</p><ul class="nv-benefits"><li>Business setup across the UAE &amp; GCC</li><li>Guidance shaped around your business</li><li>One partner, from formation to growth</li></ul></div>
+            <img class="nv-lead-photo" data-src="/assets/images/locations/uae/dubai-mainland/museum-of-the-future-640.webp" alt="Museum of the Future in Dubai, UAE" width="640" height="512" decoding="async">
+            <div class="nv-lead-story-content"><span class="nv-eyebrow">Clarity for your next step</span><h2 id="nv-lead-title" tabindex="-1">Build your business.<br><em>With clarity.</em></h2><p>Business setup and advisory across the UAE &amp; GCC.</p></div>
           </div>
           <div class="nv-lead-content">
             <img class="nv-lead-logo" data-src="/assets/images/brand/logo-300.webp" width="300" height="104" alt="Nikki Advisory" decoding="async">
-            <div data-lead-intro><h3>Let’s talk about your business.</h3><p class="nv-lead-intro">Tell us a little about your plans. We’ll help with the next step.</p></div>
+            <div data-lead-intro><h3>Let’s talk.</h3><p class="nv-lead-intro">Share your plans. We’ll guide you.</p></div>
             <form class="nv-form" data-enquiry-form="consultation-popup" data-inline-validation novalidate action="/assets/mail/send-enquiry.php" method="post">
               <div class="nv-fields">
                 <div class="nv-field"><label for="nv-name">Full Name <span aria-hidden="true">*</span></label><input id="nv-name" name="name" autocomplete="name" placeholder="Your full name" maxlength="120" required aria-describedby="nv-name-error"><p id="nv-name-error" class="nv-field-error" hidden></p></div>
                 <div class="nv-field"><label for="nv-email">Work Email <span aria-hidden="true">*</span></label><input id="nv-email" type="email" name="email" autocomplete="email" placeholder="you@company.com" maxlength="254" required aria-describedby="nv-email-error"><p id="nv-email-error" class="nv-field-error" hidden></p></div>
                 <div class="nv-field nv-field--full"><label for="nv-phone">Phone / WhatsApp <span aria-hidden="true">*</span></label><input id="nv-phone" type="tel" name="phone" autocomplete="tel-national" placeholder="50 123 4567" maxlength="32" required aria-describedby="nv-phone-error"><p id="nv-phone-error" class="nv-field-error" hidden></p></div>
-                <div class="nv-field nv-field--mobile-full"><label for="nv-company">Company Name <span class="nv-optional">(optional)</span></label><input id="nv-company" name="company_name" autocomplete="organization" placeholder="Your company" maxlength="200"></div>
+                <div class="nv-field nv-field--mobile-full"><label for="nv-company">Company Name <span aria-hidden="true">*</span></label><input id="nv-company" name="company_name" autocomplete="organization" placeholder="Your company" maxlength="200" required aria-describedby="nv-company-error"><p id="nv-company-error" class="nv-field-error" hidden></p></div>
                 <div class="nv-field nv-field--mobile-full"><label for="nv-service">Service Required <span aria-hidden="true">*</span></label><select id="nv-service" name="service_required" required aria-describedby="nv-service-error"><option value="">Select a service</option><option>Business Setup — UAE</option><option>Business Setup — Saudi Arabia</option><option>Business Setup — Bahrain</option><option>PRO &amp; Government Services</option><option>Corporate Compliance</option><option>Accounting &amp; Bookkeeping</option><option>Business Structuring</option><option>Business Support</option><option>Company Liquidation</option><option>Other / I need guidance</option></select><p id="nv-service-error" class="nv-field-error" hidden></p></div>
-                <div class="nv-field nv-field--full"><label for="nv-message">Message / Requirements <span class="nv-optional">(optional)</span></label><textarea id="nv-message" name="message" rows="2" maxlength="4000" placeholder="What would you like help with?"></textarea></div>
+                <div class="nv-field nv-field--full"><label for="nv-message">Message <span class="nv-optional">(optional)</span></label><textarea id="nv-message" name="message" rows="2" maxlength="4000" placeholder="How can we help?"></textarea></div>
               </div>
               <div class="nv-honeypot" aria-hidden="true"><label for="nv-company-site">Leave this field empty</label><input id="nv-company-site" name="company_site" tabindex="-1" autocomplete="off"></div>
               <input type="hidden" name="lead_source"><input type="hidden" name="landing_page">
-              <button class="nv-button nv-submit" type="submit"><span data-submit-label>Get a Free Consultation</span><span aria-hidden="true" data-submit-arrow>↗</span></button>
+              <button class="nv-button nv-submit" type="submit"><span data-submit-label>Get Enquiry</span><span aria-hidden="true" data-submit-arrow>↗</span></button>
               <p class="enquiry-status" role="status" aria-live="polite" aria-atomic="true" tabindex="-1"></p>
-              <p class="nv-form-note">* Required fields. By submitting, you agree that we may contact you about this enquiry. See our <a href="/privacy-policy">Privacy Policy</a>. No marketing subscription.</p>
-              <p class="nv-form-note">Protected by reCAPTCHA. Google’s <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Privacy Policy</a> and <a href="https://policies.google.com/terms" target="_blank" rel="noopener noreferrer">Terms</a> apply when you submit.</p>
+              <p class="nv-form-note">* Required. You agree we may contact you about this enquiry. <a href="/privacy-policy">Privacy Policy</a>. No marketing subscription.</p>
+              <p class="nv-form-note">Protected by reCAPTCHA. Google’s <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Privacy Policy</a> and <a href="https://policies.google.com/terms" target="_blank" rel="noopener noreferrer">Terms</a> apply.</p>
             </form>
-            <div class="nv-success" hidden role="status" aria-live="polite" tabindex="-1"><span class="nv-success-mark" aria-hidden="true">✓</span><span class="nv-eyebrow">Your next chapter starts here</span><h3>Thank you for reaching out.</h3><p>Your enquiry is with our advisory team. We’ll review your plans and get back to you shortly.</p><p>Prefer to speak now? <a href="https://wa.me/971521559885" target="_blank" rel="noopener noreferrer">Chat with us on WhatsApp</a>.</p><button class="nv-button" type="button" data-close>Continue Exploring</button></div>
+            <div class="nv-success" hidden role="status" aria-live="polite" tabindex="-1"><span class="nv-success-mark" aria-hidden="true">✓</span><span class="nv-eyebrow">Your next step</span><h3>Thank you.</h3><p>We’ve received your enquiry and will be in touch.</p><p>Speak sooner? <a href="https://wa.me/971521559885" target="_blank" rel="noopener noreferrer">Chat on WhatsApp</a>.</p><button class="nv-button" type="button" data-close>Continue</button></div>
           </div>
         </div>
       </section>
     </div>
-    <button class="nv-launcher" type="button" data-open-lead aria-label="Open free consultation form" aria-haspopup="dialog" aria-controls="nv-lead-dialog" aria-expanded="false">
-      <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 3H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9z"/><path d="M14 3v6h6M8 13h8M8 17h5"/></svg>
-      <span class="nv-launcher-label" aria-hidden="true">Free consultation</span>
+    <button class="nv-launcher" type="button" data-open-lead aria-label="Open enquiry form" aria-haspopup="dialog" aria-controls="nv-lead-dialog" aria-expanded="false">
+      <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>
+      <span class="nv-launcher-label" aria-hidden="true">Get Enquiry</span>
     </button>`;
   document.body.appendChild(root);
   var banner = root.querySelector('.nv-cookie');

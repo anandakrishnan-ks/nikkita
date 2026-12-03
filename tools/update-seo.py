@@ -12,6 +12,8 @@ import hashlib
 import json
 import re
 import struct
+import subprocess
+import sys
 from datetime import datetime, timezone
 from email.utils import format_datetime
 from html import escape, unescape
@@ -23,9 +25,10 @@ from xml.etree import ElementTree as ET
 ROOT = Path(__file__).resolve().parents[1]
 CONFIG = json.loads((ROOT / "tools/seo-config.json").read_text(encoding="utf-8"))
 BASE = CONFIG["origin"].rstrip("/")
-OG = f"{BASE}/assets/images/social/nikki-advisory-og.jpg"
-SQUARE = f"{BASE}/assets/images/social/nikki-advisory-square.jpg"
-OG_ALT = "Nikki Advisory business setup and advisory across the UAE, Saudi Arabia and Bahrain"
+OG = f"{BASE}/assets/images/social/nikki-advisory-og-beige-gold-cta-20261106.jpg"
+SQUARE = f"{BASE}/assets/images/social/nikki-advisory-square-beige-gold-cta-20261106.jpg"
+TWITTER = f"{BASE}/assets/images/social/nikki-advisory-x-beige-gold-cta-20261106.jpg"
+OG_ALT = "Business setup and advisory in the UAE, Saudi Arabia and Bahrain. Book a consultation with Nikki Advisory."
 EXCLUDE = {"404.html", "index copy.html", "kizad.html"}
 SERVICE_SLUGS = {
     "accounting-bookkeeping", "business-structuring", "business-support",
@@ -432,12 +435,10 @@ def update_page(path: Path, metadata_only: bool = False) -> tuple[str, Scan]:
     # Optional page-specific formats keep every preview on the same artwork.
     social_images = settings.get("social_images", {})
     square_image = social_images.get("square", SQUARE)
-    twitter_image = social_images.get("twitter", image)
-    square_image = BASE + square_image if square_image.startswith("/") else square_image
+    twitter_image = social_images.get("twitter", image if article else TWITTER)
+    if square_image and square_image.startswith("/"):
+        square_image = BASE + square_image
     twitter_image = BASE + twitter_image if twitter_image.startswith("/") else twitter_image
-    square_width, square_height = image_dimensions(square_image)
-    square_type = "image/png" if square_image.lower().endswith(".png") else "image/jpeg"
-    square_alt = image_alt if social_images.get("square") else OG_ALT
     head_end = source.lower().find("</head>")
     if head_end < 0:
         raise ValueError(f"Missing head: {path}")
@@ -483,11 +484,15 @@ def update_page(path: Path, metadata_only: bool = False) -> tuple[str, Scan]:
         meta_tag("og:image:height", height),
         meta_tag("og:image:alt", image_alt),
     ]
-    tags += [
-        meta_tag("og:image", square_image), meta_tag("og:image:type", square_type),
-        meta_tag("og:image:width", square_width), meta_tag("og:image:height", square_height),
-        meta_tag("og:image:alt", square_alt),
-    ]
+    if square_image:
+        square_width, square_height = image_dimensions(square_image)
+        square_type = "image/png" if square_image.lower().endswith(".png") else "image/jpeg"
+        square_alt = image_alt if social_images.get("square") else OG_ALT
+        tags += [
+            meta_tag("og:image", square_image), meta_tag("og:image:type", square_type),
+            meta_tag("og:image:width", square_width), meta_tag("og:image:height", square_height),
+            meta_tag("og:image:alt", square_alt),
+        ]
     tags += [
         meta_tag("twitter:card", "summary_large_image", "name"),
         meta_tag("twitter:title", title, "name"),
@@ -630,6 +635,8 @@ def main():
     build_sitemap(pages)
     build_feed(pages)
     build_llms(pages)
+    if not args.metadata_only:
+        subprocess.run([sys.executable, str(ROOT / 'tools/update-home-insights.py')], check=True)
     print(f"Refreshed SEO for {len(pages)} HTML pages, sitemap.xml, feed.xml and llms.txt")
 
 

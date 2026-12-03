@@ -1,5 +1,7 @@
 #!/usr/bin/env python3
+
 """Compare browser/server email policies with malformed, custom and typo cases."""
+
 import argparse
 import json
 from pathlib import Path

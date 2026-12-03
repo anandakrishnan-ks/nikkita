@@ -6,7 +6,7 @@ Apache rules for clean URLs, redirects and caching.
 
 - Website: [nikkiadvisory.com](https://nikkiadvisory.com/)
 - Repository: [anandakrishnan-ks/nikkita](https://github.com/anandakrishnan-ks/nikkita)
-- Documentation updated: **5 November 2026**
+- Documentation updated: **6 November 2026**
 
 This README describes the current repository. Publishing a Git commit and
 uploading the website to its PHP host are separate steps; production deployment
@@ -14,11 +14,16 @@ and live email delivery must be verified on the host.
 
 ## Current website
 
-The repository contains **58 canonical public pages**, including **10 blog
-articles**, plus the custom `404.html`: **59 HTML pages in total**. All pages
+The repository contains **61 canonical public pages**, including **12 blog
+articles**, plus the custom `404.html`: **62 production HTML pages in total**. All pages
 include shared privacy and consultation components. There are **40 embedded
 page forms** and one shared popup form definition, all using the same submission
 endpoint.
+
+`index.html` serves the Christmas homepage. The immediately previous homepage
+is saved in `index-old.html`, which Apache blocks from public requests. See the
+[Christmas homepage notes](tools/christmas-preview.md) for verification and
+restoration. `index-diwali.html` remains a noindex preview.
 
 | Area | Public pages | Included content |
 | --- | ---: | --- |
@@ -27,13 +32,13 @@ endpoint.
 | UAE jurisdictions | 22 | Mainland, free-zone and offshore setup pages |
 | Corporate services | 7 | Services overview and six service detail pages |
 | Pricing | 6 | Overview, UAE mainland/free-zone/offshore, Saudi Arabia and Bahrain |
-| Insights | 14 | Main and country blog listings, plus ten articles |
+| Insights | 17 | Main and country blog listings, twelve articles and the Rules & Regulations hub |
 | Policies | 3 | Privacy, terms, refund and cancellation policies |
 
 The latest article source is
-[blog/saudi-misa-licence-guide-2026.html](blog/saudi-misa-licence-guide-2026.html),
-with its cover variants and social images under
-`assets/images/blogs/saudi-misa-licence-guide-2026/`. The complete route catalog
+[blog/uae-product-registration.html](blog/uae-product-registration.html),
+with its cover variants and social image under
+`assets/images/blogs/uae-product-registration/`. The complete route catalog
 and public business facts live in [tools/seo-config.json](tools/seo-config.json).
 
 The site includes responsive navigation and business-setup menus, a homepage
@@ -47,7 +52,11 @@ Montserrat and Marcellus fonts.
 ```text
 web/
 ├── index.html, about-us.html, contact-us.html, services.html, ...
-├── blog/                         # Ten article sources
+├── index-copy.html               # Saved standard homepage; blocked on the public site
+├── index-old.html                # Homepage before the Christmas edition; blocked on the public site
+├── index-xmas.html               # Original Christmas preview
+├── index-diwali.html             # Noindex seasonal preview
+├── blog/                         # Twelve article sources
 ├── assets/
 │   ├── css/
 │   │   ├── style.css, responsive.css, site.css
@@ -152,7 +161,7 @@ when their maintained sources change, using the workflow below.
 
 ## Styles, fonts and generated assets
 
-The current CSS build produces **40 bundles for 59 HTML pages**. Edit maintained
+The current CSS build produces **42 bundles for 62 HTML pages**. Edit maintained
 source styles, not `assets/css/optimized/`. Source order, page assignments and
 font variants are recorded in `tools/performance-config.json`.
 
@@ -180,6 +189,32 @@ After adding icons, run `python3 tools/subset-icons.py` before the CSS build.
 When adding a public page, register it in both `tools/seo-config.json` and
 `tools/performance-config.json` before regenerating outputs. Review and commit
 the source changes, generated assets, HTML and generated configuration together.
+
+## Regulatory updates
+
+Edit [tools/regulatory-updates.json](tools/regulatory-updates.json) and run
+`python3 tools/update-regulatory-updates.py` to regenerate the updates in
+`rules-and-regulations.html` and the linked homepage list in `index.html`.
+Each update covers a regulation Nikki Advisory
+has posted about on LinkedIn. Record the original post in `linkedinPostUrl`
+and direct official webpages in `references`.
+Use an optional `relatedArticle` with a `label` and `url` for a Nikki Advisory
+blog post. A section anchor can link directly to the relevant part of the
+article.
+Use `effectiveDate` for an ISO date or `effectiveTiming` for wording such as
+“180 days after gazette publication”. Use `publicationLabel` for an
+announcement date. The page shows all country sections by default in the order
+Saudi Arabia, UAE and Bahrain, with the newest updates first within each
+section. The country buttons filter the sections. The flags use
+[Flagpedia’s public-domain artwork](https://flagpedia.net/download).
+Use `cardSummary` for the short card copy and `cardImage` for a matching
+image name. Images use 480px and 800px WebP variants in
+`assets/images/regulatory/`. For square infographics, use `cardInfographic`
+with the original `file` in that directory, its pixel `size` and `alt` text.
+The `businessImpact` text appears below the image
+under What to do next. The Details & official sources panel contains the
+full summary and official links. The issuing authority, dates,
+LinkedIn link and any related blog follow on the card.
 
 ## Enquiry forms and email delivery
 
@@ -274,14 +309,21 @@ dialog, consultation invitation and desktop launcher. The popup uses a compact
 modal's focus boundary; dialogs support keyboard focus, Escape, backdrop close,
 scroll restoration and reduced motion.
 
+The popup pairs a Museum of the Future photo with concise “next step”
+copy. Its left panel uses deeper sand `#d8c2a6`, blending the photo into a warm
+background with dark, readable text; the form retains footer beige `#f8ecdd`.
+Company name is required alongside name, email, phone and service, in both the shared form
+markup and the server's `consultation-popup` rules; the message remains optional.
+
 The automatic invitation waits five seconds and requires actual scroll beyond
 50% of scrollable distance on desktop, or 60% on screens up to 1024px and touch
 devices. It waits for the cookie banner to be resolved, allows five seconds after
 a privacy choice, and avoids interrupting focused forms or open navigation.
 Contact, policy, error and noindex pages are excluded from automatic invitations.
 
-Desktop visitors can open, minimize and reopen the popup using the consultation
-icon above WhatsApp. Closing preserves the current page's entries and validation
+The submit button reads “Get Enquiry”. Desktop visitors can open, minimize and
+reopen the popup using the envelope icon labelled “Get Enquiry” above WhatsApp.
+Closing preserves the current page's entries and validation
 state in the DOM. Mobile/tablet layouts use the close control without a second
 floating launcher. Entries are not stored in cookies or browser storage.
 
@@ -297,7 +339,7 @@ or forms, but durable cooldowns depend on storage being available.
 
 ## SEO, content and caching
 
-`tools/seo-config.json` is the source of truth for the 58-page canonical catalog,
+`tools/seo-config.json` is the source of truth for the 61-page canonical catalog,
 public business facts, page relationships, search titles, curated `llms.txt` links
 and responsive image sources. Visible content and FAQ answers stay in the HTML.
 
@@ -317,7 +359,8 @@ duplicating public HTML.
 
 `python3 tools/optimize-images.py` rebuilds configured WebP derivatives from
 retained PNG/JPEG sources. On macOS, `swift tools/create-social-images.swift`
-rebuilds the two site-wide social previews. Keep new article image variants,
+exports the five social formats from the reviewed image-generation masters.
+Keep new article image variants,
 metadata and listing entries aligned with the public route catalog.
 
 Apache rules make HTML/text/XML revalidate, give content-versioned CSS/JS a
@@ -325,6 +368,131 @@ one-year immutable cache, unversioned CSS/JS a seven-day cache, and images/fonts
 a 30-day cache. Use new filenames for replaced imagery and purge hosting/CDN
 caches when publishing. Preserve existing Search Console/Bing verification, and
 submit `https://nikkiadvisory.com/sitemap.xml` after relevant changes.
+
+## Social sharing images
+
+The site-wide artwork uses ivory white, footer beige, gold and a warm Dubai
+skyline. New filenames replace the previous green design in Open Graph and
+Twitter card tags; the older OG/square URLs also serve the new artwork for
+compatibility. Article-specific cover images remain in place.
+
+All exports are JPEGs in `assets/images/social/`, with sRGB colour and no alpha.
+The landscape card uses the approximately 1.91:1 link-preview shape described in
+[LinkedIn's sharing guidance](https://www.linkedin.com/help/linkedin/answer/a521928).
+
+| Export filename | Dimensions | Intended use |
+| --- | --- | --- |
+| `nikki-advisory-og-beige-gold-20261106.jpg` | 1200 × 630 | Primary website link preview |
+| `nikki-advisory-x-beige-gold-20261106.jpg` | 1200 × 600 | X large-image card, 2:1 |
+| `nikki-advisory-square-beige-gold-20261106.jpg` | 1200 × 1200 | Square OG fallback and posts |
+| `nikki-advisory-feed-beige-gold-20261106.jpg` | 1080 × 1350 | Portrait feed posts, 4:5 |
+| `nikki-advisory-story-beige-gold-20261106.jpg` | 1080 × 1920 | Stories and status uploads, 9:16 |
+
+Feed/story exports are upload assets; the site's metadata selects the landscape,
+X and square versions for link previews. Existing social posts may retain cached
+previews until the platform re-scrapes the URL after deployment.
+
+Creative artwork was made with the built-in `image_gen` tool. Exact prompts are
+in `tools/social-image-prompts.json`, reviewed masters in
+`tools/social-image-masters/`, and output dimensions in
+`tools/social-image-exports.json`. The Swift exporter only resizes and trims a
+narrow edge to match each exact ratio; it does not stretch the design or recreate
+the former green layout. Keep these tooling sources outside production uploads.
+
+## Diwali homepage preview
+
+`index-diwali.html` loads the standalone `assets/css/diwali.css` and
+`assets/js/diwali.js` layer. It retains `noindex, nofollow` and the homepage
+canonical. `index-copy.html` archives the homepage from before the Diwali edition.
+
+Open `/index-diwali` (`/index-diwali.html` on a static server) for the preview.
+The greeting uses the footer's beige
+`#f8ecdd`, emerald text `#032d25`, gold `#d3b184` and Montserrat body text.
+“Happy Diwali” uses Great Vibes calligraphy in both the loader and banner: a self-hosted, 6 KB
+greeting-only WOFF2 in `assets/diwali/`, with its SIL Open Font License alongside.
+The font comes from [Google Fonts](https://github.com/google/fonts/tree/main/ofl/greatvibes);
+visitors make no external font requests. The existing dark-text logo variant
+`logo-600.webp` stays legible against the light background.
+
+The opening lasts about 7.2 seconds including its fade. One large multicolour
+chrysanthemum burst leads the animation before “Happy Diwali” appears, followed
+by four smaller staggered fireworks. The logo is enlarged to 220–280px (180px
+in short landscape viewports). The greeting stays visible until the page reveal.
+Reduced motion skips all fireworks. Only Skip, Escape outside the
+cookie UI, a click/tap on the overlay surface, or its timer dismiss it. Cookie
+clicks and keys are isolated from the greeting; consent logic and storage are
+unchanged. By default the cookie banner waits until the greeting finishes or is
+skipped. This uses a temporary CSS visibility class, not consent state or the
+shared banner's `hidden` attribute. Returning visitors and sessions that have
+already seen the greeting retain the normal cookie-banner behavior.
+
+With `DEFER_COOKIE_BANNER = false`, the banner stays above the greeting instead;
+Accept, Reject, preferences, Tab and Escape within cookie controls never close,
+restart or pause the greeting. Preferences retain their own focus and scroll
+handling even if the greeting's timer finishes behind them.
+
+The preview uses the standard homepage's section backgrounds, navigation colors,
+business typography and portrait styling. Festive accents use the footer's beige
+`#f8ecdd` and gold. The “Happy Diwali” banner message sits directly on the image,
+left-aligned above the main content. The earlier arched diya artwork sits to the
+left of the message at 44px wide on mobile and 60px on larger screens, with its
+gentle flame animation. The group has no background card or border.
+The whole group stays visible for eight seconds after the opening finishes or
+is skipped, then fades out and is removed together. Returning visitors who
+skip the opening via the session rule get the eight-second banner immediately.
+The group adapts to mobile without overlapping the business content; its removal
+does not move the page or take focus. Business copy, links, forms and imagery are unchanged.
+
+Section and enquiry headings retain their clean original design: no diya icons
+or image-banner badges are added. Hero bokeh (seven dots, three on mobile),
+a header gold hairline and CTA hover glow complete the treatment. Decorations
+stay out of flow and do not change layout. The small hero diya's flame flickers
+gently; the lamp stays still. Reduced motion uses a three-second static opening;
+the on-page greeting, particles, header decoration and CTA glow are hidden.
+
+Configuration is at the top of `assets/js/diwali.js`:
+
+| Constant | Default | Purpose |
+| --- | --- | --- |
+| `ENABLE_DIWALI_THEME` | `true` | Master effects switch |
+| `DIWALI_WINDOW` | `2026-11-05` to `2026-11-12`, `Asia/Kolkata` | Inclusive festival window in IST; effects stop outside it |
+| `FREQUENCY` | `'session'` | Play once per browser session; `'page'` replays on each page load |
+| `SESSION_KEY` | `'nk_diwali_seen_2026'` | Session-only greeting marker; contains no visitor details |
+| `DEFER_COOKIE_BANNER` | `true` | Show the cookie banner after the opening; `false` allows independent coexistence above it |
+| `DURATION` | `6800` | Opening animation duration in milliseconds, followed by a 400ms fade |
+| `BANNER_GREETING_DURATION` | `8000` | Banner greeting visibility in milliseconds after the opening; the entire group fades out together |
+| `FESTIVE_TOUCHES` | All four options `true` | `pageEdition` enables the timed banner; `heroLights`, `headerHairline` and `ctaGlow` control the smaller accents |
+
+The master switch and date window disable both the opening and all on-page
+touches. Set all `FESTIVE_TOUCHES` options to `false` to keep only the opening.
+
+To replay during review, clear that sessionStorage key or use a fresh browser
+session. When storage is blocked, the greeting still works but the session limit
+cannot persist. Outside the date window, adjust the constants deliberately for
+review. After editing the effect assets, refresh their content-hash query strings
+in `index-diwali.html`.
+
+Run the focused browser check with the development dependencies installed:
+
+```sh
+python3 tools/audit-diwali.py --base-url http://127.0.0.1:8765
+```
+
+It checks the original/copy relationship, responsive decoration geometry and
+cleanup, session/date gates, keyboard/touch dismissal, reduced motion, all four
+cookie/overlay combinations, and independent cookie events and preferences.
+Reports and screenshots go to `/tmp/nikki-diwali-audit/`; external requests are
+blocked. The canvas reuses a capped object pool: regular bursts stay within 120
+particles on desktop or 60 on mobile; the large opening burst uses 288 or 144. Its DPR
+cap is 2, and it pauses when the document is hidden. The combined effect CSS/JS
+is below 15 KB gzipped, plus the 6 KB greeting font; no animation library is added.
+Fireworks mix gold, rose, violet, teal, blue and coral; colours are configured in
+`FIREWORK_COLORS` independently of the beige and emerald website palette.
+
+The backup and preview stay outside the public SEO and performance catalogs.
+Apache returns 404 for `/index-copy` and `/index-copy.html`. The CSS builder keeps
+the seasonal stylesheet separate from the homepage bundles. The audit command
+above was used while the Diwali edition was the active homepage.
 
 ## Checks and audit tools
 

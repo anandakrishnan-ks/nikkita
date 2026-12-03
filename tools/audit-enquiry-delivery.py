@@ -33,6 +33,7 @@ class Capture(socketserver.ThreadingTCPServer):
         self.reject_staff = False
         self.reject_ack = False
         self.stall = False
+        self.hold_staff = None
         super().__init__(('127.0.0.1', 0), Session)
 
     def get_request(self):
@@ -83,6 +84,9 @@ class Session(socketserver.StreamRequestHandler):
                     message = {'connection': connection, 'recipients': recipients[:],
                                'body': message_from_bytes(bytes(body)), 'started': time.time()}
                     self.server.messages.append(message)
+                    staff_gate = self.server.hold_staff
+                    if is_staff and staff_gate is not None:
+                        staff_gate.wait(10)
                     if not is_staff:
                         time.sleep(.8)  # A slow optional acknowledgement.
                     rejected = self.server.reject_staff if is_staff else self.server.reject_ack
@@ -270,12 +274,13 @@ function curl_close($handle) {}
             results.append({'case': 'valid submissions from all 41 form definitions reach staff and customer via real PHPMailer', 'status': 'pass'})
 
             for changes in ({'form_id': 'made-up-form'}, {'phone': '123456789012345'},
-                            {'service_required': 'Unrecognised service'}, {'company_site': 'spam.example'}):
+                            {'service_required': 'Unrecognised service'}, {'company_site': 'spam.example'},
+                            {'company_name': ''}, {'company_name': '   '}, {'company_name': ['Array']}):
                 post.update(changes)
                 response, event, _ = run()
                 assert not response['success'] and capture.connections == 0, changes
                 post.clear(); post.update(original)
-            results.append({'case': 'unknown form, invalid phone, invalid choice and honeypot never reach SMTP', 'status': 'pass'})
+            results.append({'case': 'unknown form, invalid phone/choice, honeypot and empty/whitespace/array company names never reach SMTP', 'status': 'pass'})
 
             response, event, _ = run()
             assert response['success'] and len(capture.messages) == 2
@@ -288,11 +293,18 @@ function curl_close($handle) {}
             command = [str(args.php), '-d', 'openssl.cafile=' + str(certificate), '-d', 'auto_prepend_file=' + str(bootstrap), str(endpoint)]
             env = {**os.environ, 'QA_POST': json.dumps(post), 'QA_FINISH': 'unsupported', 'QA_EVENTS': str(events), 'QA_VERIFY': 'allow'}
             capture.connections = 0; capture.messages.clear()
+            # Keep the first delivery in flight while a slower PHP CLI starts
+            # the second request; process startup must not decide the outcome.
+            capture.hold_staff = threading.Event()
             first = subprocess.Popen(command, env=env, stdout=subprocess.PIPE, stderr=subprocess.PIPE, text=True)
             deadline = time.time() + 5
             while capture.connections == 0 and time.time() < deadline:
                 time.sleep(.01)
-            second = subprocess.run(command, env=env, capture_output=True, text=True, timeout=25)
+            try:
+                second = subprocess.run(command, env=env, capture_output=True, text=True, timeout=25)
+            finally:
+                capture.hold_staff.set()
+                capture.hold_staff = None
             stdout, stderr = first.communicate(timeout=25)
             assert first.returncode == 0, stderr
             assert json.loads(stdout)['success'] and not json.loads(second.stdout)['success'], second.stdout

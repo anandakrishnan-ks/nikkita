@@ -97,8 +97,12 @@
       "optimized_bytes": 17021
     },
     "assets/css/pages/blog-categories.css": {
-      "original_bytes": 3607,
-      "optimized_bytes": 2681
+      "original_bytes": 3803,
+      "optimized_bytes": 2842
+    },
+    "assets/css/pages/rules-and-regulations.css": {
+      "original_bytes": 12771,
+      "optimized_bytes": 10100
     },
     "assets/css/pages/business-setup-uae.css": {
       "original_bytes": 9950,
@@ -145,8 +149,8 @@
       "optimized_bytes": 18275
     },
     "assets/css/pages/index.css": {
-      "original_bytes": 41628,
-      "optimized_bytes": 33838
+      "original_bytes": 49161,
+      "optimized_bytes": 40375
     },
     "assets/css/pages/jafza.css": {
       "original_bytes": 28746,
@@ -195,6 +199,10 @@
     "assets/css/pages/misa-licence-guide.css": {
       "original_bytes": 3585,
       "optimized_bytes": 3065
+    },
+    "assets/css/pages/uae-free-zone-mainland-transfer.css": {
+      "original_bytes": 1552,
+      "optimized_bytes": 1295
     }
   },
   "bundles": {
@@ -314,7 +322,15 @@
         "assets/css/pages/blog-categories.css",
         "assets/css/banner-images.css"
       ],
-      "bytes": 39923
+      "bytes": 40084
+    },
+    "assets/css/optimized/page-rules-and-regulations.css": {
+      "sources": [
+        "assets/css/pages/blogs-contact.css",
+        "assets/css/pages/rules-and-regulations.css",
+        "assets/css/banner-images.css"
+      ],
+      "bytes": 47342
     },
     "assets/css/optimized/page-business-setup-uae.css": {
       "sources": [
@@ -401,7 +417,7 @@
         "assets/css/pages/index.css",
         "assets/css/banner-images.css"
       ],
-      "bytes": 54058
+      "bytes": 60595
     },
     "assets/css/optimized/page-jafza-company-formation.css": {
       "sources": [
@@ -518,6 +534,15 @@
         "assets/css/pages/misa-licence-guide.css"
       ],
       "bytes": 50763
+    },
+    "assets/css/optimized/page-blog-uae-free-zone-mainland-company-transfer-options.css": {
+      "sources": [
+        "assets/css/pages/blogs-contact.css",
+        "assets/css/pages/blog-detail.css",
+        "assets/css/banner-images.css",
+        "assets/css/pages/uae-free-zone-mainland-transfer.css"
+      ],
+      "bytes": 48993
     }
   },
   "pages": {
@@ -633,7 +658,7 @@
     },
     "blogs-bahrain.html": {
       "theme": "/assets/css/optimized/theme-full.css?v=613f02e4b247",
-      "detail": "/assets/css/optimized/page-blogs-bahrain.css?v=4c4002d06337",
+      "detail": "/assets/css/optimized/page-blogs-bahrain.css?v=914443ed5675",
       "font_preloads": [
         "/assets/fonts/montserrat-v31-c4f4a8cd0b.woff2",
         "/assets/fonts/marcellus-v14-d28139d152.woff2",
@@ -643,7 +668,7 @@
     },
     "blogs-saudi-arabia.html": {
       "theme": "/assets/css/optimized/theme-full.css?v=613f02e4b247",
-      "detail": "/assets/css/optimized/page-blogs-bahrain.css?v=4c4002d06337",
+      "detail": "/assets/css/optimized/page-blogs-bahrain.css?v=914443ed5675",
       "font_preloads": [
         "/assets/fonts/montserrat-v31-c4f4a8cd0b.woff2",
         "/assets/fonts/marcellus-v14-d28139d152.woff2",
@@ -653,7 +678,7 @@
     },
     "blogs-uae.html": {
       "theme": "/assets/css/optimized/theme-full.css?v=613f02e4b247",
-      "detail": "/assets/css/optimized/page-blogs-bahrain.css?v=4c4002d06337",
+      "detail": "/assets/css/optimized/page-blogs-bahrain.css?v=914443ed5675",
       "font_preloads": [
         "/assets/fonts/montserrat-v31-c4f4a8cd0b.woff2",
         "/assets/fonts/marcellus-v14-d28139d152.woff2",
@@ -663,7 +688,17 @@
     },
     "blogs.html": {
       "theme": "/assets/css/optimized/theme-full.css?v=613f02e4b247",
-      "detail": "/assets/css/optimized/page-blogs-bahrain.css?v=4c4002d06337",
+      "detail": "/assets/css/optimized/page-blogs-bahrain.css?v=914443ed5675",
+      "font_preloads": [
+        "/assets/fonts/montserrat-v31-c4f4a8cd0b.woff2",
+        "/assets/fonts/marcellus-v14-d28139d152.woff2",
+        "/assets/fonts/la-solid-900-site-6a1aa8681b82.woff2",
+        "/assets/fonts/la-brands-400-site-90e0eb579ded.woff2"
+      ]
+    },
+    "rules-and-regulations.html": {
+      "theme": "/assets/css/optimized/theme-full.css?v=613f02e4b247",
+      "detail": "/assets/css/optimized/page-rules-and-regulations.css?v=2f060e682f86",
       "font_preloads": [
         "/assets/fonts/montserrat-v31-c4f4a8cd0b.woff2",
         "/assets/fonts/marcellus-v14-d28139d152.woff2",
@@ -803,7 +838,7 @@
     },
     "index.html": {
       "theme": "/assets/css/optimized/theme-home.css?v=4895f4a452f0",
-      "detail": "/assets/css/optimized/page-index.css?v=2052202abed3",
+      "detail": "/assets/css/optimized/page-index.css?v=9a4382c74b6d",
       "font_preloads": [
         "/assets/fonts/montserrat-v31-c4f4a8cd0b.woff2",
         "/assets/fonts/marcellus-v14-d28139d152.woff2",
@@ -1104,6 +1139,26 @@
     "blog/saudi-misa-licence-guide-2026.html": {
       "theme": "/assets/css/optimized/theme-standard.css?v=006640a63bfd",
       "detail": "/assets/css/optimized/page-blog-saudi-misa-licence-guide-2026.css?v=7bfc0d5b74a5",
+      "font_preloads": [
+        "/assets/fonts/montserrat-v31-c4f4a8cd0b.woff2",
+        "/assets/fonts/marcellus-v14-d28139d152.woff2",
+        "/assets/fonts/la-solid-900-site-6a1aa8681b82.woff2",
+        "/assets/fonts/la-brands-400-site-90e0eb579ded.woff2"
+      ]
+    },
+    "blog/uae-free-zone-mainland-company-transfer-options.html": {
+      "theme": "/assets/css/optimized/theme-standard.css?v=006640a63bfd",
+      "detail": "/assets/css/optimized/page-blog-uae-free-zone-mainland-company-transfer-options.css?v=eb5336a0d867",
+      "font_preloads": [
+        "/assets/fonts/montserrat-v31-c4f4a8cd0b.woff2",
+        "/assets/fonts/marcellus-v14-d28139d152.woff2",
+        "/assets/fonts/la-solid-900-site-6a1aa8681b82.woff2",
+        "/assets/fonts/la-brands-400-site-90e0eb579ded.woff2"
+      ]
+    },
+    "blog/uae-product-registration.html": {
+      "theme": "/assets/css/optimized/theme-standard.css?v=006640a63bfd",
+      "detail": "/assets/css/optimized/page-blog-uae-free-zone-mainland-company-transfer-options.css?v=eb5336a0d867",
       "font_preloads": [
         "/assets/fonts/montserrat-v31-c4f4a8cd0b.woff2",
         "/assets/fonts/marcellus-v14-d28139d152.woff2",

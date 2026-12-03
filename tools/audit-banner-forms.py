@@ -1,6 +1,5 @@
 #!/usr/bin/env python3
 """Check responsive banners and country selectors against a local static server.
-
 Requires Pillow and Playwright. No enquiry is sent: CAPTCHA and mail are mocked.
 Example: python3 tools/audit-banner-forms.py --base-url http://127.0.0.1:8765
 """

@@ -1,0 +1,84 @@
+.bd-content .bd-inline-link {
+  color: #7b571e;
+  font-weight: 600;
+  text-decoration: underline;
+  text-underline-offset: .18em;
+}
+
+.bd-content .bd-inline-link:hover {
+  color: var(--bd-green);
+}
+
+.bd-content :is(.bd-inline-link, .bd-contact-line a):focus-visible {
+  outline: 2px solid var(--bd-gold);
+  outline-offset: 3px;
+}
+
+.bd-content .bd-icon-list {
+  padding-inline-start: 0;
+  list-style: none;
+}
+
+.bd-icon-list > li {
+  position: relative;
+  padding-inline-start: 32px;
+}
+
+.bd-icon-list > li > .las {
+  position: absolute;
+  inset-block-start: 3px;
+  inset-inline-start: 0;
+  display: grid;
+  width: 22px;
+  height: 22px;
+  place-items: center;
+  border-radius: 50%;
+  background: #f4ecda;
+  color: #785722;
+  font-size: 13px;
+}
+
+.bd-comparison-table {
+  width: 100%;
+  margin: 24px 0 32px;
+  border: 1px solid var(--bd-line);
+  border-collapse: collapse;
+  table-layout: fixed;
+  font-size: clamp(13px, 1.5vw, 14px);
+  line-height: 1.65;
+}
+
+.bd-comparison-table :is(th, td) {
+  padding: clamp(10px, 1.65vw, 17px);
+  border-bottom: 1px solid var(--bd-line);
+  text-align: start;
+  vertical-align: top;
+  overflow-wrap: anywhere;
+}
+
+.bd-comparison-table thead th {
+  background: var(--bd-green);
+  color: #fff;
+  font-weight: 600;
+}
+
+.bd-comparison-table thead th:first-child {
+  width: 42%;
+}
+
+.bd-comparison-table tbody th {
+  color: var(--bd-ink);
+  font-weight: 600;
+}
+
+.bd-comparison-table tbody tr:nth-child(even) {
+  background: #f8f8f3;
+}
+
+.bd-content .bd-signoff {
+  margin-top: 28px;
+}
+
+.bd-faq-answer p + p {
+  margin-top: 14px;
+}

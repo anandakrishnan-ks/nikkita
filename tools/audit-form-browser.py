@@ -88,6 +88,16 @@ def main():
                 pg.screenshot(path=str(args.output / f'popup-email-suggestion-{width}.png'))
             form.locator('.enquiry-email-suggestion').click()
             expect(form.locator('[name="email"]')).to_have_value('visitor@gmail.com')
+            if name == 'consultation-popup':
+                company = form.locator('[name="company_name"]')
+                expect(company).to_have_attribute('required', '')
+                for value in ('', '   '):
+                    company.fill(value)
+                    form.evaluate('(form)=>form.requestSubmit()')
+                    expect(company).to_have_attribute('aria-invalid', 'true')
+                    expect(form.locator('#nv-company-error')).to_be_visible()
+                    assert len(submissions) == before, 'Missing company must never trigger submission'
+                company.fill('Audit Company')
             if width < 768:
                 assert form.locator('[name="email"]').evaluate('(el)=>parseFloat(getComputedStyle(el).fontSize)') >= 16
                 assert form.locator('[name="phone"]').evaluate('(el)=>parseFloat(getComputedStyle(el).fontSize)') >= 16
@@ -135,9 +145,13 @@ def main():
             pg.locator('[data-open-lead]').evaluate('(button)=>button.click()')
             expect(pg.locator('#nv-lead-dialog')).to_be_visible()
             form = pg.locator('.nv-form')
+            photo = pg.locator('.nv-lead-photo')
+            assert photo.get_attribute('src') == '/assets/images/locations/uae/dubai-mainland/museum-of-the-future-640.webp'
+            assert photo.evaluate('(img)=>img.decode().then(()=>img.naturalWidth>0)')
+            assert 'chapter' not in pg.locator('.nv-lead').inner_text().lower()
             pg.screenshot(path=str(args.output / f'popup-{width}.png'), full_page=False)
             footer_beige = 'rgb(248, 236, 221)'  # #f8ecdd from footer-v2.css
-            assert pg.locator('.nv-lead-story').evaluate('(el)=>getComputedStyle(el).backgroundColor') == footer_beige
+            assert pg.locator('.nv-lead-story').evaluate('(el)=>getComputedStyle(el).backgroundColor') == 'rgb(216, 194, 166)'
             assert pg.locator('.nv-lead').evaluate('(el)=>getComputedStyle(el).backgroundColor') == footer_beige
             assert 'Marcellus' in pg.locator('#nv-lead-title').evaluate('(el)=>getComputedStyle(el).fontFamily')
             assert 'Montserrat' in form.evaluate('(el)=>getComputedStyle(el).fontFamily')

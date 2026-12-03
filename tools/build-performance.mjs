@@ -23,8 +23,10 @@ const write = (relative, data) => {
 const walk = directory => fs.readdirSync(path.join(root, directory), {withFileTypes:true})
   .flatMap(entry => entry.isDirectory() ? walk(`${directory}/${entry.name}`) : [`${directory}/${entry.name}`]);
 const pages = Object.keys(config.pages);
+const privateCopies = new Set(['index-copy.html', 'index-old.html', 'index-diwali.html', 'index-xmas.html']);
 const actualPages = [...fs.readdirSync(root).filter(name=>name.endsWith('.html')),
-  ...fs.readdirSync(path.join(root, 'blog')).filter(name=>name.endsWith('.html')).map(name=>`blog/${name}`)];
+  ...fs.readdirSync(path.join(root, 'blog')).filter(name=>name.endsWith('.html')).map(name=>`blog/${name}`)]
+  .filter(name=>!privateCopies.has(name));
 if (actualPages.some(name=>!config.pages[name])) throw new Error('Add new pages to tools/performance-config.json before building.');
 const content = [...pages, ...walk('assets/js').filter(name=>name.endsWith('.js') && !name.includes('/vendor/'))];
 const safelist = [...config.safelist, /^swiper-/, /^nikki-/, /^is-/, /^services-menu-/, /^menu-toggle-/];
@@ -125,9 +127,8 @@ for (const [page,settings] of Object.entries(config.pages)) {
     if (a.rel==='preconnect' && /fonts\.(?:googleapis|gstatic)\.com/.test(href)) return '';
     if (a.rel==='preload' && (a.as==='style' || href.includes('star-shape.svg') || href.includes('/brand/logo-600.webp'))) return '';
     if (a.rel!=='stylesheet') return tag;
-    // Runtime forms/popups exist on every page, including pages without a
-    // static form. Keep their shared styles available outside page bundles.
-    if (href.includes('/visitor-components.css') || href.includes('/enquiry-forms.css')) return tag;
+    // Keep shared runtime forms/popups and seasonal effects outside page bundles.
+    if (href.includes('/visitor-components.css') || href.includes('/enquiry-forms.css') || href.includes('/diwali.css')) return tag;
     const name=path.posix.basename(href.split('?')[0]);
     if (href.includes('fonts.googleapis.com') || sharedNames.has(name) || /\/optimized\/theme-/.test(href)) {
       // Remove the earlier duplicate footer link; the bundle contains its final

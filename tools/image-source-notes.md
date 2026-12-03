@@ -374,3 +374,66 @@ The paths recorded above identify the original images and earlier deliverables.
 Current files are organized under `assets/images/` and `assets/icons/`. The exact
 old-to-new mapping is retained in `tools/reorganization-report.json`; responsive
 WebP file paths in `tools/banner-assets.json` use the current locations.
+
+## Rules and Regulations imagery
+
+The built-in ImageGen tool generated the originals. The site uses responsive WebP copies in `assets/images/regulatory/`.
+
+### `hero-{960,1536,2160}.webp and hero-mobile-{640,960}.webp`
+
+Create an editorial photograph for the wide breadcrumb banner of Nikki Advisory’s GCC Rules & Regulations page. Photograph a refined contemporary Gulf legal office, with a real brushed-brass balance scale and a slim closed dark green leather portfolio on a limestone console at the right. Warm architectural sunlight enters through tall geometric screens in the distant right background. Leave the entire left 55 percent calm, very dark forest green and visually quiet for white website text. Compose for an extra-wide 3:1 center crop with the scales, their beam and the console all inside the middle half of the image vertically. Photorealistic interior editorial photography, soft shadows, natural stone grain, restrained dark green, limestone and brass. No lettering, marks, signage, logos, people, or watermark.
+
+### `consumer-protection-{480,800}.webp`
+
+Create a landscape editorial photograph for a compact website card about consumer protection law. On a warm limestone retail counter, show a small unbranded cream product box beside a curled till receipt and a dark green clipboard with discreet verification marks. A brushed brass pen catches soft window light. Authentic materials, refined close-up product photography, a clear focal point within the middle of a 2:1 wide crop. Restrained Nikki Advisory palette of warm ivory, dark forest green and brushed brass. No readable text, brand marks, people, or watermark.
+
+### `technical-engineering-{480,800}.webp`
+
+Create a landscape editorial photograph for a compact website card about Saudi technical engineering occupations. On a dark forest green architect's desk, photograph an ivory hard hat beside neatly rolled structural drawings, with one partially unrolled blueprint and a precision ruler. Soft warm natural side light and realistic paper texture, a composed professional consultancy editorial rather than industrial stock photography. Keep important objects in the middle band of a wide 2:1 crop. Dark green, ivory and subtle brass accents. No readable lettering, logos, people, or watermark.
+
+### `electronic-invoicing-{480,800}.webp`
+
+Create a landscape editorial photograph for a compact website card about UAE electronic invoicing. A slim tablet angled on an elegant deep green desk shows simple, abstract invoice rows and columns with no readable text. Beside it is a small off-white invoice sheet and a metallic stylus. Soft daylight, genuine glass and paper texture, understated premium financial-consultancy photography with an immediately legible central subject inside a wide 2:1 crop. Dark forest green, parchment white and quiet brass. No logos, rendered text, people, or watermark.
+
+### `vat-verification-{480,800}.webp`
+
+Create a landscape editorial photograph for a compact website card about supplier verification for UAE VAT. Show a brass-rimmed magnifying glass over a paper supplier checklist with subtle check marks, alongside a small matte dark green calculator and the corner of a neatly packaged sample shipment. Viewed from a gentle overhead angle on warm limestone with real shadow and paper texture. Restrained classic consultancy photography, ivory, muted green and aged brass, main objects centered in a wide 2:1 crop. No readable lettering, logos, people, or watermark.
+
+### `wage-enforcement-{480,800}.webp`
+
+Create a landscape editorial photograph for a compact website card about the enforcement of wages in Saudi employment contracts. Photograph a neatly aligned contract sheet with faint ruled lines and two empty signature lines, a dark green leather folder and an understated brass fountain pen crossing the paper. A small analog desktop clock in the softly focused background conveys deadline and payment timing. Authentic quiet office photography, warm ivory, forest green and brass. Keep the contract and pen centered vertically for a 2:1 wide crop. No readable text, seals, signatures, logos, people, or watermark.
+
+## UAE Free Zone to Mainland article imagery
+
+The blog listings, homepage and sharing previews use the supplied
+`IMG_0119.JPEG` artwork. The 16:9 WebP thumbnails and
+`thumbnail-2026-guide-share.jpg` are saved under
+`assets/images/blogs/uae-free-zone-mainland-company-transfer-options/`.
+
+### UAE Free Zone to Mainland bridge illustration
+
+The built-in ImageGen tool created the article cover. Its responsive assets
+are `cover-transition-{640,960,1536}.webp` in the same directory.
+
+```text
+Use case: photorealistic-natural
+Asset type: Wide editorial lead image inside a UAE business guide about moving a Free Zone company to Mainland
+Primary request: Create one realistic architectural scene where a continuous, clearly visible pedestrian bridge leads from a low-rise free-zone logistics and technology campus to a busy-looking mainland commercial district. The route between the two environments is the subject.
+Scene and composition: View the bridge from a slightly elevated three-quarter angle, with its entry in the lower-left foreground by contemporary low-rise business buildings. Include a restrained hint of container handling or port cranes in the far-left background. The same bridge runs diagonally through the middle ground and connects directly to the entrance plaza of a refined high-rise business district on the right with a softly defined Dubai-inspired skyline. The visual journey should read immediately from left foreground to right background. Wide 16:9 editorial composition with the bridge, both districts, and key skyline detail safely inside the central crop.
+Style and light: Premium architectural photography with realistic construction, warm late-afternoon Gulf light, natural limestone and glass, understated olive landscaping and muted brass rail details. Keep the architecture legible and the photo calm. Illustrative scene inspired by the UAE, with no claim to show an actual named route.
+Constraints: No readable lettering, logos, flags, signage, watermark, arrows, text overlays, collage seams, or fantastical architecture.
+```
+
+### Initial article cover
+
+The built-in ImageGen tool generated the desk photograph for the original
+`cover-{640,960,1536}.webp` files.
+
+```text
+Use case: photorealistic-natural
+Asset type: Landscape editorial photograph for a UAE business advisory article on moving a Free Zone company to mainland UAE, also used for article cards.
+Primary request: Show a company's commercial registration and the transition between a free zone and mainland business operations through a believable editorial scene.
+Scene: A contemporary Dubai advisory office with a waterfront commercial skyline and understated port infrastructure softened in the window behind the desk. On a light stone desk in the foreground, two neatly arranged stacks of registration paperwork in distinct olive and ivory folders, a brass pen resting across the top document and a folded, unlabelled planning map beside them. Document lines are abstract and illegible.
+Style and framing: Premium editorial photography, horizontal 3:2 composition, the paperwork and skyline both identifiable within the central crop for use on desktop and mobile. Natural warm morning light, muted ivory, olive and brass accents, softly defined architectural detail. Restrained, realistic and professional.
+Constraints: No people, captions, legible text, typographic overlays, fabricated government seals, logos, watermarks or decorative symbols.
+```

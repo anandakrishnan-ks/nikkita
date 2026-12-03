@@ -185,7 +185,9 @@ MAINTENANCE = {
     'tools/banner-assets.json': 'Inventory consumed by the banner regression audit',
     'tools/image-source-notes.md': 'Photo attribution and source/licensing provenance',
     'tools/update-seo.py': 'Maintains metadata, sitemap, and RSS after content edits',
-    'tools/create-social-images.swift': 'Maintains the two social preview images',
+    'tools/create-social-images.swift': 'Exports exact social-media dimensions from reviewed artwork',
+    'tools/social-image-exports.json': 'Social image export dimensions and legacy URL aliases',
+    'tools/social-image-prompts.json': 'Image-generation prompts for the beige-and-gold social artwork',
     'tools/cleanup-report.json': 'Historical record of the preceding asset cleanup',
     'tools/reorganization-report.json': 'File move map, URL compatibility, and verification for the current layout',
     'tools/live-audit-report.json': 'Public server crawl findings and locally prepared favicon corrections',
@@ -198,8 +200,14 @@ MAINTENANCE = {
     'assets/js/vendor/aos.js': 'Retained for historical asset URLs; current pages contain no data-aos animations',
     'assets/css/vendor/aos.css': 'Retained for historical asset URLs; current pages contain no data-aos animations',
     'assets/js/data/COUNTRY_CODES_SOURCE.md': 'Required country-data attribution',
-    'assets/images/social/source-dubai-skyline.jpg': 'Source consumed by the retained social-preview generator',
+    'assets/images/social/source-dubai-skyline.jpg': 'Original UAE photograph used as an image-generation reference',
+    'assets/images/social/nikki-advisory-og.jpg': 'Compatibility URL for previously shared website links',
+    'assets/images/social/nikki-advisory-square.jpg': 'Compatibility URL for previously shared square previews',
+    'assets/images/social/nikki-advisory-feed-beige-gold-20261106.jpg': 'Portrait social post upload asset',
+    'assets/images/social/nikki-advisory-story-beige-gold-20261106.jpg': 'Story/status upload asset',
 }
+MAINTENANCE.update({str(p.relative_to(ROOT)): 'Reviewed social-artwork master used by the export script'
+                    for p in (ROOT / 'tools/social-image-masters').glob('*.png')})
 MAINTENANCE.update({source: 'Original consumed by tools/optimize-images.py; retained without changes'
                     for source in json.loads((ROOT / 'tools/seo-config.json').read_text())['image_derivatives']})
 

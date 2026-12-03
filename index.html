@@ -21,7 +21,7 @@
       content="Nikki Advisory, UAE Business Setup, Company Formation, GCC Business Advisory, Saudi Arabia Business Setup, Bahrain Business Setup"
     />
     <link rel="stylesheet" href="/assets/css/optimized/theme-home.css?v=4895f4a452f0" />
-    <link rel="stylesheet" href="/assets/css/optimized/page-index.css?v=2052202abed3" />
+    <link rel="stylesheet" href="/assets/css/optimized/page-index.css?v=9a4382c74b6d" />
     <link rel="icon" type="image/x-icon" href="/assets/icons/favicons/favicon.ico?v=20261024-favicon" sizes="any" />
       <link rel="icon" type="image/png" href="/assets/icons/favicons/favicon-32x32.png?v=20261024-favicon" sizes="32x32" />
       <link rel="icon" type="image/png" href="/assets/icons/favicons/favicon-16x16.png?v=20261024-favicon" sizes="16x16" />
@@ -58,9 +58,61 @@
     <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"name":"Nikki Advisory","description":"Business setup and advisory across the UAE, Saudi Arabia and Bahrain, with support for company formation, business structuring, corporate compliance and ongoing operations.","email":"info@nikkiadvisory.com","telephone":"+971521559885","logo":{"@type":"ImageObject","@id":"https://nikkiadvisory.com/#logo","url":"https://nikkiadvisory.com/assets/images/brand/logo.png","width":2304,"height":800},"address":{"@type":"PostalAddress","addressLocality":"Ajman","addressCountry":"AE"},"areaServed":[{"@type":"Country","name":"United Arab Emirates"},{"@type":"Country","name":"Saudi Arabia"},{"@type":"Country","name":"Bahrain"}],"sameAs":["https://www.linkedin.com/company/nikkiadvisory/","https://www.instagram.com/nikkiadvisory/"],"@type":"Organization","@id":"https://nikkiadvisory.com/#organization","url":"https://nikkiadvisory.com/","image":"https://nikkiadvisory.com/assets/images/social/nikki-advisory-og.jpg","contactPoint":{"@type":"ContactPoint","contactType":"enquiries","email":"info@nikkiadvisory.com","telephone":"+971521559885","url":"https://nikkiadvisory.com/contact-us"},"founder":{"@type":"Person","@id":"https://nikkiadvisory.com/about-us#founder","name":"Nikita D","jobTitle":"Founder"}},{"@type":"WebSite","@id":"https://nikkiadvisory.com/#website","url":"https://nikkiadvisory.com/","name":"Nikki Advisory","inLanguage":"en","publisher":{"@id":"https://nikkiadvisory.com/#organization"}},{"@type":"WebPage","@id":"https://nikkiadvisory.com/#webpage","url":"https://nikkiadvisory.com/","name":"Business Setup in UAE, Saudi Arabia & Bahrain | Nikki Advisory","description":"Nikki Advisory supports company formation, business structuring, compliance and ongoing operations across the UAE, Saudi Arabia and Bahrain.","inLanguage":"en","isPartOf":{"@id":"https://nikkiadvisory.com/#website"},"publisher":{"@id":"https://nikkiadvisory.com/#organization"},"about":{"@id":"https://nikkiadvisory.com/#organization"}}]}</script>
     <!-- End search and social metadata -->
     <link rel="stylesheet" href="/assets/css/enquiry-forms.css?v=594709480f57" />
-    <link rel="stylesheet" href="/assets/css/visitor-components.css?v=efb5e650a930" />
+    <link rel="stylesheet" href="/assets/css/visitor-components.css?v=91fc8f82c86a" />
+    <!-- Christmas preview assets: isolated from the standard homepage. -->
+    <link rel="preload" as="font" type="font/woff2" href="/assets/christmas/great-vibes-christmas.woff2" crossorigin="anonymous" />
+    <link rel="preload" as="image" href="/assets/images/brand/logo-alt-600.webp" />
+    <link rel="stylesheet" href="/assets/christmas/christmas-effects.css?v=fb7844a21f97" />
+    <script>
+      (function () {
+        if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+        document.documentElement.classList.add('nk-xmas-intro');
+        window.nikkiChristmasIntro = {
+          startedAt: performance.now(),
+          // The homepage stays available even if the seasonal script fails to load.
+          failSafe: window.setTimeout(function () {
+            document.documentElement.classList.remove('nk-xmas-intro');
+            window.dispatchEvent(new Event('nikki:xmas-timeout'));
+          }, 6000)
+        };
+      }());
+    </script>
+    <script async src="/assets/christmas/christmas-effects.js?v=7428beb09b49"></script>
+    <!-- End Christmas preview assets. -->
   </head>
   <body>
+
+    <!-- Christmas experience: all decoration stays outside the original homepage. -->
+    <section id="nk-xmas-loader" class="nk-xmas-loader" role="region" aria-label="Christmas greeting">
+      <div class="nk-xmas-loader-decor" aria-hidden="true">
+        <img class="nk-xmas-ornament nk-xmas-ornament--left" src="/assets/christmas/ornaments.svg" width="160" height="320" alt="" />
+        <img class="nk-xmas-ornament nk-xmas-ornament--right" src="/assets/christmas/ornaments.svg" width="160" height="320" alt="" />
+        <img class="nk-xmas-bough nk-xmas-bough--left" src="/assets/christmas/evergreen.svg" width="450" height="320" alt="" />
+        <img class="nk-xmas-bough nk-xmas-bough--right" src="/assets/christmas/evergreen.svg" width="450" height="320" alt="" />
+        <div class="nk-xmas-snow" data-nk-xmas-particles></div>
+        <div class="nk-xmas-gifts nk-xmas-gifts--left" data-nk-xmas-particles></div>
+        <div class="nk-xmas-gifts nk-xmas-gifts--right" data-nk-xmas-particles></div>
+        <div class="nk-xmas-sparkles" data-nk-xmas-particles></div>
+      </div>
+      <div class="nk-xmas-copy">
+        <p class="nk-xmas-edition">A season of possibility</p>
+        <img class="nk-xmas-logo" src="/assets/images/brand/logo-alt-600.webp" width="600" height="208" alt="Nikki Advisory" decoding="async" />
+        <div class="nk-xmas-divider" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><path d="m12 1 2.5 8.5L23 12l-8.5 2.5L12 23l-2.5-8.5L1 12l8.5-2.5L12 1Z" stroke="currentColor" stroke-width=".8"/></svg></div>
+        <p class="nk-xmas-title"><span class="nk-xmas-merry">Merry</span> <span class="nk-xmas-christmas">Christmas</span></p>
+        <p class="nk-xmas-tagline">Wishing You Clarity, Growth &amp; Success</p>
+        <div class="nk-xmas-indicator" aria-hidden="true"><span></span><span></span><span></span></div>
+      </div>
+      <button type="button" class="nk-xmas-skip" data-nk-xmas-skip>Enter website <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2" aria-hidden="true"><path d="M4 12h15m-5-5 5 5-5 5"/></svg></button>
+    </section>
+    <div id="nk-xmas-effects" class="nk-xmas-effects" aria-hidden="true">
+      <div class="nk-xmas-page-edge nk-xmas-page-edge--left"><div class="nk-xmas-snow" data-nk-xmas-particles></div><img class="nk-xmas-margin-bough" src="/assets/christmas/evergreen.svg" width="450" height="320" alt="" /></div>
+      <div class="nk-xmas-page-edge nk-xmas-page-edge--right"><div class="nk-xmas-snow" data-nk-xmas-particles></div><img class="nk-xmas-margin-bough" src="/assets/christmas/evergreen.svg" width="450" height="320" alt="" /></div>
+    </div>
+    <button type="button" id="nk-xmas-motion-toggle" class="nk-xmas-motion-toggle" aria-pressed="false" hidden>
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.1" stroke-linecap="round" aria-hidden="true"><path d="M12 2v20M3.34 7l17.32 10M3.34 17 20.66 7M9 4l3 3 3-3M9 20l3-3 3 3M3.6 10.5l4.1-1.1-1.1-4.1m10.8 13.4-1.1-4.1 4.1-1.1M6.6 18.7l1.1-4.1-4.1-1.1m16.8-3-4.1-1.1 1.1-4.1"/></svg>
+      <span data-nk-xmas-motion-label>Pause festive effects</span>
+    </button>
+    <!-- End Christmas experience. -->
 <main class="home-page">
       <!-- Site sidebar -->
       <div id="fixed-sidebar">
@@ -1012,81 +1064,127 @@
         </section>
 
         <!-- INSIGHTS & PERSPECTIVES -->
-        <section class="home-premium-section home-insights-area">
+        <section class="home-premium-section home-insights-area" aria-labelledby="home-insights-heading" data-home-insights>
           <div class="custom-container">
             <div class="home-section-head" data-home-reveal>
               <div>
                 <span class="home-eyebrow">Explore. Discover. Evolve.</span>
-                <h2>Your GCC Knowledge Hub</h2>
+                <h2 id="home-insights-heading">Your GCC Knowledge Hub</h2>
               </div>
               <p>
                 Explore perspectives on business setup, market entry and the decisions that shape a
                 sustainable regional presence.
               </p>
             </div>
-            <div class="home-insights-grid">
-              <article class="home-insight-card" data-home-reveal>
-                <a href="blog/uae-golden-residency-2026" class="home-insight-image">
-                  <img
-                    src="assets/images/blogs/uae-golden-residency/thumbnail.jpg"
-                    alt="UAE Golden Residency pathways"
-                    loading="lazy" width="1280" height="719" decoding="async" />
-                </a>
+            <div class="home-insights-carousel" role="group" aria-roledescription="carousel" aria-label="Latest blog posts">
+              <div class="home-insights-toolbar">
+                <p class="home-insights-order">Latest insights · Newest first</p>
+                <div class="home-insights-actions">
+                  <a href="blogs" class="home-text-link">View all blogs <span aria-hidden="true">↗</span></a>
+                  <div class="home-insights-nav" hidden>
+                    <button class="home-insights-arrow" type="button" data-insights-previous aria-label="Previous blog posts" aria-controls="home-insights-track" disabled><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M20 12H4m6-6-6 6 6 6"/></svg></button>
+                    <button class="home-insights-arrow" type="button" data-insights-next aria-label="Next blog posts" aria-controls="home-insights-track"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M4 12h16m-6-6 6 6-6 6"/></svg></button>
+                  </div>
+                </div>
+              </div>
+              <div class="home-insights-grid" id="home-insights-track" role="list" tabindex="0" aria-label="Latest blog posts">
+              <!-- HOME INSIGHTS POSTS:START -->
+              <article class="home-insight-card" role="listitem">
+                <a href="blog/uae-product-registration" class="home-insight-image" tabindex="-1" aria-hidden="true"><img src="/assets/images/blogs/uae-product-registration/cover-960.webp" alt="Nikki Advisory guide to product registration in the UAE" width="960" height="540" srcset="/assets/images/blogs/uae-product-registration/cover-640.webp 640w, /assets/images/blogs/uae-product-registration/cover-960.webp 960w" loading="lazy" decoding="async" sizes="(max-width: 760px) 90vw, (max-width: 1100px) 45vw, 420px" /></a>
                 <div class="home-insight-content">
-                  <!-- <span class="home-eyebrow">UAE Residency</span> -->
-                  <h3>UAE Golden Residency 2026: Which Route Applies?</h3>
-                  <p>
-                    Compare the routes for property investors, entrepreneurs, professionals,
-                    recognised talent and graduates.
-                  </p>
-                  <a href="blog/uae-golden-residency-2026" class="home-text-link">
-                    Read Article
-                    <span aria-hidden="true">↗</span>
-                  </a>
+                  <div class="home-insight-meta"><a class="home-insight-category" href="blogs-uae">United Arab Emirates</a><time datetime="2026-11-26">26 Nov 2026</time></div>
+                  <h3><a href="blog/uae-product-registration">Product Registration in the UAE: Requirements, Authorities, HS Codes &amp; Market Entry</a></h3>
+                  <p>Find the right registration, conformity and import approval route for your product before shipping to the UAE.</p>
+                  <a href="blog/uae-product-registration" class="home-text-link" aria-label="Read blog: Product Registration in the UAE: Requirements, Authorities, HS Codes &amp; Market Entry">Read Blog <span aria-hidden="true">↗</span></a>
                 </div>
               </article>
-              <article class="home-insight-card" data-home-reveal data-home-delay="1">
-                <a href="blog/sama-licensing-fintech" class="home-insight-image">
-                  <img
-                    src="assets/images/blogs/sama-licensing-fintech/thumbnail.jpg"
-                    alt="SAMA licensing pathways for Saudi fintech businesses"
-                    loading="lazy" width="1114" height="627" decoding="async" />
-                </a>
+              <article class="home-insight-card" role="listitem">
+                <a href="blog/uae-free-zone-mainland-company-transfer-options" class="home-insight-image" tabindex="-1" aria-hidden="true"><img src="/assets/images/blogs/uae-free-zone-mainland-company-transfer-options/thumbnail-2026-guide-960.webp" alt="Can a UAE Free Zone Company Move to Mainland? (2026 Guide)" width="960" height="540" srcset="/assets/images/blogs/uae-free-zone-mainland-company-transfer-options/thumbnail-2026-guide-640.webp 640w, /assets/images/blogs/uae-free-zone-mainland-company-transfer-options/thumbnail-2026-guide-960.webp 960w" loading="lazy" decoding="async" sizes="(max-width: 760px) 90vw, (max-width: 1100px) 45vw, 420px" /></a>
                 <div class="home-insight-content">
-                  <!-- <span class="home-eyebrow">Saudi Fintech</span> -->
-                  <h3>SAMA Licensing: Which Pathway Applies?</h3>
-                  <p>
-                    Map the regulator, licence category, entity and operational-readiness work before
-                    incorporation.
-                  </p>
-                  <a href="blog/sama-licensing-fintech" class="home-text-link">
-                    Read Article
-                    <span aria-hidden="true">↗</span>
-                  </a>
+                  <div class="home-insight-meta"><a class="home-insight-category" href="blogs-uae">United Arab Emirates</a><time datetime="2026-11-23">23 Nov 2026</time></div>
+                  <h3><a href="blog/uae-free-zone-mainland-company-transfer-options">Can a UAE Free Zone Company Move to Mainland? (2026 Guide)</a></h3>
+                  <p>The amendment provides a legal route for a registration transfer without automatically requiring liquidation and re-incorporation.</p>
+                  <a href="blog/uae-free-zone-mainland-company-transfer-options" class="home-text-link" aria-label="Read blog: Can a UAE Free Zone Company Move to Mainland? (2026 Guide)">Read Blog <span aria-hidden="true">↗</span></a>
                 </div>
               </article>
-              <article class="home-insight-card" data-home-reveal data-home-delay="2">
-                <a href="blog/bahrain-fintech-gcc-base" class="home-insight-image">
-                  <img
-                    src="assets/images/blogs/bahrain-fintech/thumbnail.jpg"
-                    alt="Bahrain as a base for fintech businesses"
-                    loading="lazy" width="1280" height="719" decoding="async" />
-                </a>
+              <article class="home-insight-card" role="listitem">
+                <a href="blog/saudi-misa-licence-guide-2026" class="home-insight-image" tabindex="-1" aria-hidden="true"><img src="/assets/images/blogs/saudi-misa-licence-guide-2026/cover-960.webp" alt="Saudi MISA Licence Guide 2026: Requirements, Deadlines and Annual Updates for Foreign Investors" width="1672" height="941" srcset="/assets/images/blogs/saudi-misa-licence-guide-2026/cover-640.webp 640w, /assets/images/blogs/saudi-misa-licence-guide-2026/cover-960.webp 960w" loading="lazy" decoding="async" sizes="(max-width: 760px) 90vw, (max-width: 1100px) 45vw, 420px" /></a>
                 <div class="home-insight-content">
-                  <!-- <span class="home-eyebrow">Bahrain Fintech</span> -->
-                  <h3>Is Bahrain the Right GCC Base?</h3>
-                  <p>
-                    Assess the CBB sandbox, full licensing and Bahrain’s role in a wider GCC plan.
-                  </p>
-                  <a href="blog/bahrain-fintech-gcc-base" class="home-text-link">
-                    Read Article
-                    <span aria-hidden="true">↗</span>
-                  </a>
+                  <div class="home-insight-meta"><a class="home-insight-category" href="blogs-saudi-arabia">Saudi Arabia</a><time datetime="2026-10-28">28 Oct 2026</time></div>
+                  <h3><a href="blog/saudi-misa-licence-guide-2026">Saudi MISA Licence Guide 2026:</a></h3>
+                  <p>MISA processes a complete application in 10 working days. Keeping the licence is a yearly job.</p>
+                  <a href="blog/saudi-misa-licence-guide-2026" class="home-text-link" aria-label="Read blog: Saudi MISA Licence Guide 2026:">Read Blog <span aria-hidden="true">↗</span></a>
                 </div>
               </article>
+              <article class="home-insight-card" role="listitem">
+                <a href="blog/uae-golden-residency-2026" class="home-insight-image" tabindex="-1" aria-hidden="true"><img src="assets/images/blogs/uae-golden-residency/thumbnail.jpg" alt="UAE Golden Residency pathways" width="1280" height="719" loading="lazy" decoding="async" /></a>
+                <div class="home-insight-content">
+                  <div class="home-insight-meta"><a class="home-insight-category" href="blogs-uae">United Arab Emirates</a><time datetime="2026-09-25">25 Sep 2026</time></div>
+                  <h3><a href="blog/uae-golden-residency-2026">UAE Golden Residency 2026: Which Route Actually Applies to You?</a></h3>
+                  <p>Compare the routes for property investors, entrepreneurs, professionals, recognised talent and graduates.</p>
+                  <a href="blog/uae-golden-residency-2026" class="home-text-link" aria-label="Read blog: UAE Golden Residency 2026: Which Route Actually Applies to You?">Read Blog <span aria-hidden="true">↗</span></a>
+                </div>
+              </article>
+              <article class="home-insight-card" role="listitem">
+                <a href="blog/saudi-transport-tga-license" class="home-insight-image" tabindex="-1" aria-hidden="true"><img src="assets/images/blogs/saudi-transport-tga/thumbnail.jpg" alt="Starting a transport business in Saudi Arabia under TGA licensing" width="1280" height="719" loading="lazy" decoding="async" /></a>
+                <div class="home-insight-content">
+                  <div class="home-insight-meta"><a class="home-insight-category" href="blogs-saudi-arabia">Saudi Arabia</a><time datetime="2026-09-17">17 Sep 2026</time></div>
+                  <h3><a href="blog/saudi-transport-tga-license">Starting a Transport Business in Saudi Arabia: Which TGA Licence Do You Actually Need?</a></h3>
+                  <p>Identify the correct TGA activity, investor route and operational approvals before committing to a fleet or structure.</p>
+                  <a href="blog/saudi-transport-tga-license" class="home-text-link" aria-label="Read blog: Starting a Transport Business in Saudi Arabia: Which TGA Licence Do You Actually Need?">Read Blog <span aria-hidden="true">↗</span></a>
+                </div>
+              </article>
+              <article class="home-insight-card" role="listitem">
+                <a href="blog/sama-licensing-fintech" class="home-insight-image" tabindex="-1" aria-hidden="true"><img src="assets/images/blogs/sama-licensing-fintech/thumbnail.jpg" alt="SAMA licensing pathways for Saudi fintech businesses" width="1114" height="627" loading="lazy" decoding="async" /></a>
+                <div class="home-insight-content">
+                  <div class="home-insight-meta"><a class="home-insight-category" href="blogs-saudi-arabia">Saudi Arabia</a><time datetime="2026-09-03">3 Sep 2026</time></div>
+                  <h3><a href="blog/sama-licensing-fintech">SAMA Licensing for Fintech: Which Pathway Applies?</a></h3>
+                  <p>Map the regulator, licence category, entity and operational-readiness work before incorporation.</p>
+                  <a href="blog/sama-licensing-fintech" class="home-text-link" aria-label="Read blog: SAMA Licensing for Fintech: Which Pathway Applies?">Read Blog <span aria-hidden="true">↗</span></a>
+                </div>
+              </article>
+              <article class="home-insight-card" role="listitem">
+                <a href="blog/bahrain-fintech-gcc-base" class="home-insight-image" tabindex="-1" aria-hidden="true"><img src="assets/images/blogs/bahrain-fintech/thumbnail.jpg" alt="Bahrain as a base for fintech businesses" width="1280" height="719" loading="lazy" decoding="async" /></a>
+                <div class="home-insight-content">
+                  <div class="home-insight-meta"><a class="home-insight-category" href="blogs-bahrain">Bahrain</a><time datetime="2026-08-24">24 Aug 2026</time></div>
+                  <h3><a href="blog/bahrain-fintech-gcc-base">Bahrain for Fintech: Is It the Right GCC Base?</a></h3>
+                  <p>Assess the CBB sandbox, full licensing and what Bahrain can—and cannot—enable regionally.</p>
+                  <a href="blog/bahrain-fintech-gcc-base" class="home-text-link" aria-label="Read blog: Bahrain for Fintech: Is It the Right GCC Base?">Read Blog <span aria-hidden="true">↗</span></a>
+                </div>
+              </article>
+              <!-- HOME INSIGHTS POSTS:END -->
+              </div>
+              <p class="home-insights-status" data-insights-status aria-live="polite" aria-atomic="true"></p>
             </div>
-           
           </div>
+          <section class="home-regulatory-updates" aria-labelledby="home-regulatory-heading" data-home-regulatory-marquee>
+            <div class="home-regulatory-header">
+              <div class="custom-container">
+                <h3 id="home-regulatory-heading"><a href="/rules-and-regulations">GCC regulatory updates <span aria-hidden="true">→</span></a></h3>
+                <button class="home-regulatory-toggle" type="button" aria-controls="home-regulatory-headlines" aria-label="Pause regulatory updates" hidden>
+                  <svg viewBox="0 0 16 16" fill="currentColor" aria-hidden="true" focusable="false">
+                    <path class="home-regulatory-pause" d="M4 3h2.5v10H4zm5.5 0H12v10H9.5z" />
+                    <path class="home-regulatory-play" d="M5 2.5v11L13 8z" />
+                  </svg>
+                </button>
+              </div>
+            </div>
+            <div class="home-regulatory-viewport" id="home-regulatory-headlines">
+              <div class="home-regulatory-track">
+                <ul class="home-regulatory-list" role="list">
+                  <!-- HOME REGULATORY LIST:START -->
+                  <li><a href="/rules-and-regulations#saudi-balady-municipal-licensing"><span class="custom-container"><span>Saudi Arabia reiterates Balady municipal licensing requirements</span> <span aria-hidden="true">→</span></span></a></li>
+                  <li><a href="/rules-and-regulations#saudi-financial-professions-saudization-107404"><span class="custom-container"><span>Saudi Arabia sets 50% Saudization for 17 financial professions</span> <span aria-hidden="true">→</span></span></a></li>
+                  <li><a href="/rules-and-regulations#saudi-consumer-protection-law"><span class="custom-container"><span>Saudi Arabia approves a new Consumer Protection Law</span> <span aria-hidden="true">→</span></span></a></li>
+                  <li><a href="/rules-and-regulations#saudi-technical-engineering-saudization-97528"><span class="custom-container"><span>Saudi Arabia raises Saudization for technical engineering jobs</span> <span aria-hidden="true">→</span></span></a></li>
+                  <li><a href="/rules-and-regulations#uae-einvoicing-tax-groups-197-2026"><span class="custom-container"><span>UAE changes e-invoicing rules for VAT groups and record storage</span> <span aria-hidden="true">→</span></span></a></li>
+                  <li><a href="/rules-and-regulations#uae-vat-supplier-checks-13-2026"><span class="custom-container"><span>UAE sets supplier checks for input VAT recovery</span> <span aria-hidden="true">→</span></span></a></li>
+                  <li><a href="/rules-and-regulations#saudi-wage-enforcement-indefinite-contracts"><span class="custom-container"><span>Saudi Arabia extends wage enforcement to indefinite employment contracts</span> <span aria-hidden="true">→</span></span></a></li>
+                  <!-- HOME REGULATORY LIST:END -->
+                </ul>
+              </div>
+            </div>
+          </section>
         </section>
 
         <!-- FINAL CTA & ENQUIRY FORM -->
@@ -1314,7 +1412,7 @@
       </footer>
     </main>
 
-    <script defer src="assets/js/pages/home.js?v=636cf5000e17"></script>
+    <script defer src="assets/js/pages/home.js?v=0f777c249068"></script>
     <!-- Shared site scripts -->
     <script defer src="assets/js/vendor/jquery-3.7.1.js?v=fc9a93dd241f"></script>
     
@@ -1325,7 +1423,7 @@
     <script defer src="assets/js/main.js?v=a2533f2f8c79"></script>
     <script defer src="assets/js/site.js?v=9c63807b6258"></script>
     <script defer src="/assets/js/business-setup-menu.js?v=32eb763f2de2"></script>
-    <script defer src="/assets/js/visitor-components.js?v=60cd41e3d58c"></script>
+    <script defer src="/assets/js/visitor-components.js?v=c4c55c6660df"></script>
 
     <script defer src="assets/js/data/country-codes.js?v=3f31ecdab885"></script>
   <script defer src="/assets/js/email-validation.js?v=9db432ac6f60"></script>

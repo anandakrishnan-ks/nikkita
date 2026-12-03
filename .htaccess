@@ -21,6 +21,7 @@ RewriteRule ^ https://nikkiadvisory.com%{REQUEST_URI} [R=301,L,NE]
 # Keep unpublished source and backup files out of the public site.
 RewriteRule ^(?:legacy-next-export|tools)(?:/|$) - [R=404,L,NC]
 RewriteRule ^index\ copy\.html$ - [R=404,L,NC]
+RewriteRule ^index-(?:copy|old)(?:\.html)?/?$ - [R=404,L,NC]
 RewriteRule ^README\.md$ - [R=404,L,NC]
 
 # HTML must revalidate; only content-versioned CSS/JS may be cached immutably.

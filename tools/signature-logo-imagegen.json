@@ -1,0 +1,7 @@
+{
+  "mode": "Built-in image_gen",
+  "input": "assets/images/brand/nikki-gold-clarity-logo.png",
+  "output": "assets/images/brand/nikki-gold-clarity-logo-transparent.png",
+  "transparent_background": true,
+  "prompt": "Use case: background-extraction. Asset type: existing gold brand logo for email signatures. Input image 1 is the edit target. Remove ONLY the solid black background, including black background visible inside the open spaces of the mark and between letters, and replace it with genuine alpha transparency. This is a faithful cutout, not a redesign. Preserve the exact gold symbol, diamond, metallic highlights and shading, thin gold lines, composition, and all typography. Text must remain exactly 'NIKKI' and 'CLARITY SHAPES DECISIONS'. Preserve the original relative positions, scale, and canvas proportions (1312 by 1199). Keep gold lettering crisp and complete, preserve dark gold shading that is part of the artwork, and create clean natural edges without black fringe. No new content, no drop shadow, no white background, no checkerboard baked into the pixels."
+}

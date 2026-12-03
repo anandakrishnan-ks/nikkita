@@ -276,8 +276,8 @@
     },
     "/": {
       "name": "Nikki Advisory",
-      "title": "Business Setup in UAE, Saudi Arabia & Bahrain | Nikki Advisory",
-      "description": "Nikki Advisory supports company formation, business structuring, compliance and ongoing operations across the UAE, Saudi Arabia and Bahrain."
+      "title": "UAE, Saudi Arabia & Bahrain Business Setup | Nikki Advisory",
+      "description": "Set up in the UAE, Saudi Arabia or Bahrain with expert business setup, structuring and compliance. Book a consultation."
     },
     "/business-setup-uae": {
       "name": "UAE Business Setup Guide",
@@ -314,6 +314,12 @@
       "name": "Business Setup Insights",
       "kind": "collection",
       "title": "UAE, Saudi Arabia & Bahrain Business Insights | Nikki Advisory"
+    },
+    "/rules-and-regulations": {
+      "name": "Rules & Regulations",
+      "kind": "collection",
+      "title": "Rules & Regulations | GCC Regulatory Updates – Nikki Advisory",
+      "description": "Browse GCC laws, amendments and regulatory decisions by country, with effective dates, business implications and official sources."
     },
     "/pricing": {
       "name": "Business Setup Costs & Process",
@@ -383,6 +389,23 @@
       "parent": "/blogs",
       "title": "UAE Golden Residency 2026: Routes & Eligibility | Nikki Advisory"
     },
+    "/blog/uae-free-zone-mainland-company-transfer-options": {
+      "parent": "/blogs",
+      "title": "Can a UAE Free Zone Company Move to Mainland? (2026 Guide)",
+      "description": "Can a UAE Free Zone company move to Mainland without closing? Understand the 2025 legal amendment, company registration transfer, Mainland branches, Dubai permits, Abu Dhabi Dual Licence and tax implications.",
+      "social_images": {
+        "square": null
+      }
+    },
+    "/blog/uae-product-registration": {
+      "name": "Product Registration in the UAE: Requirements, Authorities, HS Codes & Market Entry",
+      "parent": "/blogs",
+      "title": "UAE Product Registration Guide: Requirements & HS Codes",
+      "description": "Understand UAE product registration, Montaji, MoIAT and EDE approvals, HS codes, required documents and market access before importing.",
+      "social_images": {
+        "square": null
+      }
+    },
     "/ajman-nuventures-company-formation": {
       "name": "Ajman NuVentures Company Formation",
       "kind": "service",
@@ -394,7 +417,8 @@
     "/blogs-uae": {
       "name": "UAE Business Insights",
       "kind": "collection",
-      "parent": "/blogs"
+      "parent": "/blogs",
+      "description": "Explore Nikki Advisory's guides to UAE company setup, Free Zone to Mainland transfers, business structuring and Golden Residency."
     },
     "/blogs-saudi-arabia": {
       "name": "Saudi Arabia Business Insights",
@@ -463,6 +487,9 @@
     ],
     "Guides and insights": [
       "/blogs",
+      "/rules-and-regulations",
+      "/blog/uae-product-registration",
+      "/blog/uae-free-zone-mainland-company-transfer-options",
       "/blog/saudi-misa-licence-guide-2026",
       "/blog/uae-golden-residency-2026",
       "/blog/saudi-entry-strategic-decisions",

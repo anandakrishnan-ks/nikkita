@@ -76,7 +76,9 @@ def rules_for(entries):
         choices.update({f['name']: [f['value']] for f in fields if f.get('name') and 'readonly' in f and f.get('value')})
         required = [f['name'] for f in fields if 'required' in f]
         rule = {'required': required, 'choices': choices}
-        assert entry['form_id'] not in rules, entry['form_id']
+        # Seasonal copies can reuse a form ID, but must enforce identical rules.
+        if entry['form_id'] in rules:
+            assert rules[entry['form_id']] == rule, f"Conflicting rules for {entry['form_id']} on {entry['page']}"
         rules[entry['form_id']] = rule
     return rules
 

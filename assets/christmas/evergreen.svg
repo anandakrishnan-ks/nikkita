@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="450" height="320" viewBox="0 0 450 320" fill="none">
+  <defs>
+    <linearGradient id="needle" x1="0" y1="90" x2="0" y2="0" gradientUnits="userSpaceOnUse"><stop stop-color="#224d39"/><stop offset="1" stop-color="#6e9270"/></linearGradient>
+    <radialGradient id="berry"><stop stop-color="#c97961"/><stop offset=".45" stop-color="#a83232"/><stop offset="1" stop-color="#5c2024"/></radialGradient>
+    <g id="sprig" stroke="url(#needle)" stroke-linecap="round">
+      <path d="M0 94V0" stroke="#799373" stroke-width="1.3"/>
+      <path d="m0 85-33-24M0 76l-31-30M0 67l-27-32M0 56l-23-30M0 45-18-28M0 34-12-23M0 23-7-17M0 87l35-26M0 76l30-31M0 66l27-32M0 55l22-31M0 44l17-28M0 32l11-23M0 21l6-16" stroke-width="1.5"/>
+      <path d="m0 80-27-28M0 70l-26-30M0 60l-22-30M0 49l-18-27M0 38-12-24M0 80l28-29M0 70l25-30M0 60l21-30M0 49l17-28M0 38l12-24" stroke="#355f44" stroke-width="1"/>
+    </g>
+  </defs>
+  <path d="M-15 325Q70 202 298 155M-5 321Q77 206 94 49M0 329Q134 258 405 270" stroke="#746044" stroke-width="3"/>
+  <g opacity=".9">
+    <use href="#sprig" transform="translate(45 253) rotate(-36) scale(1.22)"/><use href="#sprig" transform="translate(91 213) rotate(-9) scale(1.05)"/>
+    <use href="#sprig" transform="translate(137 194) rotate(37) scale(1.25)"/><use href="#sprig" transform="translate(194 169) rotate(51) scale(1.1)"/>
+    <use href="#sprig" transform="translate(250 146) rotate(62) scale(.83)"/><use href="#sprig" transform="translate(49 205) rotate(-61) scale(1.08)"/>
+    <use href="#sprig" transform="translate(61 145) rotate(-36) scale(1.13)"/><use href="#sprig" transform="translate(77 90) rotate(9) scale(.88)"/>
+    <use href="#sprig" transform="translate(112 280) rotate(69) scale(1.28)"/><use href="#sprig" transform="translate(186 267) rotate(84) scale(1.25)"/>
+    <use href="#sprig" transform="translate(265 264) rotate(93) scale(1.06)"/><use href="#sprig" transform="translate(335 263) rotate(99) scale(.83)"/>
+  </g>
+  <g fill="url(#berry)"><circle cx="101" cy="239" r="7"/><circle cx="115" cy="242" r="6"/><circle cx="108" cy="253" r="7"/><circle cx="236" cy="210" r="5"/><circle cx="246" cy="216" r="6"/></g>
+  <g fill="#d6b56d" opacity=".7"><circle cx="67" cy="183" r="2"/><circle cx="168" cy="217" r="2.5"/><circle cx="294" cy="270" r="2"/></g>
+</svg>

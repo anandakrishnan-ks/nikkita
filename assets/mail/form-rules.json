@@ -643,6 +643,7 @@
       "name",
       "email",
       "phone",
+      "company_name",
       "service_required"
     ],
     "choices": {

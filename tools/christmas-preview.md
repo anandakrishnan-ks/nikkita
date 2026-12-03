@@ -1,0 +1,58 @@
+# Christmas homepage
+
+Open `/` using the local server to view the Christmas homepage. It adds the
+Christmas effects from `index-xmas.html` to the current homepage, including
+its GCC regulatory updates. `index-old.html` saves the prior homepage exactly.
+Apache blocks public requests to that backup.
+
+All runtime files for the seasonal layer live together in `assets/christmas/`:
+
+- `assets/christmas/christmas-effects.css`
+- `assets/christmas/christmas-effects.js`
+- `assets/christmas/evergreen.svg`
+- `assets/christmas/ornaments.svg`
+- `assets/christmas/snowflake.svg`
+- `assets/christmas/great-vibes-christmas.woff2` and its `OFL.txt` licence
+
+The greeting uses a locally hosted Great Vibes calligraphy subset for “Merry
+Christmas”, sourced from Google Fonts under the SIL Open Font License. Snow
+mixes small soft flakes with larger six-point crystals. Each flake has its own
+random size, starting position, speed, opacity, horizontal drift and flutter.
+
+The introduction runs on each page visit: 2.5 seconds minimum, followed by a
+900 ms fade. It waits for local fonts and the first hero background, with a
+4.2 second readiness limit. An independent 6 second fallback reveals the page
+if the seasonal script is unavailable. It never waits on `window.load` or
+third-party requests. Enter website, Escape, Tab, focus on another control, or
+scrolling dismisses the introduction immediately.
+The seasonal script loads asynchronously so a stalled download cannot delay
+the shared navigation, form and consent scripts.
+
+Reduced motion skips the introduction and particles entirely. The page's
+Pause festive effects button pauses the continuing margin decoration. CSS
+animations also pause in hidden tabs. Mobile uses fewer and smaller particles
+and gifts. Decorative layers never receive pointer events, and the original
+cookie controls and dialogs remain above the introduction.
+
+Timing constants are at the start of the Christmas JavaScript. After changing
+either seasonal CSS or JS, refresh its SHA-256 version prefix (first 12 hex
+characters) in `index.html` and `index-xmas.html`, matching this repository's
+asset convention.
+
+## Verification
+
+With Playwright installed and local Chrome available, run:
+
+```sh
+python3 tools/audit-christmas.py --base-url http://127.0.0.1:8766
+```
+
+Use `--browser` to select a different Chromium executable. Screenshots and a
+JSON report are written to `/tmp/nikki-xmas-audit`. The audit mocks external
+resources, CAPTCHA and enquiry delivery; it sends no real lead submissions.
+It verifies asset versions, desktop/tablet/mobile/landscape layouts, loader
+recovery, reduced motion, controls, menus, forms and dialogs. Pass
+`--original-sha256` with the pre-change homepage hash to verify the backup and
+the addition of Christmas markup.
+
+To restore the saved homepage, copy `index-old.html` over `index.html`.
