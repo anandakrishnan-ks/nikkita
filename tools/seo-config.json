@@ -447,6 +447,38 @@
         "square": "/assets/images/blogs/saudi-misa-licence-guide-2026/social-1200x1200.jpg",
         "twitter": "/assets/images/blogs/saudi-misa-licence-guide-2026/social-1200x600.jpg"
       }
+    },
+    "/blog/adgm-vs-difc": {
+      "parent": "/blogs",
+      "title": "ADGM vs DIFC: Which Financial & Business Centre Fits Your Business? | Nikki Advisory"
+    },
+    "/blog/bahrain-company-formation-guide": {
+      "parent": "/blogs",
+      "title": "Bahrain Company Formation Guide for Investors | Nikki Advisory"
+    },
+    "/blog/dubai-business-setup-cost": {
+      "parent": "/blogs",
+      "title": "Dubai Business Setup Cost: 2026 Itemised Guide | Nikki Advisory"
+    },
+    "/blog/uae-mainland-vs-free-zone": {
+      "parent": "/blogs",
+      "title": "Mainland vs Free Zone in the UAE: The 2026 Comparison | Nikki Advisory"
+    },
+    "/blog/saudi-company-formation-guide": {
+      "parent": "/blogs",
+      "title": "How to Register a Company in Saudi Arabia (MISA + CR) | Nikki Advisory"
+    },
+    "/blog/start-business-in-uae-step-by-step": {
+      "parent": "/blogs",
+      "title": "How to Start a Business in the UAE: Step-by-Step (2026) | Nikki Advisory"
+    },
+    "/blog/uae-corporate-tax-guide": {
+      "parent": "/blogs",
+      "title": "UAE Corporate Tax 9%: Who Pays, What Applies, What to Plan | Nikki Advisory"
+    },
+    "/blog/uae-vat-registration-guide": {
+      "parent": "/blogs",
+      "title": "UAE VAT Registration: Thresholds, Process and Deadlines (2026) | Nikki Advisory"
     }
   },
   "llms_sections": {
