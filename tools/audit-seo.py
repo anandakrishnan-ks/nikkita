@@ -133,7 +133,7 @@ def main():
             check(orgs[0] == organization, f"Inconsistent business identity: {label}")
         check(any(node.get("@id") == url + "#webpage" for node in nodes), f"Missing WebPage entity: {label}")
         visible = normalize(body.text())
-        public_questions = {node.text() for node in body.find(lambda e: e.tag == "summary" or "faq-q" in e.attrs.get("class", "").split())}
+        public_questions = {heading.text(skip_hidden=True) for _, heading in SEO.faq_entries(body)}
         structured_questions = set()
         for node in nodes:
             kind = node.get("@type", "")
@@ -147,6 +147,8 @@ def main():
                     structured_questions.add(question["name"])
                     answer = question.get("acceptedAnswer", {}).get("text", "")
                     check(normalize(question["name"]) in visible and bool(answer) and normalize(answer) in visible, f"FAQ schema differs from visible content: {label}: {question['name']}")
+                    # Independent of faq_entries(): UI labels ("Jump to a section") and icon text ("… +") fail this.
+                    check(question["name"].endswith("?"), f"FAQ question is not phrased as a question: {label}: {question['name']}")
             if kind == "BlogPosting":
                 check(node.get("headline") == next(node for node in headings if node.tag == "h1").text(), f"Article headline differs from H1: {label}")
                 check(node.get("datePublished") == scan.meta.get("article:published_time"), f"Article date mismatch: {label}")

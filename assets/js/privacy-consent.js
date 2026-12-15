@@ -105,7 +105,20 @@
       lifetime / 1000 + '; SameSite=Lax' + (location.protocol === 'https:' ? '; Secure' : '');
     changed(previous);
   }
-  window.NikkiConsent = { get: get, allows: allows, save: save,
+  /**
+   * Record one measurement event, only with analytics consent.
+   * gtag('event') reaches GA4 directly; gtag.js ignores plain dataLayer objects
+   * (verified 14 Dec 2026), so the object push is kept only for GTM-managed tags.
+   */
+  function track(name, params) {
+    if (!allows('analytics')) return;
+    var data = params || {};
+    window.gtag('event', name, data);
+    var push = { event: name };
+    Object.keys(data).forEach(function (field) { push[field] = data[field]; });
+    window.dataLayer.push(push);
+  }
+  window.NikkiConsent = { get: get, allows: allows, save: save, track: track,
     open: function () { document.dispatchEvent(new Event('nikki:open-preferences')); } };
   window.addEventListener('storage', function (event) {
     if (event.key !== key && event.key !== null) return;

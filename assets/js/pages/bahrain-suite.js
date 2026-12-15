@@ -1,4 +1,4 @@
-/** Bahrain enquiry: CTA and form-start tracking; submission is handled by enquiry-forms.js. */
+/** Bahrain enquiry: CTA tracking; form start and submission are handled by enquiry-forms.js. */
 (function () {
   "use strict";
   var root = document.querySelector(".bahrain-suite");
@@ -7,8 +7,9 @@
   function track(eventName, details) {
     if (!window.NikkiConsent || !window.NikkiConsent.allows('analytics')) return;
     var payload = Object.assign({ event: eventName, page_type: "bahrain_business_setup", landing_page: location.pathname }, details || {});
-    window.dataLayer = window.dataLayer || [];
-    window.dataLayer.push(payload);
+    var params = Object.assign({}, payload);
+    delete params.event;
+    window.NikkiConsent.track(eventName, params);
     document.dispatchEvent(new CustomEvent("nikki:tracking", { detail: payload }));
   }
 
@@ -18,23 +19,5 @@
     });
   });
 
-  var form = root.querySelector("[data-bh-form]");
-  if (!form) return;
-  var source = form.querySelector('[name="lead_source"]');
-  var landing = form.querySelector('[name="landing_page"]');
-  var params = new URLSearchParams(location.search);
-  var started = false;
-
-  function fillAttribution() {
-    if (source) source.value = params.get("utm_source") || document.referrer || "direct";
-    if (landing) landing.value = location.href;
-  }
-  fillAttribution();
-
-  form.addEventListener("input", function () {
-    if (started) return;
-    started = true;
-    track("form_start", { form_name: form.dataset.bhForm });
-  });
-
+  // Form start, lead attribution and generate_lead live in enquiry-forms.js for every form.
 })();

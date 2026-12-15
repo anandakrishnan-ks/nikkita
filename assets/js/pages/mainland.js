@@ -16,8 +16,9 @@
       details || {},
     );
 
-    window.dataLayer = window.dataLayer || [];
-    window.dataLayer.push(payload);
+    var params = Object.assign({}, payload);
+    delete params.event;
+    window.NikkiConsent.track(eventName, params);
     document.dispatchEvent(
       new CustomEvent("nikki:tracking", { detail: payload }),
     );
@@ -55,56 +56,6 @@
       });
     });
 
-  document
-    .querySelectorAll(".mainland-redesign [data-lead-form]")
-    .forEach(function (form) {
-      var started = false;
-      var sourceField = form.querySelector("[data-lead-source]");
-      var landingField = form.querySelector("[data-landing-page]");
-      var params = new URLSearchParams(window.location.search);
-
-      if (sourceField) {
-        sourceField.value =
-          params.get("utm_source") || document.referrer || "direct";
-      }
-      if (landingField) landingField.value = window.location.href;
-
-      form.addEventListener("input", function () {
-        if (started) return;
-        started = true;
-        track("form_start", {
-          form_name: form.getAttribute("data-lead-form"),
-        });
-      });
-
-      form.addEventListener("submit", function (event) {
-        var interestField = form.querySelector('[name="business_interest"]');
-        var activityField = form.querySelector('[name="proposed_activity"]');
-        var requirementField = form.querySelector('[name="requirement"]');
-        var licenceField = form.querySelector('[name="preferred_licence"]');
-        var trapField = form.querySelector('[name="company_site"]');
-
-        if (trapField && trapField.value.trim()) {
-          event.preventDefault();
-          return;
-        }
-
-        // A mailto form hands the enquiry to the visitor's email app; the site
-        // cannot confirm that the message was actually sent.
-        var isEmailHandoff = /^mailto:/i.test(form.getAttribute("action") || "");
-        track(isEmailHandoff ? "enquiry_handoff" : "generate_lead", {
-          form_name: form.getAttribute("data-lead-form"),
-          business_interest: interestField ? interestField.value : "Mainland",
-          facility_requirement: form.elements.facility_requirement
-            ? form.elements.facility_requirement.value || "not_specified"
-            : "not_applicable",
-          preferred_licence: licenceField ? licenceField.value : "not_provided",
-          qualification_status:
-            (activityField && activityField.value.trim()) ||
-            (requirementField && requirementField.value.trim())
-              ? "qualified_intent"
-              : "basic_enquiry",
-        });
-      });
-    });
+  // Form start, lead attribution and generate_lead live in enquiry-forms.js for every form,
+  // so each is counted once and only after the server accepts the enquiry.
 })();

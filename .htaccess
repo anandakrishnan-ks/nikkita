@@ -44,6 +44,11 @@ RewriteRule \.(?:css|js)$ - [E=NIKKI_VERSIONED_ASSET:1]
   <Files "404.html">
     Header always set X-Robots-Tag "noindex, follow"
   </Files>
+  # Homepage backups/seasonal previews and email-signature pages stay reachable for
+  # internal use but must not be indexed: their copied meta says "index, follow".
+  <FilesMatch "^(index-(old|copy|xmas|diwali)|signature(-nikita)?(-paste)?)\.html$">
+    Header always set X-Robots-Tag "noindex, nofollow"
+  </FilesMatch>
 </IfModule>
 <IfModule mod_filter.c>
   <IfModule mod_deflate.c>

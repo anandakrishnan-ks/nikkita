@@ -114,8 +114,10 @@ $labels = [
     'service_required' => 'Service required', 'requirement' => 'Requirement',
     'preferred_licence' => 'Preferred licence', 'facility_requirement' => 'Facility requirement',
     'activity_type' => 'Activity type', 'route' => 'Route', 'lead_source' => 'Traffic source',
-    'landing_page' => 'Landing page', 'consent' => 'Consent',
+    'utm_medium' => 'Campaign medium', 'utm_campaign' => 'Campaign',
+    'landing_page' => 'Landing page', 'form_page' => 'Form page', 'consent' => 'Consent',
 ];
+$sourceKeys = ['lead_source', 'utm_medium', 'utm_campaign', 'landing_page', 'form_page'];
 $formTitle = ucwords(str_replace('-', ' ', $formId));
 $contact = ['Name' => $name, 'Email' => $email, 'Phone' => $fullPhone];
 $details = [];
@@ -123,7 +125,7 @@ $source = ['Form' => $formTitle];
 foreach ($labels as $key => $label) {
     $value = field($key, $key === 'requirement' || $key === 'message' ? 4000 : 500);
     if ($value !== '') {
-        if ($key === 'lead_source' || $key === 'landing_page') {
+        if (in_array($key, $sourceKeys, true)) {
             $source[$label] = $value;
         } else {
             $details[$label] = $value;

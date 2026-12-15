@@ -50,6 +50,36 @@
   }
 })();
 
+/* Phone, email and WhatsApp links are enquiry routes too: count each click as contact_click. */
+(function () {
+  "use strict";
+
+  function contactMethod(href) {
+    if (/^tel:/i.test(href)) return "phone";
+    if (/^mailto:/i.test(href)) return "email";
+    if (/^(https?:\/\/(wa\.me|api\.whatsapp\.com)\/|whatsapp:)/i.test(href)) return "whatsapp";
+    return "";
+  }
+
+  function linkArea(link) {
+    if (link.id === "nikki-whatsapp") return "floating_button";
+    if (link.closest(".header-bar-wrap")) return "top_bar";
+    if (link.closest("header, .nikki-menu, nav")) return "header";
+    if (link.closest("footer")) return "footer";
+    if (link.closest("form, .nv-success, [role='dialog']")) return "enquiry_form";
+    return "page_content";
+  }
+
+  // Capture phase: some page handlers stop propagation on their own links.
+  document.addEventListener("click", function (event) {
+    var link = event.target instanceof Element && event.target.closest("a[href]");
+    var method = link && contactMethod(link.getAttribute("href") || "");
+    if (method && window.NikkiConsent && window.NikkiConsent.track) {
+      window.NikkiConsent.track("contact_click", { contact_method: method, link_area: linkArea(link) });
+    }
+  }, true);
+})();
+
 (function ($) {
   // Guard against invalid usage of jQuery .load to prevent TypeError when url is not a string
   if ($ && $.fn && typeof $.fn.load === "function") {

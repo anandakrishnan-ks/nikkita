@@ -11,8 +11,9 @@
       { event: eventName, page_type: "service", landing_page: location.pathname },
       details || {},
     );
-    window.dataLayer = window.dataLayer || [];
-    window.dataLayer.push(payload);
+    var params = Object.assign({}, payload);
+    delete params.event;
+    window.NikkiConsent.track(eventName, params);
     document.dispatchEvent(new CustomEvent("nikki:tracking", { detail: payload }));
   }
 
@@ -25,19 +26,5 @@
     });
   });
 
-  root.querySelectorAll("[data-sv-form]").forEach(function (form) {
-    var started = false;
-    var params = new URLSearchParams(location.search);
-    var source = form.querySelector('[name="lead_source"]');
-    var landing = form.querySelector('[name="landing_page"]');
-    if (source) source.value = params.get("utm_source") || document.referrer || "direct";
-    if (landing) landing.value = location.href;
-
-    form.addEventListener("input", function () {
-      if (started) return;
-      started = true;
-      track("form_start", { form_name: form.dataset.svForm });
-    });
-
-  });
+  // Form start, lead attribution and generate_lead live in enquiry-forms.js for every form.
 })();

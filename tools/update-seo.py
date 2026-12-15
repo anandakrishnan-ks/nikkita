@@ -47,10 +47,12 @@ class Element:
     def __init__(self, tag, attrs=()):
         self.tag, self.attrs, self.children = tag, dict(attrs), []
 
-    def text(self):
+    def text(self, skip_hidden=False):
+        """Readable text; skip_hidden drops aria-hidden decoration such as accordion +/− icons."""
         return re.sub(r"\s+", " ", " ".join(
-            child.text() if isinstance(child, Element) else child
+            child.text(skip_hidden) if isinstance(child, Element) else child
             for child in self.children
+            if not (skip_hidden and isinstance(child, Element) and child.attrs.get("aria-hidden") == "true")
         )).strip()
 
     def find(self, predicate):
@@ -158,20 +160,41 @@ def jsonld_nodes(source: str) -> list[dict]:
     return nodes
 
 
+def faq_marked(element: Element) -> bool:
+    """FAQ blocks are marked by a class or id containing "faq" (faq-list, bd-faq-item, sa-faq-list…)."""
+    return any("faq" in token for token in element.attrs.get("class", "").split()) or \
+        "faq" in element.attrs.get("id", "")
+
+
+def faq_entries(node: Element, inside: bool = False):
+    """Yield (entry, heading) for accordions inside an FAQ block only.
+
+    A bare <details> is also used for tables of contents ("Jump to a section") and
+    regulatory-update toggles; those are page UI, not questions, so they must not reach FAQPage.
+    """
+    for child in node.children:
+        if not isinstance(child, Element):
+            continue
+        scoped = inside or faq_marked(child)
+        if scoped and (child.tag == "details" or "faq-item" in child.attrs.get("class", "").split()):
+            heading = next(child.find(lambda e: e.tag == "summary" or "faq-q" in e.attrs.get("class", "").split()), None)
+            if heading is not None:
+                yield child, heading
+                continue
+        yield from faq_entries(child, scoped)
+
+
 def visible_faqs(scan: Scan) -> list[dict]:
     """Use the actual public accordion/details text, including collapsed answers."""
     questions, seen = [], set()
-    for element in scan.root.find(lambda e: e.tag == "details" or "faq-item" in e.attrs.get("class", "").split()):
-        heading = next(element.find(lambda e: e.tag == "summary" or "faq-q" in e.attrs.get("class", "").split()), None)
-        if heading is None:
-            continue
+    for element, heading in faq_entries(scan.root):
         if element.tag == "details":
             answer = " ".join(child.text() if isinstance(child, Element) else child
                               for child in element.children if child is not heading).strip()
         else:
             content = next(element.find(lambda e: "faq-answer" in e.attrs.get("class", "").split()), None)
             answer = content.text() if content else ""
-        question = heading.text()
+        question = heading.text(skip_hidden=True)
         if question and answer and question not in seen:
             seen.add(question)
             questions.append({"@type": "Question", "name": question,

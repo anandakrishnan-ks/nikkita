@@ -3,6 +3,54 @@
 
   var siteKey = '6LcmK_otAAAAAJ1QL6jqv696ZSiECMfCrgG78paT';
   var endpoint = '/assets/mail/send-enquiry.php';
+
+  // ---- Lead attribution (runs on every page, before the no-form early return) ----
+  // Visitors often land on an article from LinkedIn or Google and enquire pages
+  // later. Each page view is a "touch"; one is kept per tab in sessionStorage
+  // and reported with the enquiry. Paths only: query strings can carry click IDs.
+  var attributionKey = 'nikki_attribution';
+
+  function currentTouch() {
+    var params = new URLSearchParams(location.search);
+    var referrerHost = '';
+    try { referrerHost = document.referrer ? new URL(document.referrer).host : ''; } catch (_) { /* Opaque referrer. */ }
+    var kind = params.get('utm_source') ? 'campaign' :
+      referrerHost === location.host ? 'internal' : referrerHost ? 'referral' : 'direct';
+    return {
+      kind: kind, // 'campaign' | 'referral' | 'direct' | 'internal'
+      source: params.get('utm_source') || (kind === 'referral' ? referrerHost : kind),
+      medium: params.get('utm_medium') || (kind === 'referral' ? 'referral' : ''),
+      campaign: params.get('utm_campaign') || '',
+      landing: location.pathname
+    };
+  }
+
+  function storedTouch() {
+    try { return JSON.parse(sessionStorage.getItem(attributionKey)); } catch (_) { return null; }
+  }
+
+  /**
+   * Decide which touch this session's enquiry is credited to.
+   * @param {object|null} stored  touch kept so far; null on the session's first page view
+   * @param {object} current      this page view, from currentTouch()
+   * @returns {object} the touch to keep (and report in the staff email)
+   */
+  function chooseAttribution(stored, current) {
+    // Last non-direct touch, as GA4 credits sessions: a tagged campaign or an
+    // external referral replaces the kept touch; direct visits and internal
+    // clicks never overwrite a real source.
+    var known = stored && typeof stored === 'object' && typeof stored.kind === 'string';
+    if (current.kind === 'campaign' || current.kind === 'referral') return current;
+    if (known) return stored;
+    // First view of this tab. An internal referrer here means a new tab or
+    // blocked storage: the real source is unknown, not "internal".
+    return current.kind === 'internal' ? Object.assign({}, current, { source: 'unknown' }) : current;
+  }
+
+  var sessionTouch = chooseAttribution(storedTouch(), currentTouch());
+  try { sessionStorage.setItem(attributionKey, JSON.stringify(sessionTouch)); } catch (_) { /* Private mode: fall back per page. */ }
+  // ---------------------------------------------------------------------------
+
   var forms = document.querySelectorAll('form[data-enquiry-form]');
   if (!forms.length) return;
 
@@ -382,6 +430,12 @@
 
   forms.forEach(function (form, formIndex) {
     addPhoneCodes(form);
+    var formName = form.dataset.leadForm || form.dataset.enquiryForm || 'general-enquiry';
+    form.addEventListener('input', function () {
+      if (window.NikkiConsent && window.NikkiConsent.track) {
+        window.NikkiConsent.track('form_start', { form_name: formName, landing_page: location.pathname });
+      }
+    }, { once: true });
     // Start the security library while the visitor types, without executing a
     // token or loading it merely because the consultation dialog opens.
     form.addEventListener('input', function () { loadCaptcha().catch(function () {}); }, { once: true });
@@ -428,10 +482,6 @@
     status.setAttribute('aria-live', 'polite');
     status.setAttribute('aria-atomic', 'true');
     var button = form.querySelector('[type="submit"]');
-    var source = form.querySelector('[name="lead_source"]');
-    var landing = form.querySelector('[name="landing_page"]');
-    if (source) source.value = new URLSearchParams(location.search).get('utm_source') || document.referrer || 'direct';
-    if (landing) landing.value = location.href;
 
     // Capture before older page handlers that previously opened mailto drafts.
     form.addEventListener('submit', async function (event) {
@@ -451,7 +501,15 @@
       // replace them with unvalidated values while verification is pending.
       var data = new FormData(form);
       data.set('email', window.NikkiEmail.validate(form.elements.email.value).email);
-      data.set('form_id', form.dataset.leadForm || form.dataset.enquiryForm || 'general-enquiry');
+      data.set('form_id', formName);
+      // Session attribution, not just this page: a LinkedIn visitor may read an
+      // article first and enquire later. Never let attribution block a lead.
+      var touch = sessionTouch || currentTouch();
+      data.set('lead_source', touch.source || 'unknown');
+      data.set('utm_medium', touch.medium || '');
+      data.set('utm_campaign', touch.campaign || '');
+      data.set('landing_page', location.origin + (touch.landing || location.pathname));
+      data.set('form_page', location.origin + location.pathname);
       button.disabled = true;
       button.setAttribute('aria-busy', 'true');
       var label = button.querySelector('[data-submit-label]');
@@ -482,12 +540,9 @@
         setStatus(status, 'success', result.message);
         form.reset();
         fields.forEach(function (field) { showFieldError(field, ''); });
-        if (source) source.value = new URLSearchParams(location.search).get('utm_source') || document.referrer || 'direct';
-        if (landing) landing.value = location.href;
         form.dataset.submitted = 'true';
-        if (!result.duplicate && window.NikkiConsent && window.NikkiConsent.allows('analytics')) {
-          window.dataLayer = window.dataLayer || [];
-          window.dataLayer.push({ event: 'generate_lead', form_name: form.dataset.leadForm || form.dataset.enquiryForm, landing_page: location.pathname });
+        if (!result.duplicate && window.NikkiConsent && window.NikkiConsent.track) {
+          window.NikkiConsent.track('generate_lead', { form_name: formName, landing_page: location.pathname });
         }
         form.dispatchEvent(new CustomEvent('nikki:enquiry-success', { bubbles: true, detail: { form: form } }));
       } catch (error) {

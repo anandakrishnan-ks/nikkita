@@ -1,4 +1,4 @@
-/** Shared cookie UI and a once-per-session consultation invitation. */
+/** Shared cookie UI, consultation invitation, and live chat. */
 (function () {
   'use strict';
   if (!window.NikkiConsent || document.getElementById('nikki-visitors')) return;
@@ -7,13 +7,22 @@
   root.id = 'nikki-visitors';
   root.className = 'nikki-visitors';
   root.innerHTML = `
-    <section class="nv-cookie" aria-labelledby="nv-cookie-title" hidden>
-      <span class="nv-eyebrow">Your privacy, your choice</span>
-      <h2 id="nv-cookie-title">A considered experience.</h2>
-      <p>We use necessary cookies to keep this website working. With your permission, analytics help us improve your experience, and marketing cookies help us understand our advertising. You choose what to allow. <a href="/privacy-policy#cookies-links">Privacy Policy</a></p>
-      <div class="nv-cookie-actions"><button class="nv-button" type="button" data-consent="all">Accept All</button><button class="nv-button nv-button--secondary" type="button" data-consent="none">Reject Non-Essential</button></div>
-      <button class="nv-text-button" type="button" data-preferences>Manage Cookie Preferences</button>
-    </section>
+    <div class="nv-corner">
+      <section class="nv-cookie" aria-labelledby="nv-cookie-title" hidden>
+        <span class="nv-eyebrow">Your privacy, your choice</span>
+        <h2 id="nv-cookie-title">A considered experience.</h2>
+        <p>We use necessary cookies to keep this website working. With your permission, analytics help us improve your experience, and marketing cookies help us understand our advertising. You choose what to allow. <a href="/privacy-policy#cookies-links">Privacy Policy</a></p>
+        <div class="nv-cookie-actions"><button class="nv-button" type="button" data-consent="all">Accept All</button><button class="nv-button nv-button--secondary" type="button" data-consent="none">Reject Non-Essential</button></div>
+        <button class="nv-text-button" type="button" data-preferences>Manage Cookie Preferences</button>
+      </section>
+      <div class="nv-chat">
+        <p class="nv-chat-status" role="status" hidden><span></span> <a href="/contact-us">Contact us</a></p>
+        <button class="nv-button nv-chat-button" type="button">
+          <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 11.5a7.5 7.5 0 0 1-7.5 7.5H4l1.7-3.5A7.5 7.5 0 1 1 20 11.5Z"/><path d="M9 11.5h7"/></svg>
+          <span>Live Chat</span>
+        </button>
+      </div>
+    </div>
     <div class="nv-dialog" id="nv-preferences-dialog" role="dialog" aria-modal="true" aria-labelledby="nv-preferences-title" aria-describedby="nv-preferences-description" hidden>
       <section class="nv-panel nv-preferences">
         <button class="nv-close" type="button" data-close aria-label="Close cookie preferences">×</button>
@@ -70,6 +79,12 @@
     </button>`;
   document.body.appendChild(root);
   var banner = root.querySelector('.nv-cookie');
+  var chat = root.querySelector('.nv-chat');
+  var chatButton = chat.querySelector('button');
+  var chatLabel = chatButton.querySelector('span');
+  var chatStatus = chat.querySelector('.nv-chat-status');
+  var chatReady = false;
+  var chatOpen = false;
   var preferences = document.getElementById('nv-preferences-dialog');
   var lead = document.getElementById('nv-lead-dialog');
   var launcher = root.querySelector('[data-open-lead]');
@@ -103,9 +118,74 @@
   }
   function updateBanner() {
     banner.hidden = consent.get().decided || !!active;
+    chat.hidden = !!active || chatOpen;
     launcher.hidden = !!active;
     launcher.setAttribute('aria-expanded', String(active === lead));
   }
+  function showChat() {
+    chatStatus.hidden = true;
+    window.Tawk_API.showWidget();
+    window.Tawk_API.maximize();
+  }
+  function restoreChatLauncher() {
+    if (!chatOpen) return;
+    chatOpen = false;
+    updateBanner();
+    if (!active) chatButton.focus({ preventScroll: true });
+  }
+  function loadChat() {
+    if (chatReady) { showChat(); return; }
+    chatButton.disabled = true;
+    chatLabel.textContent = 'Opening chat…';
+    chatStatus.hidden = true;
+
+    // Starting a chat loads Tawk.to only for visitors who choose to use it.
+    var api = window.Tawk_API = window.Tawk_API || {};
+    window.Tawk_LoadStart = new Date();
+    api.customStyle = {
+      zIndex: 10050,
+      visibility: {
+        desktop: { position: 'bl', xOffset: 24, yOffset: 24 },
+        mobile: { position: 'bl', xOffset: 12, yOffset: 12 }
+      }
+    };
+    api.onChatMaximized = function () {
+      chatOpen = true;
+      updateBanner();
+    };
+    api.onChatHidden = restoreChatLauncher;
+    api.onChatMinimized = function () {
+      window.Tawk_API.hideWidget();
+      restoreChatLauncher();
+    };
+
+    var script = document.createElement('script');
+    script.async = true;
+    script.src = 'https://embed.tawk.to/6b16aaaea3f69b41c7f830e0/1k988lflj';
+    script.charset = 'UTF-8';
+    script.setAttribute('crossorigin', '*');
+    var slow = window.setTimeout(function () {
+      chatStatus.querySelector('span').textContent = 'Chat is taking longer than expected.';
+      chatStatus.hidden = false;
+    }, 10000);
+    api.onLoad = function () {
+      window.clearTimeout(slow);
+      chatReady = true;
+      chatButton.disabled = false;
+      chatLabel.textContent = 'Live Chat';
+      showChat();
+    };
+    script.addEventListener('error', function () {
+      window.clearTimeout(slow);
+      script.remove();
+      chatButton.disabled = false;
+      chatLabel.textContent = 'Retry chat';
+      chatStatus.querySelector('span').textContent = 'Chat could not load.';
+      chatStatus.hidden = false;
+    });
+    document.head.appendChild(script);
+  }
+  chatButton.addEventListener('click', loadChat);
   function lock() {
     scrollPosition = window.scrollY;
     bodyStyle = document.body.getAttribute('style');
@@ -230,7 +310,7 @@
     window.clearTimeout(timer);
     var remaining = eligibleAt - Date.now();
     if (remaining > 0) { timer = window.setTimeout(checkScroll, remaining + 50); return; }
-    if (!scrolled || document.visibilityState !== 'visible' || active || !banner.hidden) return;
+    if (!scrolled || document.visibilityState !== 'visible' || active || chatOpen || chatButton.disabled || !banner.hidden) return;
     if (document.activeElement && document.activeElement.closest('form, #fixed-sidebar, .nikki-setup-menu, .nikki-services-menu')) return;
     if (document.querySelector('#fixed-sidebar.active, .nikki-setup-nav.is-open')) return;
     var distance = document.documentElement.scrollHeight - window.innerHeight;
