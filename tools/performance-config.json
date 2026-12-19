@@ -861,6 +861,21 @@
         "assets/css/pages/uae-free-zone-mainland-transfer.css"
       ]
     },
+    "blog/uae-corporate-bank-account-without-residence-visa.html": {
+      "font_variant": "standard",
+      "stylesheets": [
+        "assets/css/vendor/bootstrap.min.css",
+        "assets/css/style.css",
+        "assets/css/responsive.css",
+        "assets/css/vendor/line-awesome.min.css",
+        "assets/css/footer-v2.css",
+        "assets/css/site.css",
+        "assets/css/pages/blogs-contact.css",
+        "assets/css/pages/blog-detail.css",
+        "assets/css/banner-images.css",
+        "assets/css/pages/uae-free-zone-mainland-transfer.css"
+      ]
+    },
     "blog/saudi-misa-licence-guide-2026.html": {
       "font_variant": "standard",
       "stylesheets": [

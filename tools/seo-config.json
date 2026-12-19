@@ -415,6 +415,15 @@
         "square": null
       }
     },
+    "/blog/uae-corporate-bank-account-without-residence-visa": {
+      "name": "Can You Open a UAE Corporate Bank Account Without a UAE Residence Visa?",
+      "parent": "/blogs",
+      "title": "Can You Open a UAE Corporate Bank Account Without a Residence Visa?",
+      "description": "Can non-resident shareholders open a UAE corporate bank account? Understand bank requirements, KYC, client contracts and company setup options.",
+      "social_images": {
+        "square": null
+      }
+    },
     "/ajman-nuventures-company-formation": {
       "name": "Ajman NuVentures Company Formation",
       "kind": "service",
@@ -497,6 +506,7 @@
     "Guides and insights": [
       "/blogs",
       "/rules-and-regulations",
+      "/blog/uae-corporate-bank-account-without-residence-visa",
       "/blog/uae-financial-free-zones-law-2026",
       "/blog/uae-product-registration",
       "/blog/uae-free-zone-mainland-company-transfer-options",

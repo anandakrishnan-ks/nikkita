@@ -62,7 +62,9 @@
     <!-- Christmas preview assets: isolated from the standard homepage. -->
     <link rel="preload" as="font" type="font/woff2" href="/assets/christmas/great-vibes-christmas.woff2" crossorigin="anonymous" />
     <link rel="preload" as="image" href="/assets/images/brand/logo-alt-600.webp" />
-    <link rel="stylesheet" href="/assets/christmas/christmas-effects.css?v=fb7844a21f97" />
+    <link rel="preload" as="image" href="/assets/christmas/santa.webp" media="(prefers-reduced-motion: no-preference)" />
+    <link rel="preload" as="image" href="/assets/christmas/santa-arm.webp" media="(prefers-reduced-motion: no-preference)" />
+    <link rel="stylesheet" href="/assets/christmas/christmas-effects.css?v=6ba838250bce" />
     <script>
       (function () {
         if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
@@ -92,6 +94,12 @@
         <div class="nk-xmas-snow" data-nk-xmas-particles></div>
         <div class="nk-xmas-gifts nk-xmas-gifts--left" data-nk-xmas-particles></div>
         <div class="nk-xmas-gifts nk-xmas-gifts--right" data-nk-xmas-particles></div>
+        <div class="nk-xmas-santa">
+          <div class="nk-xmas-santa-figure">
+            <img class="nk-xmas-santa-body" src="/assets/christmas/santa.webp" width="648" height="865" alt="" decoding="async" loading="lazy" />
+            <img class="nk-xmas-santa-arm" src="/assets/christmas/santa-arm.webp" width="648" height="865" alt="" decoding="async" loading="lazy" />
+          </div>
+        </div>
         <div class="nk-xmas-sparkles" data-nk-xmas-particles></div>
       </div>
       <div class="nk-xmas-copy">
@@ -1090,6 +1098,15 @@
               <div class="home-insights-grid" id="home-insights-track" role="list" tabindex="0" aria-label="Latest blog posts">
               <!-- HOME INSIGHTS POSTS:START -->
               <article class="home-insight-card" role="listitem">
+                <a href="blog/uae-corporate-bank-account-without-residence-visa" class="home-insight-image" tabindex="-1" aria-hidden="true"><img src="/assets/images/blogs/uae-corporate-bank-account-without-residence-visa/cover-960.webp" alt="Can you open a UAE corporate bank account without a UAE residence visa? NIKKI Advisory guide" width="960" height="540" srcset="/assets/images/blogs/uae-corporate-bank-account-without-residence-visa/cover-640.webp 640w, /assets/images/blogs/uae-corporate-bank-account-without-residence-visa/cover-960.webp 960w" loading="lazy" decoding="async" sizes="(max-width: 760px) 90vw, (max-width: 1100px) 45vw, 420px" /></a>
+                <div class="home-insight-content">
+                  <div class="home-insight-meta"><a class="home-insight-category" href="blogs-uae">United Arab Emirates</a><time datetime="2026-12-15">15 Dec 2026</time></div>
+                  <h3><a href="blog/uae-corporate-bank-account-without-residence-visa">Can You Open a UAE Corporate Bank Account Without a UAE Residence Visa?</a></h3>
+                  <p>Understand what banks assess, when a UAE-resident signatory may be required and how to plan company formation and banking together.</p>
+                  <a href="blog/uae-corporate-bank-account-without-residence-visa" class="home-text-link" aria-label="Read blog: Can You Open a UAE Corporate Bank Account Without a UAE Residence Visa?">Read Blog <span aria-hidden="true">↗</span></a>
+                </div>
+              </article>
+              <article class="home-insight-card" role="listitem">
                 <a href="blog/uae-financial-free-zones-law-2026" class="home-insight-image" tabindex="-1" aria-hidden="true"><img src="/assets/images/blogs/uae-financial-free-zones-law-2026/thumbnail-960.webp" alt="UAE Financial Free Zones Law 2026 and its implications for ADGM, DIFC and mainland businesses." width="960" height="540" srcset="/assets/images/blogs/uae-financial-free-zones-law-2026/thumbnail-640.webp 640w, /assets/images/blogs/uae-financial-free-zones-law-2026/thumbnail-960.webp 960w" loading="lazy" decoding="async" sizes="(max-width: 760px) 90vw, (max-width: 1100px) 45vw, 420px" /></a>
                 <div class="home-insight-content">
                   <div class="home-insight-meta"><a class="home-insight-category" href="blogs-uae">United Arab Emirates</a><time datetime="2026-12-07">7 Dec 2026</time></div>
@@ -1141,15 +1158,6 @@
                   <h3><a href="blog/saudi-transport-tga-license">Starting a Transport Business in Saudi Arabia: Which TGA Licence Do You Actually Need?</a></h3>
                   <p>Identify the correct TGA activity, investor route and operational approvals before committing to a fleet or structure.</p>
                   <a href="blog/saudi-transport-tga-license" class="home-text-link" aria-label="Read blog: Starting a Transport Business in Saudi Arabia: Which TGA Licence Do You Actually Need?">Read Blog <span aria-hidden="true">↗</span></a>
-                </div>
-              </article>
-              <article class="home-insight-card" role="listitem">
-                <a href="blog/sama-licensing-fintech" class="home-insight-image" tabindex="-1" aria-hidden="true"><img src="assets/images/blogs/sama-licensing-fintech/thumbnail.jpg" alt="SAMA licensing pathways for Saudi fintech businesses" width="1114" height="627" loading="lazy" decoding="async" /></a>
-                <div class="home-insight-content">
-                  <div class="home-insight-meta"><a class="home-insight-category" href="blogs-saudi-arabia">Saudi Arabia</a><time datetime="2026-09-03">3 Sep 2026</time></div>
-                  <h3><a href="blog/sama-licensing-fintech">SAMA Licensing for Fintech: Which Pathway Applies?</a></h3>
-                  <p>Map the regulator, licence category, entity and operational-readiness work before incorporation.</p>
-                  <a href="blog/sama-licensing-fintech" class="home-text-link" aria-label="Read blog: SAMA Licensing for Fintech: Which Pathway Applies?">Read Blog <span aria-hidden="true">↗</span></a>
                 </div>
               </article>
               <!-- HOME INSIGHTS POSTS:END -->

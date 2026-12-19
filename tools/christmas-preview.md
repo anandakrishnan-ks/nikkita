@@ -12,12 +12,30 @@ All runtime files for the seasonal layer live together in `assets/christmas/`:
 - `assets/christmas/evergreen.svg`
 - `assets/christmas/ornaments.svg`
 - `assets/christmas/snowflake.svg`
+- `assets/christmas/santa.webp` and `assets/christmas/santa-arm.webp`
 - `assets/christmas/great-vibes-christmas.woff2` and its `OFL.txt` licence
 
 The greeting uses a locally hosted Great Vibes calligraphy subset for “Merry
 Christmas”, sourced from Google Fonts under the SIL Open Font License. Snow
 mixes small soft flakes with larger six-point crystals. Each flake has its own
 random size, starting position, speed, opacity, horizontal drift and flutter.
+
+Santa is an original 3D character in an animated-film style, modelled and
+path-traced for this site; no stock art or third-party character is used. He is
+two equally sized, stacked WebPs: the body and the waving forearm, which pivots
+on the elbow through `transform-origin` in `.nk-xmas-santa-arm`. He stands
+bottom right on wide screens and centred under the greeting on portrait phones.
+Visitors who prefer reduced motion never download him. His two files sit outside
+the audit's 15 KB budget, which covers the vector, font and code assets. The
+source is in `tools/christmas-santa/`; to render him again (about 25 minutes on
+an M4):
+
+```sh
+cd tools/christmas-santa
+node render.mjs 0 704 880 96 /tmp/santa-body.raw
+node render.mjs 1 704 880 256 /tmp/santa-arm.raw
+python3 finish.py 704 880 /tmp/santa-body.raw /tmp/santa-arm.raw ../../assets/christmas
+```
 
 The introduction runs on each page visit: 2.5 seconds minimum, followed by a
 900 ms fade. It waits for local fonts and the first hero background, with a
