@@ -213,10 +213,103 @@
     sync();
   }
 
+  // FAQ: one-open accordion, sidebar index and a light parallax on the sticky panel.
+  // Without this script every answer stays visible, which is also what the FAQPage schema reads.
+  function initHomeFaq() {
+    var section = document.querySelector("[data-home-faq]");
+    if (!section) return;
+    var items = Array.prototype.slice.call(section.querySelectorAll("[data-faq-item]"));
+    if (!items.length) return;
+    var links = Array.prototype.slice.call(section.querySelectorAll("[data-faq-link]"));
+    var motion = window.matchMedia("(prefers-reduced-motion: reduce)");
+
+    function setOpen(item, open) {
+      item.classList.toggle("is-open", open);
+      item.querySelector(".home-faq-trigger").setAttribute("aria-expanded", open ? "true" : "false");
+    }
+    function markActive(index) {
+      links.forEach(function (link, i) {
+        link.classList.toggle("is-active", i === index);
+        if (i === index) link.setAttribute("aria-current", "true");
+        else link.removeAttribute("aria-current");
+      });
+    }
+    function openOnly(target) {
+      items.forEach(function (item) { setOpen(item, item === target); });
+      markActive(items.indexOf(target));
+    }
+
+    section.classList.add("home-faq-enhanced");
+    var hashed = location.hash && document.getElementById(location.hash.slice(1));
+    openOnly(items.indexOf(hashed) > -1 ? hashed : items[0]);
+
+    items.forEach(function (item) {
+      item.querySelector(".home-faq-trigger").addEventListener("click", function () {
+        if (item.classList.contains("is-open")) {
+          setOpen(item, false);
+          markActive(-1);
+        } else {
+          openOnly(item);
+        }
+      });
+    });
+
+    links.forEach(function (link) {
+      link.addEventListener("click", function (event) {
+        var target = document.getElementById(link.getAttribute("href").slice(1));
+        if (!target) return;
+        event.preventDefault();
+        // Let an answer above the target finish collapsing first, or the scroll lands short.
+        var shifting = !motion.matches && items.some(function (item) {
+          return item !== target && item.classList.contains("is-open") &&
+            (item.compareDocumentPosition(target) & Node.DOCUMENT_POSITION_FOLLOWING);
+        });
+        openOnly(target);
+        target.querySelector(".home-faq-trigger").focus({ preventScroll: true });
+        window.setTimeout(function () {
+          target.scrollIntoView({ behavior: motion.matches ? "auto" : "smooth", block: "start" });
+        }, shifting ? 580 : 0);
+      });
+    });
+
+    if (motion.matches) return;
+    var media = section.querySelector("[data-faq-parallax]");
+    var rings = Array.prototype.slice.call(section.querySelectorAll("[data-faq-depth]"));
+    var wide = window.matchMedia("(min-width: 992px)");
+    var visible = !("IntersectionObserver" in window);
+    var frame = 0;
+
+    function update() {
+      frame = 0;
+      if (!visible) return;
+      var rect = section.getBoundingClientRect();
+      var viewport = window.innerHeight || document.documentElement.clientHeight;
+      var centred = (viewport - rect.top) / (viewport + rect.height) - 0.5;
+      if (media) media.style.setProperty("--faq-shift", (wide.matches ? centred * -70 : 0).toFixed(1) + "px");
+      rings.forEach(function (ring) {
+        var depth = parseFloat(ring.getAttribute("data-faq-depth")) || 0;
+        ring.style.transform = "translate3d(0," + (centred * depth * 600).toFixed(1) + "px,0)";
+      });
+    }
+    function request() {
+      if (!frame) frame = window.requestAnimationFrame(update);
+    }
+    if ("IntersectionObserver" in window) {
+      new IntersectionObserver(function (entries) {
+        visible = entries[0].isIntersecting;
+        request();
+      }).observe(section);
+    }
+    window.addEventListener("scroll", request, { passive: true });
+    window.addEventListener("resize", request);
+    request();
+  }
+
   function initialize() {
     initHomeReveals();
     initHomeInsights();
     initRegulatoryMarquee();
+    initHomeFaq();
   }
 
   if (document.readyState === "loading") {

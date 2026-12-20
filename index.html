@@ -85,32 +85,109 @@
       .home-page .home-intro-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 14px 26px; margin-top: 26px; }
       .home-page .home-intro-link { display: inline-flex; align-items: center; gap: 7px; padding-bottom: 3px; border-bottom: 1px solid rgba(163, 124, 53, 0.55); color: #8a6528; font-size: 12px; font-weight: 700; letter-spacing: 0.04em; }
       .home-page .home-intro-link:hover, .home-page .home-intro-link:focus-visible { color: var(--home-green); border-color: var(--home-green); }
-      .home-page .home-takeaways { margin-top: 48px; padding: 30px 34px; border: 1px solid var(--home-line); border-top: 3px solid var(--home-gold); background: var(--home-cream); }
-      .home-page .home-takeaways h3 { margin: 0 0 16px; color: var(--home-ink); font-size: clamp(21px, 2vw, 26px); line-height: 1.2; }
-      .home-page .home-takeaways ul { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px 40px; margin: 0; padding: 0; list-style: none; }
-      .home-page .home-takeaways li { position: relative; padding-left: 22px; color: #3d4b44; font-size: 14px; line-height: 1.7; }
-      .home-page .home-takeaways li::before { position: absolute; top: 0.72em; left: 0; width: 9px; height: 1px; background: var(--home-gold); content: ""; }
-      .home-page .home-takeaways strong { color: var(--home-ink); }
-      .home-page .home-faq-area { background: #fff; }
-      .home-page .home-faq-layout { display: grid; grid-template-columns: minmax(0, 0.8fr) minmax(0, 1.6fr); gap: 64px; align-items: start; }
-      .home-page .home-faq-head { position: sticky; top: 120px; }
-      .home-page .home-faq-head h2 { margin: 14px 0 0; }
-      .home-page .home-faq-item { padding: 24px 0; border-top: 1px solid var(--home-line); }
-      .home-page .home-faq-item:first-child { padding-top: 0; border-top: 0; }
-      .home-page .home-faq-item h3 { margin: 0 0 10px; color: var(--home-ink); font-size: clamp(18px, 1.6vw, 21px); line-height: 1.35; }
-      .home-page .home-faq-item .faq-answer p { margin: 0; color: #47564e; font-size: 14.5px; line-height: 1.8; }
-      .home-page .home-faq-links { display: flex; flex-wrap: wrap; gap: 8px 22px; margin: 12px 0 0; }
+      .home-page .home-takeaways { position: relative; margin-top: 56px; padding: clamp(28px, 4vw, 48px); overflow: hidden; border: 1px solid #e6dcc6; background: radial-gradient(120% 140% at 100% 0%, #f6efe0 0%, #fbf8f1 42%, #ffffff 100%); }
+      .home-page .home-takeaways::before { position: absolute; top: 0; left: 0; right: 0; height: 3px; background: linear-gradient(90deg, var(--home-gold), #e7cf98 50%, var(--home-gold)); content: ""; }
+      .home-page .home-takeaways::after { position: absolute; right: -90px; bottom: -120px; width: 320px; height: 320px; border: 1px solid #c9a05033; border-radius: 50%; box-shadow: 0 0 0 38px #c9a0500d, 0 0 0 76px #c9a05008; content: ""; pointer-events: none; }
+      .home-page .home-takeaways-head { position: relative; display: grid; grid-template-columns: minmax(180px, 0.42fr) minmax(0, 1fr); gap: 18px 48px; align-items: start; margin-bottom: 34px; }
+      .home-page .home-takeaways h3 { display: flex; align-items: center; gap: 14px; margin: 4px 0 0; color: var(--home-ink); font-size: clamp(24px, 2.3vw, 30px); line-height: 1.15; }
+      .home-page .home-takeaways-mark { flex: 0 0 auto; width: 34px; height: 1px; background: var(--home-gold); }
+      .home-page .home-takeaways p.home-takeaways-lead { margin: 0; padding-left: 26px; border-left: 2px solid var(--home-gold); color: #26352e; font-family: Marcellus, Georgia, serif; font-size: clamp(19px, 1.85vw, 24px); line-height: 1.5; }
+      .home-page .home-takeaways-grid { position: relative; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 20px; margin: 0; padding: 0; list-style: none; }
+      .home-page .home-takeaway-card { position: relative; display: flex; flex-direction: column; min-height: 100%; padding: 28px 26px 26px; overflow: hidden; border: 1px solid #ebe3d1; background: #fff; box-shadow: 0 10px 30px #12262010; transition: transform .45s cubic-bezier(.2, .8, .2, 1), box-shadow .45s ease, border-color .45s ease; }
+      .home-page .home-takeaway-card::before { position: absolute; top: 0; left: 0; width: 100%; height: 2px; background: var(--home-gold); transform: scaleX(0); transform-origin: left; transition: transform .6s cubic-bezier(.2, .8, .2, 1); content: ""; }
+      .home-page .home-takeaway-card:hover { transform: translateY(-6px); border-color: #dcc89c; box-shadow: 0 22px 45px #1226201f; }
+      .home-page .home-takeaway-card:hover::before { transform: scaleX(1); }
+      .home-page .home-takeaway-index { position: absolute; top: 12px; right: 18px; color: transparent; font-family: Marcellus, Georgia, serif; font-size: 56px; line-height: 1; -webkit-text-stroke: 1px #c9a0506b; transition: -webkit-text-stroke-color .45s ease; }
+      .home-page .home-takeaway-card:hover .home-takeaway-index { -webkit-text-stroke-color: var(--home-gold); }
+      .home-page .home-takeaway-icon { display: grid; width: 48px; height: 48px; margin-bottom: 20px; place-items: center; border-radius: 50%; background: var(--home-green); color: #e2c88f; font-size: 22px; box-shadow: 0 0 0 6px #0d3b301a; transition: transform .45s cubic-bezier(.2, .8, .2, 1); }
+      .home-page .home-takeaway-card:hover .home-takeaway-icon { transform: rotate(-8deg) scale(1.06); }
+      .home-page .home-takeaway-card h4 { margin: 0 0 10px; color: var(--home-ink); font-size: 21px; line-height: 1.2; }
+      .home-page .home-takeaway-card p { margin: 0; color: #4a5952; font-size: 14px; line-height: 1.75; }
+      .home-page .home-takeaways p.home-takeaways-note { position: relative; display: flex; align-items: flex-start; gap: 14px; margin: 26px 0 0; padding: 18px 22px; background: var(--home-green); color: #e9efe9; font-size: 14px; line-height: 1.7; }
+      .home-page .home-takeaways-note i { flex: 0 0 auto; margin-top: 2px; color: #e2c88f; font-size: 22px; }
+      .home-page .home-faq-area { background: linear-gradient(180deg, #fff 0%, #faf7f0 100%); }
+      @supports (overflow: clip) { .home-page .home-faq-area { overflow: clip !important; } }
+      .home-page .home-faq-ornaments { position: absolute; inset: 0; pointer-events: none; }
+      .home-page .home-faq-ring { position: absolute; border: 1px solid #c9a05038; border-radius: 50%; will-change: transform; }
+      .home-page .home-faq-ring--one { top: 6%; right: -140px; width: 420px; height: 420px; box-shadow: 0 0 0 42px #c9a0500a; }
+      .home-page .home-faq-ring--two { bottom: 4%; left: -180px; width: 360px; height: 360px; }
+      .home-page .home-faq-layout { position: relative; display: grid; grid-template-columns: minmax(300px, 0.78fr) minmax(0, 1.5fr); gap: clamp(36px, 5vw, 72px); align-items: stretch; }
+      .home-page .home-faq-panel { position: sticky; top: 108px; overflow: hidden; background: var(--home-green); color: #fff; box-shadow: 0 30px 60px #0d2a2240; }
+      .home-page .home-faq-panel-media { position: absolute; inset: -12% 0; }
+      .home-page .home-faq-panel-media img { width: 100%; height: 100%; object-fit: cover; opacity: .34; transform: translate3d(0, var(--faq-shift, 0px), 0) scale(1.08); will-change: transform; }
+      .home-page .home-faq-panel-media::after { position: absolute; inset: 0; background: linear-gradient(160deg, #0b2e25f0 0%, #0b2e25c7 45%, #0b2e25f5 100%); content: ""; }
+      .home-page .home-faq-panel-body { position: relative; padding: clamp(28px, 3vw, 40px); }
+      .home-page .home-faq-panel .home-eyebrow { color: #e2c88f; }
+      .home-page .home-faq-panel h2 { margin: 14px 0 22px; color: #fff; font-size: clamp(30px, 3vw, 42px); line-height: 1.1; }
+      .home-page .home-faq-index ol { margin: 0; padding: 0; list-style: none; border-top: 1px solid #ffffff1f; }
+      .home-page .home-faq-index a { position: relative; display: flex; align-items: center; gap: 14px; padding: 10px 0 10px 2px; border-bottom: 1px solid #ffffff14; color: #ffffffb8; font-size: 13px; line-height: 1.4; transition: color .3s ease, padding-left .35s ease; }
+      .home-page .home-faq-index a span { min-width: 22px; color: #e2c88f99; font-family: Marcellus, Georgia, serif; font-size: 13px; transition: color .3s ease; }
+      .home-page .home-faq-index a::before { position: absolute; left: -2px; top: 50%; width: 3px; height: 0; background: var(--home-gold); transform: translateY(-50%); transition: height .35s ease; content: ""; }
+      .home-page .home-faq-index a:hover, .home-page .home-faq-index a:focus-visible, .home-page .home-faq-index a.is-active { padding-left: 12px; color: #fff; }
+      .home-page .home-faq-index a.is-active::before { height: 70%; }
+      .home-page .home-faq-index a.is-active span, .home-page .home-faq-index a:hover span { color: #e2c88f; }
+      .home-page .home-faq-side-cta { margin-top: 26px; }
+      .home-page .home-faq-side-cta .theme-btn { min-height: 46px; padding: 12px 20px; background: var(--home-gold) !important; color: var(--home-green) !important; }
+      .home-page .home-faq-side-cta .theme-btn span, .home-page .home-faq-side-cta .theme-btn::before, .home-page .home-faq-side-cta .theme-btn::after { display: none; }
+      .home-page .home-faq-side-cta .theme-btn:hover, .home-page .home-faq-side-cta .theme-btn:focus-visible { background: #fff !important; color: var(--home-green) !important; padding: 12px 20px; }
+      .home-page .home-faq-side-cta p { margin: 12px 0 0; color: #ffffffa8; font-size: 12.5px; }
+      .home-page .home-faq-list { counter-reset: none; }
+      .home-page .home-faq-item { position: relative; margin-bottom: 14px; border: 1px solid #ebe3d1; background: #fff; box-shadow: 0 6px 20px #1226200a; transition: border-color .4s ease, box-shadow .4s ease, transform .4s ease; scroll-margin-top: 120px; }
+      .home-page .home-faq-item::before { position: absolute; top: 0; bottom: 0; left: -1px; width: 3px; background: var(--home-gold); transform: scaleY(0); transform-origin: top; transition: transform .5s cubic-bezier(.2, .8, .2, 1); content: ""; }
+      .home-page .home-faq-item:hover { border-color: #dccba3; }
+      .home-page .home-faq-item.is-open { border-color: #dccba3; box-shadow: 0 18px 40px #12262014; }
+      .home-page .home-faq-item.is-open::before { transform: scaleY(1); }
+      .home-page .home-faq-item h3 { margin: 0; font-size: inherit; }
+      .home-page .home-faq-trigger { display: grid; grid-template-columns: auto minmax(0, 1fr) auto; gap: 18px; align-items: center; width: 100%; padding: 22px 24px; border: 0; background: none; color: var(--home-ink); text-align: left; cursor: pointer; }
+      .home-page .home-faq-trigger:focus-visible { outline: 2px solid var(--home-gold); outline-offset: -4px; }
+      .home-page .home-faq-num { color: #b5925166; font-family: Marcellus, Georgia, serif; font-size: 22px; line-height: 1; transition: color .4s ease; }
+      .home-page .home-faq-item.is-open .home-faq-num, .home-page .home-faq-trigger:hover .home-faq-num { color: var(--home-gold); }
+      .home-page .home-faq-question { font-family: Marcellus, Georgia, serif; font-size: clamp(17px, 1.5vw, 20px); line-height: 1.35; }
+      .home-page .home-faq-icon { position: relative; width: 38px; height: 38px; border: 1px solid #d9c9a3; border-radius: 50%; transition: background .4s ease, border-color .4s ease, transform .5s cubic-bezier(.2, .8, .2, 1); }
+      .home-page .home-faq-icon::before, .home-page .home-faq-icon::after { position: absolute; top: 50%; left: 50%; width: 13px; height: 1.5px; background: #8a6528; transform: translate(-50%, -50%); transition: transform .45s cubic-bezier(.2, .8, .2, 1), background .4s ease; content: ""; }
+      .home-page .home-faq-icon::after { transform: translate(-50%, -50%) rotate(90deg); }
+      .home-page .home-faq-item.is-open .home-faq-icon { background: var(--home-green); border-color: var(--home-green); transform: rotate(180deg); }
+      .home-page .home-faq-item.is-open .home-faq-icon::before, .home-page .home-faq-item.is-open .home-faq-icon::after { background: #e2c88f; }
+      .home-page .home-faq-item.is-open .home-faq-icon::after { transform: translate(-50%, -50%) rotate(0deg); }
+      .home-page .home-faq-collapse { display: grid; grid-template-rows: 1fr; transition: grid-template-rows .55s cubic-bezier(.2, .8, .2, 1); }
+      .home-page .home-faq-body { min-height: 0; overflow: hidden; padding: 0 24px 0 80px; }
+      .home-page .home-faq-body > :last-child { margin-bottom: 24px; }
+      .home-page .home-faq-item .faq-answer p { margin: 0; color: #47564e; font-size: 14.5px; line-height: 1.85; }
+      .home-faq-enhanced .home-faq-item:not(.is-open) .home-faq-collapse { grid-template-rows: 0fr; }
+      .home-faq-enhanced .home-faq-body { opacity: 1; transform: none; transition: opacity .45s ease .08s, transform .55s cubic-bezier(.2, .8, .2, 1), visibility 0s linear 0s; }
+      .home-faq-enhanced .home-faq-item:not(.is-open) .home-faq-body { opacity: 0; transform: translateY(-8px); visibility: hidden; transition: opacity .25s ease, transform .35s ease, visibility 0s linear .55s; }
+      .home-page .home-faq-links { display: flex; flex-wrap: wrap; gap: 8px 22px; margin: 14px 0 0; }
       .home-page .home-faq-links a { display: inline-flex; align-items: center; gap: 6px; color: #8a6528; font-size: 12px; font-weight: 700; text-decoration: underline; text-underline-offset: 3px; }
       .home-page .home-faq-links a:hover, .home-page .home-faq-links a:focus-visible { color: var(--home-green); }
-      .home-page .home-faq-cta { display: flex; flex-wrap: wrap; align-items: center; gap: 14px 22px; margin: 26px 0 0; padding-top: 26px; border-top: 1px solid var(--home-line); color: var(--home-muted); font-size: 14px; }
+      .home-page .home-faq-cta { display: none; flex-wrap: wrap; align-items: center; gap: 14px 22px; margin: 26px 0 0; padding-top: 22px; border-top: 1px solid var(--home-line); color: var(--home-muted); font-size: 14px; }
+      @media (max-width: 1199px) {
+        .home-page .home-takeaways-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+        .home-page .home-takeaway-card:last-child { grid-column: 1 / -1; }
+      }
       @media (max-width: 991px) {
-        .home-page .home-faq-layout { grid-template-columns: minmax(0, 1fr); gap: 26px; }
-        .home-page .home-faq-head { position: static; }
+        .home-page .home-faq-layout { grid-template-columns: minmax(0, 1fr); gap: 28px; }
+        .home-page .home-faq-panel { position: relative; top: auto; }
+        .home-page .home-faq-index, .home-page .home-faq-side-cta { display: none; }
+        .home-page .home-faq-panel h2 { margin-bottom: 0; }
+        .home-page .home-faq-cta { display: flex; }
+        .home-page .home-takeaways-head { grid-template-columns: minmax(0, 1fr); }
       }
       @media (max-width: 767px) {
-        .home-page .home-takeaways { margin-top: 34px; padding: 24px 20px; }
-        .home-page .home-takeaways ul { grid-template-columns: minmax(0, 1fr); }
+        .home-page .home-takeaways { margin-top: 36px; padding: 26px 18px; }
+        .home-page .home-takeaways p.home-takeaways-lead { padding-left: 16px; }
+        .home-page .home-takeaways-grid { grid-template-columns: minmax(0, 1fr); gap: 14px; }
+        .home-page .home-takeaway-card { padding: 24px 20px 22px; }
         .home-page .home-intro-actions { gap: 16px; }
+        .home-page .home-faq-trigger { gap: 12px; padding: 18px 16px; }
+        .home-page .home-faq-num { font-size: 18px; }
+        .home-page .home-faq-icon { width: 32px; height: 32px; }
+        .home-page .home-faq-body { padding: 0 16px 0 16px; }
+        .home-page .home-faq-ring { display: none; }
+      }
+      @media (prefers-reduced-motion: reduce) {
+        .home-page .home-takeaway-card, .home-page .home-takeaway-card::before, .home-page .home-takeaway-icon, .home-page .home-faq-item, .home-page .home-faq-item::before, .home-page .home-faq-icon, .home-page .home-faq-icon::before, .home-page .home-faq-icon::after, .home-page .home-faq-collapse, .home-faq-enhanced .home-faq-body, .home-page .home-faq-index a { transition: none !important; }
+        .home-page .home-takeaway-card:hover { transform: none; }
+        .home-page .home-faq-panel-media img { transform: scale(1.08); }
       }
     </style>
   </head>
@@ -576,15 +653,32 @@
                   loading="lazy" width="1280" height="720" decoding="async" />
               </div>
             </div>
-            <aside class="home-takeaways" aria-labelledby="home-takeaways-title" data-home-reveal>
-              <h3 id="home-takeaways-title">Key takeaways</h3>
-              <ul>
-                <li>Choose the country by where your customers are, your activity, ownership, visas, banking and tax/compliance — not by licence price alone.</li>
-                <li><strong>UAE:</strong> mainland and free zone routes for regional operations, trading, services and expansion.</li>
-                <li><strong>Saudi Arabia:</strong> MISA Investment Registration, Commercial Registration and operational readiness for foreign investors and companies entering the Saudi market.</li>
-                <li><strong>Bahrain:</strong> Commercial Registration and licensing for a lean GCC base, including businesses planning regional growth.</li>
-                <li>Final cost and timeline depend on activity, approvals, visas, office, ownership and compliance scope. We confirm the scope after a consultation.</li>
-              </ul>
+            <aside class="home-takeaways" aria-labelledby="home-takeaways-title">
+              <div class="home-takeaways-head" data-home-reveal>
+                <h3 id="home-takeaways-title"><span class="home-takeaways-mark" aria-hidden="true"></span>Key takeaways</h3>
+                <p class="home-takeaways-lead">Choose the country by where your customers are, your activity, ownership, visas, banking and tax/compliance — not by licence price alone.</p>
+              </div>
+              <ol class="home-takeaways-grid">
+                <li class="home-takeaway-card" data-home-reveal data-home-delay="1">
+                  <span class="home-takeaway-index" aria-hidden="true">01</span>
+                  <span class="home-takeaway-icon" aria-hidden="true"><i class="las la-globe"></i></span>
+                  <h4>UAE</h4>
+                  <p>Mainland and free zone routes for regional operations, trading, services and expansion.</p>
+                </li>
+                <li class="home-takeaway-card" data-home-reveal data-home-delay="2">
+                  <span class="home-takeaway-index" aria-hidden="true">02</span>
+                  <span class="home-takeaway-icon" aria-hidden="true"><i class="las la-landmark"></i></span>
+                  <h4>Saudi Arabia</h4>
+                  <p>MISA Investment Registration, Commercial Registration and operational readiness for foreign investors and companies entering the Saudi market.</p>
+                </li>
+                <li class="home-takeaway-card" data-home-reveal data-home-delay="3">
+                  <span class="home-takeaway-index" aria-hidden="true">03</span>
+                  <span class="home-takeaway-icon" aria-hidden="true"><i class="las la-route"></i></span>
+                  <h4>Bahrain</h4>
+                  <p>Commercial Registration and licensing for a lean GCC base, including businesses planning regional growth.</p>
+                </li>
+              </ol>
+              <p class="home-takeaways-note" data-home-reveal><i class="las la-lightbulb" aria-hidden="true"></i><span>Final cost and timeline depend on activity, approvals, visas, office, ownership and compliance scope. We confirm the scope after a consultation.</span></p>
             </aside>
           </div>
         </section>
@@ -1119,45 +1213,99 @@
         </section>
 
         <!-- FREQUENTLY ASKED QUESTIONS -->
-        <section class="home-premium-section home-faq-area" id="faq" aria-labelledby="home-faq-heading">
+        <section class="home-premium-section home-faq-area" id="faq" aria-labelledby="home-faq-heading" data-home-faq>
+          <div class="home-faq-ornaments" aria-hidden="true">
+            <span class="home-faq-ring home-faq-ring--one" data-faq-depth="0.12"></span>
+            <span class="home-faq-ring home-faq-ring--two" data-faq-depth="-0.08"></span>
+          </div>
           <div class="custom-container">
             <div class="home-faq-layout">
-              <div class="home-faq-head" data-home-reveal="left">
-                <span class="home-eyebrow">Questions</span>
-                <h2 id="home-faq-heading">Frequently asked questions</h2>
+              <div class="home-faq-side">
+                <div class="home-faq-panel" data-home-reveal="left">
+                  <div class="home-faq-panel-media" aria-hidden="true">
+                    <img src="assets/images/locations/uae/dubai/skyline-dusk-960.webp" srcset="assets/images/locations/uae/dubai/skyline-dusk-640.webp 640w, assets/images/locations/uae/dubai/skyline-dusk-960.webp 960w" sizes="(max-width: 991px) 100vw, 420px" alt="" width="960" height="540" loading="lazy" decoding="async" data-faq-parallax />
+                  </div>
+                  <div class="home-faq-panel-body">
+                    <span class="home-eyebrow">Questions</span>
+                    <h2 id="home-faq-heading">Frequently asked questions</h2>
+                    <nav class="home-faq-index" aria-label="Frequently asked questions">
+                      <ol>
+                        <li><a href="#faq-1" data-faq-link="1"><span aria-hidden="true">01</span>Choosing a country</a></li>
+                        <li><a href="#faq-2" data-faq-link="2"><span aria-hidden="true">02</span>Mainland or free zone</a></li>
+                        <li><a href="#faq-3" data-faq-link="3"><span aria-hidden="true">03</span>MISA Investment Registration</a></li>
+                        <li><a href="#faq-4" data-faq-link="4"><span aria-hidden="true">04</span>Formation timeline</a></li>
+                        <li><a href="#faq-5" data-faq-link="5"><span aria-hidden="true">05</span>Final setup cost</a></li>
+                        <li><a href="#faq-6" data-faq-link="6"><span aria-hidden="true">06</span>Visas, banking and compliance</a></li>
+                        <li><a href="#faq-7" data-faq-link="7"><span aria-hidden="true">07</span>Preparing for a consultation</a></li>
+                      </ol>
+                    </nav>
+                    <div class="home-faq-side-cta">
+                      <a href="contact-us" class="theme-btn"><span></span>Book a consultation</a>
+                      <p>Share your activity, country and timeline.</p>
+                    </div>
+                  </div>
+                </div>
               </div>
-              <div class="home-faq-list" data-home-reveal>
-                <div class="faq-item home-faq-item">
-                  <h3 class="faq-q">Should I set up in the UAE, Saudi Arabia or Bahrain?</h3>
-                  <div class="faq-answer"><p>Start with your customers and operating model. The UAE often suits regional operations and a broad choice of mainland/free zone structures. Saudi Arabia suits businesses selling into the Saudi market or building a local presence there. Bahrain can suit a leaner GCC base. The right choice depends on activity, ownership, visas, banking, tax/compliance and timeline, which we assess in a consultation.</p></div>
-                  <p class="home-faq-links"><a href="business-setup-uae">UAE setup options <i class="las la-arrow-right" aria-hidden="true"></i></a><a href="saudi-arabia">Saudi Arabia setup options <i class="las la-arrow-right" aria-hidden="true"></i></a><a href="bahrain">Bahrain setup options <i class="las la-arrow-right" aria-hidden="true"></i></a></p>
+              <div class="home-faq-list">
+                <div class="faq-item home-faq-item" id="faq-1" data-faq-item>
+                  <h3 class="faq-q"><button class="home-faq-trigger" type="button" id="faq-1-trigger" aria-controls="faq-1-answer" aria-expanded="true"><span class="home-faq-num" aria-hidden="true">01</span><span class="home-faq-question">Should I set up in the UAE, Saudi Arabia or Bahrain?</span><span class="home-faq-icon" aria-hidden="true"></span></button></h3>
+                  <div class="home-faq-collapse" id="faq-1-answer" role="region" aria-labelledby="faq-1-trigger">
+                    <div class="home-faq-body">
+                      <div class="faq-answer"><p>Start with your customers and operating model. The UAE often suits regional operations and a broad choice of mainland/free zone structures. Saudi Arabia suits businesses selling into the Saudi market or building a local presence there. Bahrain can suit a leaner GCC base. The right choice depends on activity, ownership, visas, banking, tax/compliance and timeline, which we assess in a consultation.</p></div>
+                      <p class="home-faq-links"><a href="business-setup-uae">UAE setup options <i class="las la-arrow-right" aria-hidden="true"></i></a><a href="saudi-arabia">Saudi Arabia setup options <i class="las la-arrow-right" aria-hidden="true"></i></a><a href="bahrain">Bahrain setup options <i class="las la-arrow-right" aria-hidden="true"></i></a></p>
+                    </div>
+                  </div>
                 </div>
-                <div class="faq-item home-faq-item">
-                  <h3 class="faq-q">What is the difference between UAE mainland and free zone setup?</h3>
-                  <div class="faq-answer"><p>The difference is not only cost. It affects where and how you can trade, your activity licence, office requirements, visa planning, banking and ongoing compliance. A free zone may suit some regional or service models; mainland may suit businesses that need direct access to the local market. We compare both against your activity and customers before recommending a route.</p></div>
-                  <p class="home-faq-links"><a href="business-setup-uae">UAE mainland and free zone setup <i class="las la-arrow-right" aria-hidden="true"></i></a></p>
+                <div class="faq-item home-faq-item" id="faq-2" data-faq-item>
+                  <h3 class="faq-q"><button class="home-faq-trigger" type="button" id="faq-2-trigger" aria-controls="faq-2-answer" aria-expanded="true"><span class="home-faq-num" aria-hidden="true">02</span><span class="home-faq-question">What is the difference between UAE mainland and free zone setup?</span><span class="home-faq-icon" aria-hidden="true"></span></button></h3>
+                  <div class="home-faq-collapse" id="faq-2-answer" role="region" aria-labelledby="faq-2-trigger">
+                    <div class="home-faq-body">
+                      <div class="faq-answer"><p>The difference is not only cost. It affects where and how you can trade, your activity licence, office requirements, visa planning, banking and ongoing compliance. A free zone may suit some regional or service models; mainland may suit businesses that need direct access to the local market. We compare both against your activity and customers before recommending a route.</p></div>
+                      <p class="home-faq-links"><a href="business-setup-uae">UAE mainland and free zone setup <i class="las la-arrow-right" aria-hidden="true"></i></a></p>
+                    </div>
+                  </div>
                 </div>
-                <div class="faq-item home-faq-item">
-                  <h3 class="faq-q">Do I need MISA Investment Registration to set up in Saudi Arabia?</h3>
-                  <div class="faq-answer"><p>Foreign investors and foreign-owned companies generally need to plan for MISA Investment Registration as part of Saudi market entry, followed by Commercial Registration and the operational registrations relevant to the activity. Requirements vary by activity, ownership and approvals, so the sequence should be confirmed before documents or timelines are promised.</p></div>
-                  <p class="home-faq-links"><a href="saudi-arabia">Saudi Arabia business setup and MISA registration <i class="las la-arrow-right" aria-hidden="true"></i></a></p>
+                <div class="faq-item home-faq-item" id="faq-3" data-faq-item>
+                  <h3 class="faq-q"><button class="home-faq-trigger" type="button" id="faq-3-trigger" aria-controls="faq-3-answer" aria-expanded="true"><span class="home-faq-num" aria-hidden="true">03</span><span class="home-faq-question">Do I need MISA Investment Registration to set up in Saudi Arabia?</span><span class="home-faq-icon" aria-hidden="true"></span></button></h3>
+                  <div class="home-faq-collapse" id="faq-3-answer" role="region" aria-labelledby="faq-3-trigger">
+                    <div class="home-faq-body">
+                      <div class="faq-answer"><p>Foreign investors and foreign-owned companies generally need to plan for MISA Investment Registration as part of Saudi market entry, followed by Commercial Registration and the operational registrations relevant to the activity. Requirements vary by activity, ownership and approvals, so the sequence should be confirmed before documents or timelines are promised.</p></div>
+                      <p class="home-faq-links"><a href="saudi-arabia">Saudi Arabia business setup and MISA registration <i class="las la-arrow-right" aria-hidden="true"></i></a></p>
+                    </div>
+                  </div>
                 </div>
-                <div class="faq-item home-faq-item">
-                  <h3 class="faq-q">How long does company formation take?</h3>
-                  <div class="faq-answer"><p>Timeline depends on the country, activity, ownership, approvals, documents, office, visas and banking readiness. A straightforward licence can move faster than a structure that needs sector approvals or operational registrations. In your consultation, we will map the sequence and identify what could delay establishment.</p></div>
+                <div class="faq-item home-faq-item" id="faq-4" data-faq-item>
+                  <h3 class="faq-q"><button class="home-faq-trigger" type="button" id="faq-4-trigger" aria-controls="faq-4-answer" aria-expanded="true"><span class="home-faq-num" aria-hidden="true">04</span><span class="home-faq-question">How long does company formation take?</span><span class="home-faq-icon" aria-hidden="true"></span></button></h3>
+                  <div class="home-faq-collapse" id="faq-4-answer" role="region" aria-labelledby="faq-4-trigger">
+                    <div class="home-faq-body">
+                      <div class="faq-answer"><p>Timeline depends on the country, activity, ownership, approvals, documents, office, visas and banking readiness. A straightforward licence can move faster than a structure that needs sector approvals or operational registrations. In your consultation, we will map the sequence and identify what could delay establishment.</p></div>
+                    </div>
+                  </div>
                 </div>
-                <div class="faq-item home-faq-item">
-                  <h3 class="faq-q">What affects the final setup cost?</h3>
-                  <div class="faq-answer"><p>Activity, licence type, jurisdiction, ownership, visas, office, government fees, approvals, banking readiness and compliance scope. Indicative starting prices do not include every operating requirement. We provide a detailed quotation after understanding the business, so you can compare the full scope rather than a headline licence price.</p></div>
-                  <p class="home-faq-links"><a href="pricing">View cost and process <i class="las la-arrow-right" aria-hidden="true"></i></a></p>
+                <div class="faq-item home-faq-item" id="faq-5" data-faq-item>
+                  <h3 class="faq-q"><button class="home-faq-trigger" type="button" id="faq-5-trigger" aria-controls="faq-5-answer" aria-expanded="true"><span class="home-faq-num" aria-hidden="true">05</span><span class="home-faq-question">What affects the final setup cost?</span><span class="home-faq-icon" aria-hidden="true"></span></button></h3>
+                  <div class="home-faq-collapse" id="faq-5-answer" role="region" aria-labelledby="faq-5-trigger">
+                    <div class="home-faq-body">
+                      <div class="faq-answer"><p>Activity, licence type, jurisdiction, ownership, visas, office, government fees, approvals, banking readiness and compliance scope. Indicative starting prices do not include every operating requirement. We provide a detailed quotation after understanding the business, so you can compare the full scope rather than a headline licence price.</p></div>
+                      <p class="home-faq-links"><a href="pricing">View cost and process <i class="las la-arrow-right" aria-hidden="true"></i></a></p>
+                    </div>
+                  </div>
                 </div>
-                <div class="faq-item home-faq-item">
-                  <h3 class="faq-q">Can you support visas, banking and compliance after formation?</h3>
-                  <div class="faq-answer"><p>Yes, as part of the setup and operating plan. Depending on the country and activity, support can include visa coordination, bank-account preparation as part of company formation, corporate compliance, accounting/bookkeeping coordination and renewals. Bank approval and government approvals remain subject to the relevant institution’s assessment.</p></div>
+                <div class="faq-item home-faq-item" id="faq-6" data-faq-item>
+                  <h3 class="faq-q"><button class="home-faq-trigger" type="button" id="faq-6-trigger" aria-controls="faq-6-answer" aria-expanded="true"><span class="home-faq-num" aria-hidden="true">06</span><span class="home-faq-question">Can you support visas, banking and compliance after formation?</span><span class="home-faq-icon" aria-hidden="true"></span></button></h3>
+                  <div class="home-faq-collapse" id="faq-6-answer" role="region" aria-labelledby="faq-6-trigger">
+                    <div class="home-faq-body">
+                      <div class="faq-answer"><p>Yes, as part of the setup and operating plan. Depending on the country and activity, support can include visa coordination, bank-account preparation as part of company formation, corporate compliance, accounting/bookkeeping coordination and renewals. Bank approval and government approvals remain subject to the relevant institution’s assessment.</p></div>
+                    </div>
+                  </div>
                 </div>
-                <div class="faq-item home-faq-item">
-                  <h3 class="faq-q">What information do you need for a consultation?</h3>
-                  <div class="faq-answer"><p>Your activity, target customers, preferred country, whether this is a new business or an existing company expanding, ownership, visa needs and timeline. With that, we can qualify the route, explain the main requirements and confirm the next steps.</p></div>
+                <div class="faq-item home-faq-item" id="faq-7" data-faq-item>
+                  <h3 class="faq-q"><button class="home-faq-trigger" type="button" id="faq-7-trigger" aria-controls="faq-7-answer" aria-expanded="true"><span class="home-faq-num" aria-hidden="true">07</span><span class="home-faq-question">What information do you need for a consultation?</span><span class="home-faq-icon" aria-hidden="true"></span></button></h3>
+                  <div class="home-faq-collapse" id="faq-7-answer" role="region" aria-labelledby="faq-7-trigger">
+                    <div class="home-faq-body">
+                      <div class="faq-answer"><p>Your activity, target customers, preferred country, whether this is a new business or an existing company expanding, ownership, visa needs and timeline. With that, we can qualify the route, explain the main requirements and confirm the next steps.</p></div>
+                    </div>
+                  </div>
                 </div>
                 <p class="home-faq-cta">
                   <a href="contact-us" class="theme-btn"><span></span>Book a consultation</a>
@@ -1517,7 +1665,7 @@
       </footer>
     </main>
 
-    <script defer src="assets/js/pages/home.js?v=0f777c249068"></script>
+    <script defer src="assets/js/pages/home.js?v=b9331c9b2f2d"></script>
     <!-- Shared site scripts -->
     <script defer src="assets/js/vendor/jquery-3.7.1.js?v=fc9a93dd241f"></script>
     
