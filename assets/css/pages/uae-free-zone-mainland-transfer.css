@@ -1,19 +1,4 @@
-.bd-content .bd-inline-link {
-  color: #7b571e;
-  font-weight: 600;
-  text-decoration: underline;
-  text-underline-offset: .18em;
-}
-
-.bd-content .bd-inline-link:hover {
-  color: var(--bd-green);
-}
-
-.bd-content :is(.bd-inline-link, .bd-contact-line a):focus-visible {
-  outline: 2px solid var(--bd-gold);
-  outline-offset: 3px;
-}
-
+/* .bd-inline-link styles live in blog-detail.css, shared by every article. */
 .bd-content .bd-icon-list {
   padding-inline-start: 0;
   list-style: none;

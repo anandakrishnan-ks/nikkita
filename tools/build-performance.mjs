@@ -23,7 +23,10 @@ const write = (relative, data) => {
 const walk = directory => fs.readdirSync(path.join(root, directory), {withFileTypes:true})
   .flatMap(entry => entry.isDirectory() ? walk(`${directory}/${entry.name}`) : [`${directory}/${entry.name}`]);
 const pages = Object.keys(config.pages);
-const privateCopies = new Set(['index-copy.html', 'index-old.html', 'index-diwali.html', 'index-xmas.html']);
+// Internal-only HTML (homepage backups/previews and email signatures), matching the
+// noindex FilesMatch rule in .htaccess; none of these is a public page with a bundle.
+const privateCopies = new Set(['index-copy.html', 'index-old.html', 'index-diwali.html', 'index-xmas.html',
+  'signature.html', 'signature-paste.html', 'signature-nikita.html', 'signature-nikita-paste.html']);
 const actualPages = [...fs.readdirSync(root).filter(name=>name.endsWith('.html')),
   ...fs.readdirSync(path.join(root, 'blog')).filter(name=>name.endsWith('.html')).map(name=>`blog/${name}`)]
   .filter(name=>!privateCopies.has(name));

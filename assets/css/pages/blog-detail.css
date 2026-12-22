@@ -41,6 +41,9 @@
 .bd-content p { margin: 0 0 20px; }
 .bd-content ul, .bd-content ol { margin: 0 0 24px; padding-left: 22px; }
 .bd-content li { margin-bottom: 9px; padding-left: 5px; }
+.bd-content .bd-inline-link { color: #7b571e; font-weight: 600; text-decoration: underline; text-underline-offset: .18em; }
+.bd-content .bd-inline-link:hover { color: var(--bd-green); }
+.bd-content :is(.bd-inline-link, .bd-contact-line a):focus-visible { outline: 2px solid var(--bd-gold); outline-offset: 3px; }
 .bd-callout { margin: 34px 0; padding: 25px 28px; border-left: 3px solid var(--bd-gold); background: var(--bd-cream); color: var(--bd-ink); font-family: Marcellus, Georgia, serif; font-size: 22px; line-height: 1.5; }
 .bd-source { margin-top: 42px; padding-top: 24px; border-top: 1px solid var(--bd-line); font-size: 12px; }
 .bd-source a { color: #8c6728; font-weight: 700; }
