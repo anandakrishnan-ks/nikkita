@@ -193,16 +193,16 @@
       "optimized_bytes": 25559
     },
     "assets/css/pages/blog-detail.css": {
-      "original_bytes": 12286,
-      "optimized_bytes": 10741
+      "original_bytes": 16314,
+      "optimized_bytes": 14227
     },
     "assets/css/pages/uae-free-zone-mainland-transfer.css": {
       "original_bytes": 1301,
       "optimized_bytes": 1009
     },
     "assets/css/pages/misa-licence-guide.css": {
-      "original_bytes": 3585,
-      "optimized_bytes": 3065
+      "original_bytes": 3407,
+      "optimized_bytes": 2866
     }
   },
   "bundles": {
@@ -524,7 +524,7 @@
         "assets/css/pages/blog-detail.css",
         "assets/css/banner-images.css"
       ],
-      "bytes": 47983
+      "bytes": 51469
     },
     "assets/css/optimized/page-blog-uae-free-zone-mainland-company-transfer-options.css": {
       "sources": [
@@ -533,7 +533,7 @@
         "assets/css/banner-images.css",
         "assets/css/pages/uae-free-zone-mainland-transfer.css"
       ],
-      "bytes": 48993
+      "bytes": 52479
     },
     "assets/css/optimized/page-blog-saudi-misa-licence-guide-2026.css": {
       "sources": [
@@ -542,7 +542,7 @@
         "assets/css/banner-images.css",
         "assets/css/pages/misa-licence-guide.css"
       ],
-      "bytes": 51049
+      "bytes": 54336
     }
   },
   "pages": {
@@ -1048,7 +1048,7 @@
     },
     "blog/bahrain-fintech-gcc-base.html": {
       "theme": "/assets/css/optimized/theme-standard.css?v=006640a63bfd",
-      "detail": "/assets/css/optimized/page-blog-bahrain-fintech-gcc-base.css?v=0bf7edfbde33",
+      "detail": "/assets/css/optimized/page-blog-bahrain-fintech-gcc-base.css?v=ffc0d4c7f45e",
       "font_preloads": [
         "/assets/fonts/montserrat-v31-c4f4a8cd0b.woff2",
         "/assets/fonts/marcellus-v14-d28139d152.woff2",
@@ -1058,7 +1058,7 @@
     },
     "blog/misa-license-operational-readiness.html": {
       "theme": "/assets/css/optimized/theme-standard.css?v=006640a63bfd",
-      "detail": "/assets/css/optimized/page-blog-bahrain-fintech-gcc-base.css?v=0bf7edfbde33",
+      "detail": "/assets/css/optimized/page-blog-bahrain-fintech-gcc-base.css?v=ffc0d4c7f45e",
       "font_preloads": [
         "/assets/fonts/montserrat-v31-c4f4a8cd0b.woff2",
         "/assets/fonts/marcellus-v14-d28139d152.woff2",
@@ -1068,7 +1068,7 @@
     },
     "blog/sama-licensing-fintech.html": {
       "theme": "/assets/css/optimized/theme-standard.css?v=006640a63bfd",
-      "detail": "/assets/css/optimized/page-blog-bahrain-fintech-gcc-base.css?v=0bf7edfbde33",
+      "detail": "/assets/css/optimized/page-blog-bahrain-fintech-gcc-base.css?v=ffc0d4c7f45e",
       "font_preloads": [
         "/assets/fonts/montserrat-v31-c4f4a8cd0b.woff2",
         "/assets/fonts/marcellus-v14-d28139d152.woff2",
@@ -1078,7 +1078,7 @@
     },
     "blog/saudi-ai-market-entry.html": {
       "theme": "/assets/css/optimized/theme-standard.css?v=006640a63bfd",
-      "detail": "/assets/css/optimized/page-blog-bahrain-fintech-gcc-base.css?v=0bf7edfbde33",
+      "detail": "/assets/css/optimized/page-blog-bahrain-fintech-gcc-base.css?v=ffc0d4c7f45e",
       "font_preloads": [
         "/assets/fonts/montserrat-v31-c4f4a8cd0b.woff2",
         "/assets/fonts/marcellus-v14-d28139d152.woff2",
@@ -1088,7 +1088,7 @@
     },
     "blog/saudi-entry-strategic-decisions.html": {
       "theme": "/assets/css/optimized/theme-standard.css?v=006640a63bfd",
-      "detail": "/assets/css/optimized/page-blog-bahrain-fintech-gcc-base.css?v=0bf7edfbde33",
+      "detail": "/assets/css/optimized/page-blog-bahrain-fintech-gcc-base.css?v=ffc0d4c7f45e",
       "font_preloads": [
         "/assets/fonts/montserrat-v31-c4f4a8cd0b.woff2",
         "/assets/fonts/marcellus-v14-d28139d152.woff2",
@@ -1098,7 +1098,7 @@
     },
     "blog/saudi-nitaqat-2026.html": {
       "theme": "/assets/css/optimized/theme-standard.css?v=006640a63bfd",
-      "detail": "/assets/css/optimized/page-blog-bahrain-fintech-gcc-base.css?v=0bf7edfbde33",
+      "detail": "/assets/css/optimized/page-blog-bahrain-fintech-gcc-base.css?v=ffc0d4c7f45e",
       "font_preloads": [
         "/assets/fonts/montserrat-v31-c4f4a8cd0b.woff2",
         "/assets/fonts/marcellus-v14-d28139d152.woff2",
@@ -1108,7 +1108,7 @@
     },
     "blog/saudi-trading-foreign-investor.html": {
       "theme": "/assets/css/optimized/theme-standard.css?v=006640a63bfd",
-      "detail": "/assets/css/optimized/page-blog-bahrain-fintech-gcc-base.css?v=0bf7edfbde33",
+      "detail": "/assets/css/optimized/page-blog-bahrain-fintech-gcc-base.css?v=ffc0d4c7f45e",
       "font_preloads": [
         "/assets/fonts/montserrat-v31-c4f4a8cd0b.woff2",
         "/assets/fonts/marcellus-v14-d28139d152.woff2",
@@ -1118,7 +1118,7 @@
     },
     "blog/saudi-transport-tga-license.html": {
       "theme": "/assets/css/optimized/theme-standard.css?v=006640a63bfd",
-      "detail": "/assets/css/optimized/page-blog-bahrain-fintech-gcc-base.css?v=0bf7edfbde33",
+      "detail": "/assets/css/optimized/page-blog-bahrain-fintech-gcc-base.css?v=ffc0d4c7f45e",
       "font_preloads": [
         "/assets/fonts/montserrat-v31-c4f4a8cd0b.woff2",
         "/assets/fonts/marcellus-v14-d28139d152.woff2",
@@ -1128,7 +1128,7 @@
     },
     "blog/uae-golden-residency-2026.html": {
       "theme": "/assets/css/optimized/theme-standard.css?v=006640a63bfd",
-      "detail": "/assets/css/optimized/page-blog-bahrain-fintech-gcc-base.css?v=0bf7edfbde33",
+      "detail": "/assets/css/optimized/page-blog-bahrain-fintech-gcc-base.css?v=ffc0d4c7f45e",
       "font_preloads": [
         "/assets/fonts/montserrat-v31-c4f4a8cd0b.woff2",
         "/assets/fonts/marcellus-v14-d28139d152.woff2",
@@ -1138,7 +1138,7 @@
     },
     "blog/uae-free-zone-mainland-company-transfer-options.html": {
       "theme": "/assets/css/optimized/theme-standard.css?v=006640a63bfd",
-      "detail": "/assets/css/optimized/page-blog-uae-free-zone-mainland-company-transfer-options.css?v=662ed1387544",
+      "detail": "/assets/css/optimized/page-blog-uae-free-zone-mainland-company-transfer-options.css?v=a94b2a9373f3",
       "font_preloads": [
         "/assets/fonts/montserrat-v31-c4f4a8cd0b.woff2",
         "/assets/fonts/marcellus-v14-d28139d152.woff2",
@@ -1148,7 +1148,7 @@
     },
     "blog/uae-product-registration.html": {
       "theme": "/assets/css/optimized/theme-standard.css?v=006640a63bfd",
-      "detail": "/assets/css/optimized/page-blog-uae-free-zone-mainland-company-transfer-options.css?v=662ed1387544",
+      "detail": "/assets/css/optimized/page-blog-uae-free-zone-mainland-company-transfer-options.css?v=a94b2a9373f3",
       "font_preloads": [
         "/assets/fonts/montserrat-v31-c4f4a8cd0b.woff2",
         "/assets/fonts/marcellus-v14-d28139d152.woff2",
@@ -1158,7 +1158,7 @@
     },
     "blog/uae-financial-free-zones-law-2026.html": {
       "theme": "/assets/css/optimized/theme-standard.css?v=006640a63bfd",
-      "detail": "/assets/css/optimized/page-blog-uae-free-zone-mainland-company-transfer-options.css?v=662ed1387544",
+      "detail": "/assets/css/optimized/page-blog-uae-free-zone-mainland-company-transfer-options.css?v=a94b2a9373f3",
       "font_preloads": [
         "/assets/fonts/montserrat-v31-c4f4a8cd0b.woff2",
         "/assets/fonts/marcellus-v14-d28139d152.woff2",
@@ -1168,7 +1168,7 @@
     },
     "blog/uae-corporate-bank-account-without-residence-visa.html": {
       "theme": "/assets/css/optimized/theme-standard.css?v=006640a63bfd",
-      "detail": "/assets/css/optimized/page-blog-uae-free-zone-mainland-company-transfer-options.css?v=662ed1387544",
+      "detail": "/assets/css/optimized/page-blog-uae-free-zone-mainland-company-transfer-options.css?v=a94b2a9373f3",
       "font_preloads": [
         "/assets/fonts/montserrat-v31-c4f4a8cd0b.woff2",
         "/assets/fonts/marcellus-v14-d28139d152.woff2",
@@ -1178,7 +1178,7 @@
     },
     "blog/uae-trade-name-rules-company-name-approval.html": {
       "theme": "/assets/css/optimized/theme-standard.css?v=006640a63bfd",
-      "detail": "/assets/css/optimized/page-blog-uae-free-zone-mainland-company-transfer-options.css?v=662ed1387544",
+      "detail": "/assets/css/optimized/page-blog-uae-free-zone-mainland-company-transfer-options.css?v=a94b2a9373f3",
       "font_preloads": [
         "/assets/fonts/montserrat-v31-c4f4a8cd0b.woff2",
         "/assets/fonts/marcellus-v14-d28139d152.woff2",
@@ -1188,7 +1188,7 @@
     },
     "blog/saudi-misa-licence-guide-2026.html": {
       "theme": "/assets/css/optimized/theme-standard.css?v=006640a63bfd",
-      "detail": "/assets/css/optimized/page-blog-saudi-misa-licence-guide-2026.css?v=47616ef44fda",
+      "detail": "/assets/css/optimized/page-blog-saudi-misa-licence-guide-2026.css?v=55033d5f3e88",
       "font_preloads": [
         "/assets/fonts/montserrat-v31-c4f4a8cd0b.woff2",
         "/assets/fonts/marcellus-v14-d28139d152.woff2",

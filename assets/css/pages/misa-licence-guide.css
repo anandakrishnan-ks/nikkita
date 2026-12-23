@@ -5,9 +5,7 @@
 .bd-misa-guide .misa-section { margin-top: 46px; }
 .bd-misa-guide .misa-section > h2 { margin-top: 0; }
 .bd-misa-guide .misa-terminology { color: #68786f; font-size: 13px; }
-.bd-misa-guide .bd-content ul > li { display: list-item; list-style: disc outside; }
-.bd-misa-guide .bd-content ol > li { display: list-item; list-style: decimal outside; }
-.bd-misa-guide .bd-content li::marker { color: var(--bd-gold); }
+/* Lists use the shared badge styles in blog-detail.css. */
 .bd-misa-guide .bd-content a { color: #8c6728; text-decoration: underline; text-underline-offset: 4px; }
 .bd-misa-guide .bd-content a:hover { color: var(--bd-ink); }
 .bd-misa-guide a:focus-visible { outline: 2px solid var(--bd-gold); outline-offset: 4px; }

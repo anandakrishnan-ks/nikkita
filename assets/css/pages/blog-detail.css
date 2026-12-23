@@ -41,6 +41,23 @@
 .bd-content p { margin: 0 0 20px; }
 .bd-content ul, .bd-content ol { margin: 0 0 24px; padding-left: 22px; }
 .bd-content li { margin-bottom: 9px; padding-left: 5px; }
+/* Article lists: gold check badges for points, numbered badges for steps. Lists with their own
+   design (feature, icon, question and source lists) are left out. */
+.bd-content ul:not(.bd-feature-list, .bd-icon-list, .bd-source), .bd-content ol:not(.bd-question-list, .bd-source) { display: grid; gap: 10px; margin: 6px 0 30px; padding: 0; list-style: none; }
+.bd-content ol:not(.bd-question-list, .bd-source) { counter-reset: bd-step; }
+.bd-content ul:not(.bd-feature-list, .bd-icon-list, .bd-source) > li, .bd-content ol:not(.bd-question-list, .bd-source) > li { position: relative; margin: 0; padding: 0 0 11px 40px; border-bottom: 1px solid #ece5d4; line-height: 1.75; }
+.bd-content ul:not(.bd-feature-list, .bd-icon-list, .bd-source) > li:last-child, .bd-content ol:not(.bd-question-list, .bd-source) > li:last-child { padding-bottom: 0; border-bottom: 0; }
+.bd-content ul:not(.bd-feature-list, .bd-icon-list, .bd-source) > li::before { content: ""; position: absolute; top: 1px; left: 0; width: 24px; height: 24px; border-radius: 50%; background: var(--bd-green); box-shadow: 0 0 0 4px #c9a0501f; transition: background .3s ease, box-shadow .3s ease, transform .3s ease; }
+.bd-content ul:not(.bd-feature-list, .bd-icon-list, .bd-source) > li::after { content: ""; position: absolute; top: 6px; left: 9px; width: 6px; height: 11px; border: solid #e2c88f; border-width: 0 2px 2px 0; transform: rotate(45deg); transition: border-color .3s ease; }
+.bd-content ol:not(.bd-question-list, .bd-source) > li { counter-increment: bd-step; }
+.bd-content ol:not(.bd-question-list, .bd-source) > li::before { content: counter(bd-step); position: absolute; top: 0; left: 0; display: grid; width: 27px; height: 27px; place-items: center; border: 1px solid var(--bd-gold); border-radius: 50%; background: #fffdf8; color: #8c6728; font-family: Marcellus, Georgia, serif; font-size: 14px; line-height: 1; transition: background .3s ease, color .3s ease, border-color .3s ease; }
+.bd-content ul:not(.bd-feature-list, .bd-icon-list, .bd-source) > li:hover::before { background: var(--bd-gold); box-shadow: 0 0 0 4px #c9a05033; transform: scale(1.06); }
+.bd-content ul:not(.bd-feature-list, .bd-icon-list, .bd-source) > li:hover::after { border-color: #fff; }
+.bd-content ol:not(.bd-question-list, .bd-source) > li:hover::before { background: var(--bd-green); border-color: var(--bd-green); color: #e2c88f; }
+.bd-content li .bd-content ul:not(.bd-feature-list, .bd-icon-list, .bd-source), .bd-content li .bd-content ol:not(.bd-question-list, .bd-source) { gap: 6px; margin: 10px 0 2px; }
+.bd-content li .bd-content ul:not(.bd-feature-list, .bd-icon-list, .bd-source) > li, .bd-content li .bd-content ol:not(.bd-question-list, .bd-source) > li { padding: 0 0 0 22px; border: 0; }
+.bd-content li .bd-content ul:not(.bd-feature-list, .bd-icon-list, .bd-source) > li::before { top: .86em; width: 10px; height: 2px; border-radius: 0; background: var(--bd-gold); box-shadow: none; transform: none; }
+.bd-content li .bd-content ul:not(.bd-feature-list, .bd-icon-list, .bd-source) > li::after { content: none; }
 .bd-content .bd-inline-link { color: #7b571e; font-weight: 600; text-decoration: underline; text-underline-offset: .18em; }
 .bd-content .bd-inline-link:hover { color: var(--bd-green); }
 .bd-content :is(.bd-inline-link, .bd-contact-line a):focus-visible { outline: 2px solid var(--bd-gold); outline-offset: 3px; }
@@ -57,9 +74,11 @@
 
 .bd-feature-list { display: grid; gap: 11px; margin: 2px 0 30px !important; padding: 0 !important; list-style: none; }
 .bd-feature-list li { position: relative; margin: 0; padding: 16px 18px 16px 48px; border: 1px solid var(--bd-line); background: #fbfcfa; line-height: 1.75; }
-.bd-feature-list li::before { content: ""; position: absolute; top: 23px; left: 20px; width: 10px; height: 10px; border: 2px solid var(--bd-gold); border-radius: 50%; }
+.bd-feature-list li::before { content: ""; position: absolute; top: 18px; left: 15px; width: 22px; height: 22px; border-radius: 50%; background: var(--bd-green); box-shadow: 0 0 0 4px #c9a0501a; }
+.bd-feature-list li::after { content: ""; position: absolute; top: 23px; left: 23px; width: 6px; height: 10px; border: solid #e2c88f; border-width: 0 2px 2px 0; transform: rotate(45deg); }
 .bd-feature-list--caution li { border-left: 3px solid var(--bd-gold); padding-left: 46px; background: var(--bd-cream); }
-.bd-feature-list--caution li::before { width: 12px; height: 2px; border: 0; border-radius: 0; background: var(--bd-gold); }
+.bd-feature-list--caution li::before { background: var(--bd-gold); box-shadow: 0 0 0 4px #c9a05026; }
+.bd-feature-list--caution li::after { content: "!"; top: 18px; left: 15px; width: 22px; height: 22px; border: 0; transform: none; color: #fff; font-size: 13px; font-weight: 800; line-height: 22px; text-align: center; }
 .bd-feature-list--benefits { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 .bd-feature-list--benefits li { min-height: 100%; background: #f7f9f6; }
 .bd-feature-list--authorities li { border-left: 3px solid #d9c18d; }
@@ -136,7 +155,9 @@
   .bd-article-header h1 { font-size: 32px; }
   .bd-feature-list--benefits { grid-template-columns: 1fr; }
   .bd-feature-list li { padding: 15px 15px 15px 43px; }
-  .bd-feature-list li::before { left: 17px; }
+  .bd-feature-list li::before { top: 17px; left: 12px; }
+  .bd-feature-list li::after { top: 22px; left: 20px; }
+  .bd-feature-list--caution li::after { top: 17px; left: 12px; }
   .bd-route-stack p, .bd-note { padding: 19px 18px; }
   .bd-evidence-list p { padding: 17px 17px 17px 45px; }
   .bd-evidence-list p::before { left: 18px; }
@@ -145,4 +166,8 @@
   .bd-faq-item summary { min-height: 68px; padding-right: 48px; font-size: 14px; }
   .bd-faq-item summary::after { width: 32px; height: 32px; }
   .bd-faq-answer { padding-right: 0; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .bd-content ul:not(.bd-feature-list, .bd-icon-list, .bd-source) > li::before, .bd-content ul:not(.bd-feature-list, .bd-icon-list, .bd-source) > li::after, .bd-content ol:not(.bd-question-list, .bd-source) > li::before { transition: none; }
+  .bd-content ul:not(.bd-feature-list, .bd-icon-list, .bd-source) > li:hover::before { transform: none; }
 }
