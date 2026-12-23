@@ -265,7 +265,9 @@ def schema_for(url: str, title: str, description: str, scan: Scan, previous: lis
         article["url"] = url
         article["mainEntityOfPage"] = {"@id": page["@id"]}
         article["isPartOf"] = {"@id": website["@id"]}
-        article["author"] = article["publisher"] = {"@id": org["@id"]}
+        article["publisher"] = {"@id": org["@id"]}
+        # A page can name the founder (the Organization's founder Person node) as its author.
+        article["author"] = {"@id": BASE + "/about-us#founder"} if settings.get("author") == "founder" else {"@id": org["@id"]}
         # Search titles may be shorter; the article headline remains the visible H1.
         headline = next(scan.root.find(lambda e: e.tag == "h1"), None)
         if headline:

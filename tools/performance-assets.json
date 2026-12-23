@@ -1176,6 +1176,16 @@
         "/assets/fonts/la-brands-400-site-90e0eb579ded.woff2"
       ]
     },
+    "blog/uae-trade-name-rules-company-name-approval.html": {
+      "theme": "/assets/css/optimized/theme-standard.css?v=006640a63bfd",
+      "detail": "/assets/css/optimized/page-blog-uae-free-zone-mainland-company-transfer-options.css?v=662ed1387544",
+      "font_preloads": [
+        "/assets/fonts/montserrat-v31-c4f4a8cd0b.woff2",
+        "/assets/fonts/marcellus-v14-d28139d152.woff2",
+        "/assets/fonts/la-solid-900-site-6a1aa8681b82.woff2",
+        "/assets/fonts/la-brands-400-site-90e0eb579ded.woff2"
+      ]
+    },
     "blog/saudi-misa-licence-guide-2026.html": {
       "theme": "/assets/css/optimized/theme-standard.css?v=006640a63bfd",
       "detail": "/assets/css/optimized/page-blog-saudi-misa-licence-guide-2026.css?v=47616ef44fda",
