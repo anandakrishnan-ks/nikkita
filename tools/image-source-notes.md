@@ -437,3 +437,15 @@ Scene: A contemporary Dubai advisory office with a waterfront commercial skyline
 Style and framing: Premium editorial photography, horizontal 3:2 composition, the paperwork and skyline both identifiable within the central crop for use on desktop and mobile. Natural warm morning light, muted ivory, olive and brass accents, softly defined architectural detail. Restrained, realistic and professional.
 Constraints: No people, captions, legible text, typographic overlays, fabricated government seals, logos, watermarks or decorative symbols.
 ```
+
+## UAE trade name article images — 23 December 2026
+
+- `assets/images/blogs/uae-trade-name-rules-company-name-approval/thumbnail-{640,960}.webp` and
+  `thumbnail-share.jpg`: the approved branded artwork supplied by the user (1672 × 941), trimmed
+  to exact 16:9. Used for blog listings, the homepage card and social sharing.
+- `editorial-{640,960,1260}.webp`: article cover, generated on 23 December 2026 with the local
+  image tool (free engine, 1680 × 944) and cropped to 1260 × 709 to remove a laptop edge.
+  Master: https://k7lyzc1w0qqfjiwb.public.blob.vercel-storage.com/ai-generated/nikki-advisory/blogs/uae-trade-name-editorial-cover-unattended-desk-20261223-a15c09e102.webp
+  Prompt: still-life editorial photograph of an unattended executive desk in a Dubai advisory office
+  at golden hour; blank brushed-brass name plate on a walnut base, closed forest-green leather
+  folder, brass pen and small hourglass; blurred Dubai skyline; no people, text, logos or laptop.
