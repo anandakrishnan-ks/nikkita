@@ -449,3 +449,7 @@ Constraints: No people, captions, legible text, typographic overlays, fabricated
   Prompt: still-life editorial photograph of an unattended executive desk in a Dubai advisory office
   at golden hour; blank brushed-brass name plate on a walnut base, closed forest-green leather
   folder, brass pen and small hourglass; blurred Dubai skyline; no people, text, logos or laptop.
+- 24 December 2026: thumbnail replaced with the user's new branded artwork ("Why Company Trade
+  Names Get Rejected in the UAE", 1672 × 941, trimmed to 16:9) as `thumbnail-rejected-{640,960}.webp`
+  and `thumbnail-rejected-share.jpg`. New file names so 30-day image caching cannot keep serving
+  the old thumbnail. The editorial cover is unchanged.
