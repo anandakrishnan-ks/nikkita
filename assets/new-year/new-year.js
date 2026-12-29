@@ -26,8 +26,8 @@
     function startShow(canvas) {
       var context = canvas.getContext && canvas.getContext('2d');
       if (!context) return function () {};
-      var GOLDS = ['#ffdf8e', '#f0bf55', '#e0a93f', '#ffe9b0'];
-      var ACCENTS = ['#7fd1ab', '#f2b8a0', '#fff8e6'];
+      var GOLDS = ['#c08a22', '#d6a13a', '#a87416', '#e2b655'];
+      var ACCENTS = ['#1f6a52', '#d6a13a', '#efcf86'];
       var width, height, small, frame = 0, last = performance.now(), nextRocket = 0, turned = false;
       var rockets = [], sparks = [], foil = [], stars = [];
 
@@ -43,13 +43,13 @@
         for (var i = 0; i < (small ? 40 : 90); i++) stars.push({ x: random(0, width), y: random(0, height * .7), r: random(.4, 1.3), p: random(0, 6) });
       }
       function burst(x, y, size) {
-        var color = Math.random() < .82 ? pick(GOLDS) : pick(ACCENTS);
+        var color = Math.random() < .9 ? pick(GOLDS) : pick(ACCENTS);
         var count = small ? 46 : 84;
         var ring = Math.random() < .3;
         for (var i = 0; i < count; i++) {
           var angle = Math.PI * 2 * i / count + random(-.05, .05);
           var speed = size * 1.75 * (ring ? random(.92, 1) : Math.sqrt(random(.05, 1)));
-          sparks.push({ x: x, y: y, vx: Math.cos(angle) * speed, vy: Math.sin(angle) * speed, age: 0, life: random(1.1, 1.9), color: Math.random() < .12 ? '#fff8e6' : color, w: random(1.2, 2.5) });
+          sparks.push({ x: x, y: y, vx: Math.cos(angle) * speed, vy: Math.sin(angle) * speed, age: 0, life: random(1.1, 1.9), color: Math.random() < .15 ? '#edc873' : color, w: random(1.2, 2.5) });
         }
       }
       function launch(x) {
@@ -65,7 +65,7 @@
         context.clearRect(0, 0, width, height);
         stars.forEach(function (s) {
           context.globalAlpha = .3 + .3 * Math.sin(now / 700 + s.p);
-          context.fillStyle = '#fff8e6';
+          context.fillStyle = '#c79a45';
           context.fillRect(s.x, s.y, s.r, s.r);
         });
         if (!turned && elapsed() >= YEAR_TURN_MS) {
@@ -79,7 +79,6 @@
           launch(Math.random() < .5 ? random(.07, .32) : random(.68, .93));
           nextRocket = small ? random(.32, .5) : random(.2, .36);
         }
-        context.globalCompositeOperation = 'lighter';
         context.lineCap = 'round';
         rockets = rockets.filter(function (r) {
           r.age += dt;
@@ -88,7 +87,7 @@
           r.y = r.fromY + (r.toY - r.fromY) * ease;
           var x = r.x + r.drift * t;
           context.globalAlpha = .75;
-          context.strokeStyle = '#ffe9b0';
+          context.strokeStyle = '#c08a22';
           context.lineWidth = 1.6;
           context.beginPath();
           context.moveTo(x, r.y);
@@ -116,7 +115,6 @@
           context.stroke();
           return true;
         });
-        context.globalCompositeOperation = 'source-over';
         foil = foil.filter(function (f) {
           f.y += f.vy * dt;
           f.p += dt * f.spin;
