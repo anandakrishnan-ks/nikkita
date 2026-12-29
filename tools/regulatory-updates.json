@@ -1,5 +1,128 @@
 [
   {
+    "id": "uae-labour-law-fictitious-establishments-2026",
+    "cardSummary": "A new Federal Decree-Law sets fines of AED 200,000 to AED 1 million for fictitious establishments and adds worker protections.",
+    "country": "uae",
+    "category": "Employment",
+    "title": "UAE amends Labour Law to penalise fictitious establishments",
+    "authority": "UAE Government",
+    "publishedDate": "2026-12-17",
+    "publicationLabel": "Announced",
+    "summary": "The Decree-Law defines fictitious establishments as licensed entities that do not engage in any actual business activity. The fine applies to anyone who establishes, manages or uses one to bypass labour law, and to the establishment itself. After a final judgment, the Ministry of Human Resources and Emiratisation notifies the licensing authority. The Decree-Law also empowers the Cabinet to regulate additional maternity leave beyond 60 days, sets a route for foreign workers with an unauthorised absence to return to their employer or move to a new one, and protects the wages and rights of workers whose absence was caused by forced labour or exploitation.",
+    "businessImpact": "Keep evidence of genuine business activity for every licensed entity, and check that employment contracts and work permits match actual operations.",
+    "linkedinPostUrl": "https://www.linkedin.com/feed/update/urn:li:activity:7539727455578742784/",
+    "references": [
+      {
+        "label": "Emirates News Agency (WAM) announcement",
+        "url": "https://www.wam.ae/en/article/c3spu3k-uae-government-issues-federal-decree-law-amending"
+      }
+    ],
+    "tags": [
+      "Labour Law",
+      "MoHRE",
+      "fictitious establishments",
+      "maternity leave",
+      "compliance"
+    ]
+  },
+  {
+    "id": "uae-vat-cash-payment-limits-256-2026",
+    "cardSummary": "Input VAT recovery is restricted on cash-paid supplies above AED 100,000 each, or AED 1 million over any 12 consecutive months.",
+    "country": "uae",
+    "category": "VAT",
+    "title": "UAE sets cash payment limits for input VAT recovery",
+    "authority": "Ministry of Finance",
+    "publishedDate": "2026-12-09",
+    "publicationLabel": "Announced",
+    "effectiveDate": "2027-01-01",
+    "summary": "Ministerial Decision No. 256 of 2026 applies to supplies with a date of supply on or after 1 January 2027. Cash includes banknotes, coins and any method that does not allow the transfer to be verified through a licensed financial institution. Splitting supplies, invoices or payments to avoid the limits is prohibited, and businesses must give the Federal Tax Authority evidence of the payment method on request. The decision does not prohibit cash in commercial transactions.",
+    "businessImpact": "Move larger supplier payments to verifiable banking channels, track cash-paid supplies over rolling 12-month periods, and file proof of payment with each tax invoice.",
+    "linkedinPostUrl": "https://www.linkedin.com/feed/update/urn:li:activity:7537126717992202240/",
+    "references": [
+      {
+        "label": "Ministry of Finance announcement",
+        "url": "https://mof.gov.ae/en/news/ministry-of-finance-issues-decision-setting-out-financial-threshold-and-controls-governing-input-tax-recovery-for-cash-payments/"
+      }
+    ],
+    "tags": [
+      "VAT",
+      "input tax",
+      "cash payments",
+      "FTA",
+      "Ministerial Decision 256"
+    ]
+  },
+  {
+    "id": "uae-financial-free-zones-law-6-2026",
+    "cardSummary": "Federal Decree-Law No. 6 of 2026 sets new rules for ADGM and DIFC companies operating on the mainland.",
+    "country": "uae",
+    "category": "Financial free zones",
+    "title": "UAE issues new Financial Free Zones Law for ADGM and DIFC",
+    "authority": "UAE Government",
+    "publishedDate": "2026-11-29",
+    "publicationLabel": "Announced",
+    "effectiveDate": "2027-01-01",
+    "summary": "The law allows companies licensed in financial free zones to conduct activities on the mainland without a physical presence there, subject to the conditions of the competent authorities. It also allows fintech institutions in these zones to settle customer transactions in UAE dirhams through a designated account at a bank licensed by the Central Bank of the UAE. It replaces the 2004 financial free zones law.",
+    "businessImpact": "Confirm the approvals and conditions that apply to your activity with the relevant regulator before offering services on the mainland.",
+    "linkedinPostUrl": "https://www.linkedin.com/feed/update/urn:li:activity:7535645138103136256/",
+    "references": [
+      {
+        "label": "Emirates News Agency (WAM) announcement",
+        "url": "https://www.wam.ae/en/article/17jssx9-uae-government-issues-federal-decree-law-regarding"
+      },
+      {
+        "label": "Official text on UAE Legislation",
+        "url": "https://uaelegislation.gov.ae/en/legislations/4669/download"
+      }
+    ],
+    "relatedArticle": {
+      "url": "/blog/uae-financial-free-zones-law-2026",
+      "label": "Read our UAE Financial Free Zones Law blog"
+    },
+    "tags": [
+      "ADGM",
+      "DIFC",
+      "financial free zones",
+      "fintech",
+      "CBUAE"
+    ]
+  },
+  {
+    "id": "bahrain-work-permit-fees-79-2025",
+    "cardSummary": "Work permit, health care and monthly fees for foreign workers rise in yearly steps from 2026 to 2029.",
+    "country": "bahrain",
+    "category": "Employment",
+    "title": "Bahrain raises foreign worker fees in four yearly steps",
+    "authority": "Crown Prince and Prime Minister of Bahrain",
+    "publishedDate": "2025-12-29",
+    "publicationLabel": "Announced",
+    "effectiveDate": "2026-01-01",
+    "summary": "Edict No. 79 of 2025 sets the yearly work permit fee at BHD 105 in 2026, BHD 111 in 2027, BHD 118 in 2028 and BHD 125 in 2029. With the health care fee added, a 12-month permit costs BHD 195 in 2026, BHD 219 in 2027, BHD 244 in 2028 and BHD 269 in 2029. The monthly fee for each of the first five foreign workers is BHD 7.5 in 2026, BHD 10 in 2027, BHD 20 in 2028 and BHD 30 in 2029. From the sixth worker it is BHD 12.5, BHD 15, BHD 20 and BHD 30 in the same years. Domestic workers are excluded.",
+    "businessImpact": "Budget for each yearly step when planning permit renewals and new hires. The 2027 rates start on 1 January 2027.",
+    "linkedinPostUrl": "https://www.linkedin.com/feed/update/urn:li:activity:7533516621022228481/",
+    "references": [
+      {
+        "label": "Official text of Edict No. 79 of 2025",
+        "url": "https://www.pmo.gov.bh/en/article/hrh-the-crown-prince-and-prime-minister-issues-edict-79-of-2025"
+      },
+      {
+        "label": "LMRA commercial services fees",
+        "url": "https://lmra.gov.bh/en/page/show/470"
+      },
+      {
+        "label": "EY summary of the 2026 to 2029 fees",
+        "url": "https://globaltaxnews.ey.com/news/2026-0212-bahrain-hikes-visa-issuance-fees-health-care-fees-and-monthly-contributions-for-work-permits-effective-1-january-2026"
+      }
+    ],
+    "tags": [
+      "Bahrain",
+      "LMRA",
+      "work permit",
+      "expatriate employees",
+      "workforce costs"
+    ]
+  },
+  {
     "id": "saudi-balady-municipal-licensing",
     "cardInfographic": {
       "file": "balady-licensing.jpeg",
@@ -22,7 +145,13 @@
         "url": "https://momah.gov.sa/en/node/15490"
       }
     ],
-    "tags": ["KSA", "Balady", "municipal licence", "compliance", "enforcement"]
+    "tags": [
+      "KSA",
+      "Balady",
+      "municipal licence",
+      "compliance",
+      "enforcement"
+    ]
   },
   {
     "id": "saudi-financial-professions-saudization-107404",
@@ -53,7 +182,14 @@
         "url": "https://spa.gov.sa/en/w2733562"
       }
     ],
-    "tags": ["KSA", "Saudization", "financial professions", "HRSD", "localization", "hiring"]
+    "tags": [
+      "KSA",
+      "Saudization",
+      "financial professions",
+      "HRSD",
+      "localization",
+      "hiring"
+    ]
   },
   {
     "id": "saudi-consumer-protection-law",
@@ -83,7 +219,13 @@
         "url": "https://mc.gov.sa/en/cps/Pages/cabinet-approval.aspx"
       }
     ],
-    "tags": ["KSA", "consumer rights", "advertising", "warranties", "e-commerce"]
+    "tags": [
+      "KSA",
+      "consumer rights",
+      "advertising",
+      "warranties",
+      "e-commerce"
+    ]
   },
   {
     "id": "saudi-technical-engineering-saudization-97528",
@@ -114,7 +256,15 @@
         "url": "https://www.hrsd.gov.sa/knowledge-centre/decisions-and-regulations/regulation-and-procedures/%D8%A7%D9%84%D8%AF%D9%84%D9%8A%D9%84-%D8%A7%D9%84%D8%A5%D8%AC%D8%B1%D8%A7%D8%A6%D9%8A-%D9%84%D9%82%D8%B1%D8%A7%D8%B1-%D8%AA%D9%88%D8%B7%D9%8A%D9%86-%D8%A7%D9%84%D9%85%D9%87%D9%86-%D8%A7%D9%84%D9%81%D9%86%D9%8A%D8%A9-%D8%A7%D9%84%D9%87%D9%86%D8%AF%D8%B3%D9%8A%D8%A9"
       }
     ],
-    "tags": ["KSA", "localization", "localisation", "Saudisation", "HRSD", "hiring", "technicians"]
+    "tags": [
+      "KSA",
+      "localization",
+      "localisation",
+      "Saudisation",
+      "HRSD",
+      "hiring",
+      "technicians"
+    ]
   },
   {
     "id": "uae-einvoicing-tax-groups-197-2026",
@@ -136,7 +286,13 @@
         "url": "https://mof.gov.ae/en/news/ministry-of-finance-amends-electronic-invoicing-regulations-to-ease-the-burden-on-businesses/"
       }
     ],
-    "tags": ["electronic invoicing", "eInvoicing", "intragroup supplies", "exclusion", "retention"]
+    "tags": [
+      "electronic invoicing",
+      "eInvoicing",
+      "intragroup supplies",
+      "exclusion",
+      "retention"
+    ]
   },
   {
     "id": "uae-vat-supplier-checks-13-2026",
@@ -161,7 +317,14 @@
         "url": "https://mof.gov.ae/en/news/ministry-of-finance-to-implement-vat-law-amendments-starting-january-2026/"
       }
     ],
-    "tags": ["VAT", "input tax", "supplier verification", "due diligence", "Article 54 bis", "FTA"]
+    "tags": [
+      "VAT",
+      "input tax",
+      "supplier verification",
+      "due diligence",
+      "Article 54 bis",
+      "FTA"
+    ]
   },
   {
     "id": "saudi-wage-enforcement-indefinite-contracts",
@@ -192,6 +355,14 @@
         "url": "https://www.hrsd.gov.sa/en/knowledge-centre/decisions-and-regulations/regulation-and-procedures/%D8%A7%D9%84%D8%AF%D9%84%D9%8A%D9%84-%D8%A7%D9%84%D8%A5%D8%B1%D8%B4%D8%A7%D8%AF%D9%8A-%D9%84%D9%85%D8%A8%D8%A7%D8%AF%D8%B1%D8%A9-%D8%B9%D9%82%D8%AF-%D8%A7%D9%84%D8%B9%D9%85%D9%84-%D8%A7%D9%84%D9%85%D9%88%D8%AB%D9%82-%D8%B3%D9%86%D8%AF%D9%8B%D8%A7"
       }
     ],
-    "tags": ["KSA", "Qiwa", "Najiz", "Mudad", "wage protection", "unpaid salary", "WPS"]
+    "tags": [
+      "KSA",
+      "Qiwa",
+      "Najiz",
+      "Mudad",
+      "wage protection",
+      "unpaid salary",
+      "WPS"
+    ]
   }
 ]

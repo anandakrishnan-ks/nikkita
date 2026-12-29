@@ -155,7 +155,7 @@ def render_country(country, updates):
     else:
         contents = f'            <p class="regulatory-empty">No regulatory updates for {label} yet.</p>'
     return f'''          <section class="regulatory-country" data-regulatory-country="{country}" aria-labelledby="{heading_id}">
-            <h3 class="regulatory-country-heading" id="{heading_id}"><img src="/assets/icons/flags/{flag}.png" width="24" height="16" alt="" /> {label}</h3>
+            <h3 class="regulatory-country-heading" id="{heading_id}"><img src="/assets/icons/flags/{flag}.png" width="24" height="16" alt=""  loading="lazy" decoding="async" /> {label}</h3>
 {contents}
           </section>'''
 
