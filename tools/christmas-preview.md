@@ -1,5 +1,10 @@
 # Christmas homepage
 
+> Retired 29 December 2026: `index.html` now carries the New Year intro and
+> `/index-xmas` returns 404. Do not restore by copying `index-old.html` or
+> `index-xmas.html` over `index.html`; both predate the current homepage content.
+> Move only the marked Christmas blocks across.
+
 Open `/` using the local server to view the Christmas homepage. It adds the
 Christmas effects from `index-xmas.html` to the current homepage, including
 its GCC regulatory updates. `index-old.html` saves the prior homepage exactly.
@@ -73,4 +78,3 @@ recovery, reduced motion, controls, menus, forms and dialogs. Pass
 `--original-sha256` with the pre-change homepage hash to verify the backup and
 the addition of Christmas markup.
 
-To restore the saved homepage, copy `index-old.html` over `index.html`.

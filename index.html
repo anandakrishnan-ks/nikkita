@@ -59,28 +59,25 @@
     <!-- End search and social metadata -->
     <link rel="stylesheet" href="/assets/css/enquiry-forms.css?v=594709480f57" />
     <link rel="stylesheet" href="/assets/css/visitor-components.css?v=5dcf67ecf50a" />
-    <!-- Christmas preview assets: isolated from the standard homepage. -->
-    <link rel="preload" as="font" type="font/woff2" href="/assets/christmas/great-vibes-christmas.woff2" crossorigin="anonymous" />
+    <!-- New Year intro assets. -->
     <link rel="preload" as="image" href="/assets/images/brand/logo-alt-600.webp" />
-    <link rel="preload" as="image" href="/assets/christmas/santa.webp" media="(prefers-reduced-motion: no-preference)" />
-    <link rel="preload" as="image" href="/assets/christmas/santa-arm.webp" media="(prefers-reduced-motion: no-preference)" />
-    <link rel="stylesheet" href="/assets/christmas/christmas-effects.css?v=fbc5960a5deb" />
+    <link rel="stylesheet" href="/assets/new-year/new-year.css?v=df4eaa105847" />
     <script>
       (function () {
         if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
-        document.documentElement.classList.add('nk-xmas-intro');
-        window.nikkiChristmasIntro = {
+        document.documentElement.classList.add('nk-ny-intro');
+        window.nikkiNewYearIntro = {
           startedAt: performance.now(),
           // The homepage stays available even if the seasonal script fails to load.
           failSafe: window.setTimeout(function () {
-            document.documentElement.classList.remove('nk-xmas-intro');
-            window.dispatchEvent(new Event('nikki:xmas-timeout'));
+            document.documentElement.classList.remove('nk-ny-intro');
+            window.dispatchEvent(new Event('nikki:new-year-timeout'));
           }, 6000)
         };
       }());
     </script>
-    <script async src="/assets/christmas/christmas-effects.js?v=7428beb09b49"></script>
-    <!-- End Christmas preview assets. -->
+    <script async src="/assets/new-year/new-year.js?v=bc21d85b57f2"></script>
+    <!-- End New Year intro assets. -->
     <style>
       .home-page .home-intro-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 14px 26px; margin-top: 26px; }
       .home-page .home-intro-link { display: inline-flex; align-items: center; gap: 7px; padding-bottom: 3px; border-bottom: 1px solid rgba(163, 124, 53, 0.55); color: #8a6528; font-size: 12px; font-weight: 700; letter-spacing: 0.04em; }
@@ -193,43 +190,18 @@
   </head>
   <body>
 
-    <!-- Christmas experience: all decoration stays outside the original homepage. -->
-    <section id="nk-xmas-loader" class="nk-xmas-loader" role="region" aria-label="Christmas greeting">
-      <div class="nk-xmas-loader-decor" aria-hidden="true">
-        <img class="nk-xmas-ornament nk-xmas-ornament--left" src="/assets/christmas/ornaments.svg" width="160" height="320" alt=""  loading="lazy" />
-        <img class="nk-xmas-ornament nk-xmas-ornament--right" src="/assets/christmas/ornaments.svg" width="160" height="320" alt=""  loading="lazy" />
-        <img class="nk-xmas-bough nk-xmas-bough--left" src="/assets/christmas/evergreen.svg" width="450" height="320" alt=""  loading="lazy" />
-        <img class="nk-xmas-bough nk-xmas-bough--right" src="/assets/christmas/evergreen.svg" width="450" height="320" alt=""  loading="lazy" />
-        <div class="nk-xmas-snow" data-nk-xmas-particles></div>
-        <div class="nk-xmas-gifts nk-xmas-gifts--left" data-nk-xmas-particles></div>
-        <div class="nk-xmas-gifts nk-xmas-gifts--right" data-nk-xmas-particles></div>
-        <div class="nk-xmas-santa">
-          <div class="nk-xmas-santa-figure">
-            <img class="nk-xmas-santa-body" src="/assets/christmas/santa.webp" width="648" height="865" alt="" decoding="async" loading="lazy" />
-            <img class="nk-xmas-santa-arm" src="/assets/christmas/santa-arm.webp" width="648" height="865" alt="" decoding="async" loading="lazy" />
-          </div>
-        </div>
-        <div class="nk-xmas-sparkles" data-nk-xmas-particles></div>
+    <!-- New Year intro: stays outside the homepage content. -->
+    <section id="nk-ny-loader" class="nk-ny-loader" role="region" aria-label="New Year greeting">
+      <canvas class="nk-ny-sky" aria-hidden="true"></canvas>
+      <div class="nk-ny-skyline" aria-hidden="true"></div>
+      <div class="nk-ny-copy">
+        <img class="nk-ny-logo" src="/assets/images/brand/logo-alt-600.webp" width="600" height="208" alt="Nikki Advisory" decoding="async"  loading="lazy" />
+        <p class="nk-ny-title" role="img" aria-label="Happy New Year 2027"><span class="nk-ny-greeting" aria-hidden="true">Happy New Year</span><span class="nk-ny-year" aria-hidden="true"><span>2</span><span>0</span><span>2</span><span class="nk-ny-reel"><span>6</span><span>7</span></span></span></p>
+        <p class="nk-ny-tagline">Wishing You Clarity, Growth &amp; Success</p>
       </div>
-      <div class="nk-xmas-copy">
-        <p class="nk-xmas-edition">A season of possibility</p>
-        <img class="nk-xmas-logo" src="/assets/images/brand/logo-alt-600.webp" width="600" height="208" alt="Nikki Advisory" decoding="async"  loading="lazy" />
-        <div class="nk-xmas-divider" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><path d="m12 1 2.5 8.5L23 12l-8.5 2.5L12 23l-2.5-8.5L1 12l8.5-2.5L12 1Z" stroke="currentColor" stroke-width=".8"/></svg></div>
-        <p class="nk-xmas-title"><span class="nk-xmas-merry">Merry</span> <span class="nk-xmas-christmas">Christmas</span></p>
-        <p class="nk-xmas-tagline">Wishing You Clarity, Growth &amp; Success</p>
-        <div class="nk-xmas-indicator" aria-hidden="true"><span></span><span></span><span></span></div>
-      </div>
-      <button type="button" class="nk-xmas-skip" data-nk-xmas-skip>Enter website <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2" aria-hidden="true"><path d="M4 12h15m-5-5 5 5-5 5"/></svg></button>
+      <button type="button" class="nk-ny-skip" data-nk-ny-skip>Enter website <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><path d="M4 12h15m-5-5 5 5-5 5"/></svg></button>
     </section>
-    <div id="nk-xmas-effects" class="nk-xmas-effects" aria-hidden="true">
-      <div class="nk-xmas-page-edge nk-xmas-page-edge--left"><div class="nk-xmas-snow" data-nk-xmas-particles></div><img class="nk-xmas-margin-bough" src="/assets/christmas/evergreen.svg" width="450" height="320" alt=""  loading="lazy" /></div>
-      <div class="nk-xmas-page-edge nk-xmas-page-edge--right"><div class="nk-xmas-snow" data-nk-xmas-particles></div><img class="nk-xmas-margin-bough" src="/assets/christmas/evergreen.svg" width="450" height="320" alt=""  loading="lazy" /></div>
-    </div>
-    <button type="button" id="nk-xmas-motion-toggle" class="nk-xmas-motion-toggle" aria-pressed="false" hidden>
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.1" stroke-linecap="round" aria-hidden="true"><path d="M12 2v20M3.34 7l17.32 10M3.34 17 20.66 7M9 4l3 3 3-3M9 20l3-3 3 3M3.6 10.5l4.1-1.1-1.1-4.1m10.8 13.4-1.1-4.1 4.1-1.1M6.6 18.7l1.1-4.1-4.1-1.1m16.8-3-4.1-1.1 1.1-4.1"/></svg>
-      <span data-nk-xmas-motion-label>Pause festive effects</span>
-    </button>
-    <!-- End Christmas experience. -->
+    <!-- End New Year intro. -->
 <main class="home-page">
       <!-- Site sidebar -->
       <div id="fixed-sidebar">

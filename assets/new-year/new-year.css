@@ -1,0 +1,53 @@
+/* New Year homepage intro. Self-contained: remove the marked blocks in index.html to retire it. */
+.nk-ny-loader {
+  --ny-gold: #d6b56d;
+  display: none;
+  position: fixed;
+  inset: 0;
+  z-index: 10020; /* Consent (10040) and shared dialogs (10060) remain available. */
+  place-items: center;
+  overflow: hidden;
+  isolation: isolate;
+  color: #f8f6ef;
+  background: radial-gradient(ellipse at 50% 108%, #2c6650 0, #134335 26%, #082a22 55%, #03130f 100%);
+  font-family: Montserrat, Arial, sans-serif;
+  transition: opacity .9s ease, visibility .9s ease, transform .9s ease;
+}
+.nk-ny-loader *, .nk-ny-loader *::before, .nk-ny-loader *::after { box-sizing: border-box; }
+.nk-ny-intro .nk-ny-loader { display: grid; }
+.nk-ny-loader.is-leaving { opacity: 0; visibility: hidden; transform: scale(1.035); pointer-events: none; }
+.nk-ny-loader::before { content: ""; position: absolute; z-index: 1; inset: 22px; border: 1px solid #d6b56d2e; pointer-events: none; }
+.nk-ny-sky { position: absolute; z-index: -2; inset: 0; width: 100%; height: 100%; pointer-events: none; }
+.nk-ny-skyline { position: absolute; z-index: -1; right: 0; bottom: 0; left: 0; height: max(24vh, 22.5vw); background: url("./skyline.svg") center bottom / cover no-repeat; pointer-events: none; animation: nk-ny-rise 1.2s cubic-bezier(.2, .8, .2, 1) both; }
+.nk-ny-copy { position: relative; z-index: 2; width: min(900px, calc(100% - 64px)); margin-bottom: clamp(70px, 14vh, 150px); text-align: center; animation: nk-ny-arrive .9s ease both; }
+.nk-ny-copy::before { content: ""; position: absolute; z-index: -1; inset: -14% -8%; background: radial-gradient(closest-side, #052019d9, #05201999 55%, #05201900); }
+.nk-ny-logo { display: block; width: clamp(150px, 14vw, 205px); height: auto; margin: 0 auto clamp(18px, 3.6vh, 36px); }
+.nk-ny-title { margin: 0; color: #f8f6ef; font-family: Marcellus, Georgia, serif; font-weight: 400; line-height: 1; }
+.nk-ny-greeting { display: block; font-size: clamp(27px, 4.2vw, 58px); letter-spacing: .08em; }
+.nk-ny-year { display: flex; justify-content: center; margin-top: .06em; font-size: clamp(104px, 18vw, 250px); line-height: 1; filter: drop-shadow(0 6px 26px #d6b56d40); }
+.nk-ny-year > span, .nk-ny-reel > span { color: #d6b56d; background: linear-gradient(175deg, #fff3cf 12%, #e6c883 42%, #b98d3e 62%, #f3dda2 90%); -webkit-background-clip: text; background-clip: text; -webkit-text-fill-color: transparent; }
+.nk-ny-year > .nk-ny-reel { position: relative; display: block; height: 1em; overflow: hidden; background: none; }
+.nk-ny-reel > span { display: block; height: 1em; animation: nk-ny-roll .95s 1s cubic-bezier(.7, -.15, .2, 1.12) both; }
+.nk-ny-tagline { margin: clamp(12px, 2.4vh, 24px) 0 0; color: #f0e7d2; font-size: 13px; font-weight: 500; line-height: 1.8; letter-spacing: .06em; }
+.nk-ny-skip { position: absolute; z-index: 4; bottom: max(40px, calc(env(safe-area-inset-bottom, 0px) + 20px)); left: 50%; display: inline-flex; align-items: center; gap: 12px; min-height: 44px; padding: 10px 22px; transform: translateX(-50%); border: 1px solid #d6b56d99; border-radius: 0; background: #04160fe0; color: #f6ead0; font: 500 12px/1.5 Montserrat, Arial, sans-serif; letter-spacing: .05em; white-space: nowrap; cursor: pointer; transition: background .2s ease, color .2s ease; }
+.nk-ny-skip:hover { background: var(--ny-gold); color: #082a22; }
+.nk-ny-skip:focus-visible { outline: 2px solid #f3dfac; outline-offset: 4px; }
+.nk-ny-skip svg { width: 17px; height: 17px; }
+@keyframes nk-ny-roll { from { transform: translate3d(0, 0, 0); } to { transform: translate3d(0, -100%, 0); } }
+@keyframes nk-ny-rise { from { transform: translate3d(0, 35%, 0); } to { transform: none; } }
+@keyframes nk-ny-arrive { from { opacity: 0; transform: translate3d(0, 14px, 0); } to { opacity: 1; transform: none; } }
+@media (max-width: 767px) {
+  .nk-ny-loader::before { inset: 12px; }
+  .nk-ny-skyline { background-position: 80% bottom; }
+  .nk-ny-year { font-size: clamp(96px, 33vw, 190px); }
+  .nk-ny-greeting { font-size: clamp(27px, 8.6vw, 52px); letter-spacing: .04em; }
+}
+@media (max-height: 520px) {
+  .nk-ny-copy { margin-bottom: 72px; }
+  .nk-ny-logo { width: 118px; margin-bottom: 10px; }
+  .nk-ny-greeting { font-size: 27px; }
+  .nk-ny-year { font-size: 104px; }
+  .nk-ny-tagline { margin-top: 6px; }
+  .nk-ny-skip { bottom: 20px; }
+}
+@media (prefers-reduced-motion: reduce) { .nk-ny-intro .nk-ny-loader { display: none !important; } }

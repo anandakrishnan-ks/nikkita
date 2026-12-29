@@ -20,10 +20,11 @@ include shared privacy and consultation components. There are **40 embedded
 page forms** and one shared popup form definition, all using the same submission
 endpoint.
 
-`index.html` serves the Christmas homepage. The immediately previous homepage
-is saved in `index-old.html`, which Apache blocks from public requests. See the
-[Christmas homepage notes](tools/christmas-preview.md) for verification and
-restoration. `index-diwali.html` remains a noindex preview.
+`index.html` serves the homepage with the New Year intro (`assets/new-year/`). To
+retire it, delete the two marked "New Year intro" blocks in `index.html`. The
+Christmas edition is archived in `index-xmas.html` and `assets/christmas/`; Apache
+blocks it and `index-old.html` from public requests. See the
+[Christmas notes](tools/christmas-preview.md). `index-diwali.html` remains a noindex preview.
 
 | Area | Public pages | Included content |
 | --- | ---: | --- |
