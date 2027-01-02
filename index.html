@@ -59,25 +59,45 @@
     <!-- End search and social metadata -->
     <link rel="stylesheet" href="/assets/css/enquiry-forms.css?v=594709480f57" />
     <link rel="stylesheet" href="/assets/css/visitor-components.css?v=5dcf67ecf50a" />
-    <!-- New Year intro assets. -->
+    <!-- Brand loader: white page, NIKKI logo and a moving gold line. -->
     <link rel="preload" as="image" href="/assets/images/brand/logo-600.webp" />
-    <link rel="stylesheet" href="/assets/new-year/new-year.css?v=e185c6f18b1c" />
+    <style>
+      .nk-loader { display: none; position: fixed; inset: 0; z-index: 10090; place-content: center; justify-items: center; gap: 28px; background: #fff; transition: opacity .5s ease, visibility .5s ease; }
+      .nk-loading .nk-loader { display: grid; }
+      .nk-loader.is-leaving { opacity: 0; visibility: hidden; }
+      .nk-loader img { width: clamp(200px, 19vw, 270px); height: auto; animation: nk-loader-logo .7s ease both; }
+      .nk-loader span { width: clamp(150px, 13vw, 190px); height: 2px; overflow: hidden; background: #c9a05033; }
+      .nk-loader span::after { content: ""; display: block; width: 45%; height: 100%; background: linear-gradient(90deg, #c9a05000, #c9a050 35%, #a87a2c); animation: nk-loader-line 1.1s ease-in-out infinite; }
+      @keyframes nk-loader-logo { from { opacity: 0; transform: translateY(8px); } }
+      @keyframes nk-loader-line { from { transform: translateX(-100%); } to { transform: translateX(223%); } }
+    </style>
     <script>
       (function () {
         if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
-        document.documentElement.classList.add('nk-ny-intro');
-        window.nikkiNewYearIntro = {
-          startedAt: performance.now(),
-          // The homepage stays available even if the seasonal script fails to load.
-          failSafe: window.setTimeout(function () {
-            document.documentElement.classList.remove('nk-ny-intro');
-            window.dispatchEvent(new Event('nikki:new-year-timeout'));
-          }, 6000)
-        };
+        var MIN_MS = 1200; // long enough to read as a brand moment, not a flash
+        var MAX_MS = 2600; // a slow connection never keeps visitors waiting
+        var FADE_MS = 500;
+        var html = document.documentElement;
+        var startedAt = performance.now();
+        var finished = false;
+        html.classList.add('nk-loading');
+        function finish() {
+          if (finished) return;
+          finished = true;
+          window.setTimeout(function () {
+            var loader = document.getElementById('nk-loader');
+            if (loader) loader.classList.add('is-leaving');
+            window.setTimeout(function () {
+              html.classList.remove('nk-loading');
+              if (loader) loader.remove();
+            }, FADE_MS);
+          }, Math.max(0, MIN_MS - (performance.now() - startedAt)));
+        }
+        window.addEventListener('load', finish, { once: true });
+        window.setTimeout(finish, MAX_MS);
       }());
     </script>
-    <script async src="/assets/new-year/new-year.js?v=f8441a69921b"></script>
-    <!-- End New Year intro assets. -->
+    <!-- End brand loader styles and script. -->
     <style>
       .home-page .home-intro-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 14px 26px; margin-top: 26px; }
       .home-page .home-intro-link { display: inline-flex; align-items: center; gap: 7px; padding-bottom: 3px; border-bottom: 1px solid rgba(163, 124, 53, 0.55); color: #8a6528; font-size: 12px; font-weight: 700; letter-spacing: 0.04em; }
@@ -190,18 +210,11 @@
   </head>
   <body>
 
-    <!-- New Year intro: stays outside the homepage content. -->
-    <section id="nk-ny-loader" class="nk-ny-loader" role="region" aria-label="New Year greeting">
-      <canvas class="nk-ny-sky" aria-hidden="true"></canvas>
-      <div class="nk-ny-skyline" aria-hidden="true"></div>
-      <div class="nk-ny-copy">
-        <img class="nk-ny-logo" src="/assets/images/brand/logo-600.webp" width="600" height="208" alt="Nikki Advisory" decoding="async"  loading="lazy" />
-        <p class="nk-ny-title" role="img" aria-label="Happy New Year 2027"><span class="nk-ny-greeting" aria-hidden="true">Happy New Year</span><span class="nk-ny-year" aria-hidden="true"><span>2</span><span>0</span><span>2</span><span class="nk-ny-reel"><span>6</span><span>7</span></span></span></p>
-        <p class="nk-ny-tagline">Wishing You Clarity, Growth &amp; Success</p>
-      </div>
-      <button type="button" class="nk-ny-skip" data-nk-ny-skip>Enter website <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><path d="M4 12h15m-5-5 5 5-5 5"/></svg></button>
-    </section>
-    <!-- End New Year intro. -->
+    <!-- Brand loader. Decorative, so screen readers go straight to the page. -->
+    <div id="nk-loader" class="nk-loader" aria-hidden="true">
+      <img src="/assets/images/brand/logo-600.webp" width="600" height="208" alt="" fetchpriority="high" />
+      <span></span>
+    </div>
 <main class="home-page">
       <!-- Site sidebar -->
       <div id="fixed-sidebar">
